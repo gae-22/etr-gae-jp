@@ -1,0 +1,6004 @@
+{
+    "1": {
+        "meaning": "１つの～",
+        "part_of_speech": "",
+        "pronunciation": "[ˈʌv]",
+        "word": "a piece of ～"
+    },
+    "2": {
+        "meaning": "２つの～、２，３の～",
+        "part_of_speech": "",
+        "pronunciation": "[ˈʌv]",
+        "word": "a couple of ～"
+    },
+    "3": {
+        "meaning": "いくつもの～、かなり多くの～",
+        "part_of_speech": "",
+        "pronunciation": "[ˈʌv]",
+        "word": "a number of ～"
+    },
+    "4": {
+        "meaning": "数十もの～、何ダースもの～",
+        "part_of_speech": "",
+        "pronunciation": "[ˈʌv]",
+        "word": "dozens of ～"
+    },
+    "5": {
+        "meaning": "たくさんの～",
+        "part_of_speech": "",
+        "pronunciation": "[ˈʌv]",
+        "word": "plenty of ～"
+    },
+    "6": {
+        "meaning": "たくさん（の～）",
+        "part_of_speech": "",
+        "pronunciation": "[ˈʌv]",
+        "word": "a great/good deal (of ～)"
+    },
+    "7": {
+        "meaning": "①在宅して、家庭で ②くつろいで ③精通して",
+        "part_of_speech": "",
+        "pronunciation": "[hhˈoʊm]",
+        "word": "at home"
+    },
+    "8": {
+        "meaning": "①間に合って ②やがて、そのうちに",
+        "part_of_speech": "",
+        "pronunciation": "[tˈaɪm]",
+        "word": "in time"
+    },
+    "9": {
+        "meaning": "流行して",
+        "part_of_speech": "",
+        "pronunciation": "[fˈæshən]",
+        "word": "in fashion"
+    },
+    "10": {
+        "meaning": "時間通りに［で］",
+        "part_of_speech": "",
+        "pronunciation": "[tˈaɪm]",
+        "word": "on time"
+    },
+    "11": {
+        "meaning": "当番で、勤務時間中で",
+        "part_of_speech": "",
+        "pronunciation": "[dˈuːtiː]",
+        "word": "on duty"
+    },
+    "12": {
+        "meaning": "予定通りで、定時に",
+        "part_of_speech": "",
+        "pronunciation": "[skˈɛjhʊl]",
+        "word": "on schedule"
+    },
+    "13": {
+        "meaning": "最新（式）の",
+        "part_of_speech": "",
+        "pronunciation": "[dˈeɪt]",
+        "word": "up to date"
+    },
+    "14": {
+        "meaning": "～を知っている、～に気づいている",
+        "part_of_speech": "",
+        "pronunciation": "[ˈʌv]",
+        "word": "be aware of ～"
+    },
+    "15": {
+        "meaning": "～でできている",
+        "part_of_speech": "",
+        "pronunciation": "[ˈʌv]",
+        "word": "be made of ～"
+    },
+    "16": {
+        "meaning": "～ができる、～の可能性がある",
+        "part_of_speech": "",
+        "pronunciation": "[ˈʌv]",
+        "word": "be capable of ～"
+    },
+    "17": {
+        "meaning": "～を恐れる［怖がる］、～を心配している",
+        "part_of_speech": "",
+        "pronunciation": "[ˈʌv]",
+        "word": "be afraid of ～"
+    },
+    "18": {
+        "meaning": "～を確信している",
+        "part_of_speech": "",
+        "pronunciation": "[bˈiː]",
+        "word": "be sure of/about ～"
+    },
+    "19": {
+        "meaning": "～から構成されている",
+        "part_of_speech": "",
+        "pronunciation": "[ˈʌv]",
+        "word": "be composed of ～"
+    },
+    "20": {
+        "meaning": "～に基づいている",
+        "part_of_speech": "",
+        "pronunciation": "[bˈiː]",
+        "word": "be based on/upon ～"
+    },
+    "21": {
+        "meaning": "～とは違っている",
+        "part_of_speech": "",
+        "pronunciation": "[frˈʌm]",
+        "word": "be different from ～"
+    },
+    "22": {
+        "meaning": "～を欠席する",
+        "part_of_speech": "",
+        "pronunciation": "[frˈʌm]",
+        "word": "be absent from ～"
+    },
+    "23": {
+        "meaning": "～に従事している、忙しく～をしている",
+        "part_of_speech": "",
+        "pronunciation": "[ɪn]",
+        "word": "be engaged in ～"
+    },
+    "24": {
+        "meaning": "～に責任がある",
+        "part_of_speech": "",
+        "pronunciation": "[fˈɔːr]",
+        "word": "be responsible for ～"
+    },
+    "25": {
+        "meaning": "（～と）結婚している",
+        "part_of_speech": "",
+        "pronunciation": "[tˈuː]",
+        "word": "be married (to ～)"
+    },
+    "26": {
+        "meaning": "～に満足している",
+        "part_of_speech": "",
+        "pronunciation": "[wˈɪdh]",
+        "word": "be satisfied with ～"
+    },
+    "27": {
+        "meaning": "～を知りたがる、～に好奇心の強い",
+        "part_of_speech": "",
+        "pronunciation": "[əbˈaʊt]",
+        "word": "be curious about ～"
+    },
+    "28": {
+        "meaning": "裕福である",
+        "part_of_speech": "",
+        "pronunciation": "[ˈɔːf]",
+        "word": "be well off"
+    },
+    "29": {
+        "meaning": "…しそうである",
+        "part_of_speech": "",
+        "pronunciation": "[dˈuː]",
+        "word": "be likely to do"
+    },
+    "30": {
+        "meaning": "…してもかまわない",
+        "part_of_speech": "",
+        "pronunciation": "[dˈuː]",
+        "word": "be willing to do"
+    },
+    "31": {
+        "meaning": "今にも…しようとしている",
+        "part_of_speech": "",
+        "pronunciation": "[dˈuː]",
+        "word": "be about to do"
+    },
+    "32": {
+        "meaning": "～（という結果）を引き起こす、～へと通じる",
+        "part_of_speech": "",
+        "pronunciation": "[tˈuː]",
+        "word": "lead to ～"
+    },
+    "33": {
+        "meaning": "①～に言及する ②～を参照する、～に問い合わせる",
+        "part_of_speech": "",
+        "pronunciation": "[tˈuː]",
+        "word": "refer to ～"
+    },
+    "34": {
+        "meaning": "～の一因となる、～に貢献する、～に寄付［寄稿］する",
+        "part_of_speech": "",
+        "pronunciation": "[tˈuː]",
+        "word": "contribute to ～"
+    },
+    "35": {
+        "meaning": "総計～になる",
+        "part_of_speech": "",
+        "pronunciation": "[tˈuː]",
+        "word": "amount to ～"
+    },
+    "36": {
+        "meaning": "～に頼る、～しだいである",
+        "part_of_speech": "",
+        "pronunciation": "[dɪpˈɛnd]",
+        "word": "depend on/upon ～"
+    },
+    "37": {
+        "meaning": "～に集中する、～に焦点を合わせる",
+        "part_of_speech": "",
+        "pronunciation": "[ˈɑːn]",
+        "word": "focus on ～"
+    },
+    "38": {
+        "meaning": "～に頼る",
+        "part_of_speech": "",
+        "pronunciation": "[rɪlˈaɪ]",
+        "word": "rely on/upon ～"
+    },
+    "39": {
+        "meaning": "①（公共の乗り物など）に乗る ②仲良くやっていく、（なんとか）やっていく",
+        "part_of_speech": "",
+        "pronunciation": "[ˈɑːn]",
+        "word": "get on (～)"
+    },
+    "40": {
+        "meaning": "～を主張する",
+        "part_of_speech": "",
+        "pronunciation": "[ˌɪnsˈɪst]",
+        "word": "insist on/upon ～"
+    },
+    "41": {
+        "meaning": "～に集中する",
+        "part_of_speech": "",
+        "pronunciation": "[ˈɑːn]",
+        "word": "concentrate on ～"
+    },
+    "42": {
+        "meaning": "～を探す［捜す］",
+        "part_of_speech": "",
+        "pronunciation": "[fˈɔːr]",
+        "word": "look for ～"
+    },
+    "43": {
+        "meaning": "～を探す［捜す］",
+        "part_of_speech": "",
+        "pronunciation": "[fˈɔːr]",
+        "word": "search for ～"
+    },
+    "44": {
+        "meaning": "～の準備をする、～に備える",
+        "part_of_speech": "",
+        "pronunciation": "[fˈɔːr]",
+        "word": "prepare for ～"
+    },
+    "45": {
+        "meaning": "①～をしようかなと思う、～のことを考える ②～を思いつく ③～を思い出す",
+        "part_of_speech": "",
+        "pronunciation": "[ˈʌv]",
+        "word": "think of ～"
+    },
+    "46": {
+        "meaning": "～から成り立っている",
+        "part_of_speech": "",
+        "pronunciation": "[ˈʌv]",
+        "word": "consist of ～"
+    },
+    "47": {
+        "meaning": "（苦痛など）を訴える、～について不平を言う",
+        "part_of_speech": "",
+        "pronunciation": "[kəmplˈeɪn]",
+        "word": "complain about/of ～"
+    },
+    "48": {
+        "meaning": "～で死ぬ",
+        "part_of_speech": "",
+        "pronunciation": "[dˈaɪ]",
+        "word": "die of/from ～"
+    },
+    "49": {
+        "meaning": "（病気など）で苦しむ［悩む］",
+        "part_of_speech": "",
+        "pronunciation": "[frˈʌm]",
+        "word": "suffer from ～"
+    },
+    "50": {
+        "meaning": "～から起こる",
+        "part_of_speech": "",
+        "pronunciation": "[frˈʌm]",
+        "word": "result from ～"
+    },
+    "51": {
+        "meaning": "～を卒業する",
+        "part_of_speech": "",
+        "pronunciation": "[frˈʌm]",
+        "word": "graduate from ～"
+    },
+    "52": {
+        "meaning": "～と異なる",
+        "part_of_speech": "",
+        "pronunciation": "[frˈʌm]",
+        "word": "differ from ～"
+    },
+    "53": {
+        "meaning": "～から立ち直る［回復する］",
+        "part_of_speech": "",
+        "pronunciation": "[frˈʌm]",
+        "word": "recover from ～"
+    },
+    "54": {
+        "meaning": "～から便り［電話・伝言］がある",
+        "part_of_speech": "",
+        "pronunciation": "[frˈʌm]",
+        "word": "hear from ～"
+    },
+    "55": {
+        "meaning": "～の価値［存在］を信じる、～を信用する",
+        "part_of_speech": "",
+        "pronunciation": "[ɪn]",
+        "word": "believe in ～"
+    },
+    "56": {
+        "meaning": "～に成功する",
+        "part_of_speech": "",
+        "pronunciation": "[ɪn]",
+        "word": "succeed in ～"
+    },
+    "57": {
+        "meaning": "（大学生が）～を専攻する",
+        "part_of_speech": "",
+        "pronunciation": "[ɪn]",
+        "word": "major in ～"
+    },
+    "58": {
+        "meaning": "（場所が）～に富む",
+        "part_of_speech": "",
+        "pronunciation": "[əbˈaʊnd]",
+        "word": "abound in/with ～"
+    },
+    "59": {
+        "meaning": "～に気にかける、～に関心を持つ",
+        "part_of_speech": "",
+        "pronunciation": "[əbˈaʊt]",
+        "word": "care about ～"
+    },
+    "60": {
+        "meaning": "～を引き起こす",
+        "part_of_speech": "",
+        "pronunciation": "[əbˈaʊt]",
+        "word": "bring about ～"
+    },
+    "61": {
+        "meaning": "～を扱う,処理する",
+        "part_of_speech": "",
+        "pronunciation": "[wˈɪdh]",
+        "word": "deal with ～"
+    },
+    "62": {
+        "meaning": "①～を通過する ②（苦しみなど）を経験する",
+        "part_of_speech": "",
+        "pronunciation": "[thrˈuː]",
+        "word": "go through ～"
+    },
+    "63": {
+        "meaning": "～をあきらめる、～捨てる［やめる］",
+        "part_of_speech": "",
+        "pronunciation": "[ˈʌp]",
+        "word": "give up ～"
+    },
+    "64": {
+        "meaning": "大人になる、（事態などが）生じる",
+        "part_of_speech": "",
+        "pronunciation": "[ˈʌp]",
+        "word": "grow up"
+    },
+    "65": {
+        "meaning": "～を（車などに）乗せる、～拾う",
+        "part_of_speech": "",
+        "pronunciation": "[ˈʌp]",
+        "word": "pick up ～"
+    },
+    "66": {
+        "meaning": "～を立てる［建てる］、～を創設する［始める］",
+        "part_of_speech": "",
+        "pronunciation": "[ˈʌp]",
+        "word": "set up ～"
+    },
+    "67": {
+        "meaning": "目が覚める、（人）の目を覚まさせる",
+        "part_of_speech": "",
+        "pronunciation": "[ˈʌp]",
+        "word": "wake up (～)"
+    },
+    "68": {
+        "meaning": "（語学など）をやり直して磨きをかける",
+        "part_of_speech": "",
+        "pronunciation": "[ˈɑːn]",
+        "word": "brush up (on) ～"
+    },
+    "69": {
+        "meaning": "（調査などの結果）を見つけ出す、（真相）を知る",
+        "part_of_speech": "",
+        "pronunciation": "[ˈaʊt]",
+        "word": "find out ～"
+    },
+    "70": {
+        "meaning": "～を実行する",
+        "part_of_speech": "",
+        "pronunciation": "[ˈaʊt]",
+        "word": "carry out ～"
+    },
+    "71": {
+        "meaning": "～を指摘する",
+        "part_of_speech": "",
+        "pronunciation": "[ˈaʊt]",
+        "word": "point out ～"
+    },
+    "72": {
+        "meaning": "～を理解する、～を計算する、～を解く",
+        "part_of_speech": "",
+        "pronunciation": "[ˈaʊt]",
+        "word": "figure out (～)"
+    },
+    "73": {
+        "meaning": "①～であることが分かる、（結果的に）～になる ②～を産出する ③（催しなどに）繰り出す",
+        "part_of_speech": "",
+        "pronunciation": "[ˈaʊt]",
+        "word": "turn out (～)"
+    },
+    "74": {
+        "meaning": "（書類など）に書き込む",
+        "part_of_speech": "",
+        "pronunciation": "[ˈaʊt]",
+        "word": "fill out ～"
+    },
+    "75": {
+        "meaning": "～を選ぶ",
+        "part_of_speech": "",
+        "pronunciation": "[ˈaʊt]",
+        "word": "pick out ～"
+    },
+    "76": {
+        "meaning": "～を（身に）つける、（電気器具ガスなど）をつける",
+        "part_of_speech": "",
+        "pronunciation": "[ˈɑːn]",
+        "word": "put on ～"
+    },
+    "77": {
+        "meaning": "①働き続ける ②～に取り組む、～を手がける、～に影響を与える、（薬などが）～に効く",
+        "part_of_speech": "",
+        "pronunciation": "[ˈɑːn]",
+        "word": "work on (～)"
+    },
+    "78": {
+        "meaning": "～を試着する",
+        "part_of_speech": "",
+        "pronunciation": "[ˈɑːn]",
+        "word": "try on ～"
+    },
+    "79": {
+        "meaning": "（スイッチなど）をつける、（水・ガスなど）を出す、（明かりなどが）つく",
+        "part_of_speech": "",
+        "pronunciation": "[ˈɑːn]",
+        "word": "turn on (～)"
+    },
+    "80": {
+        "meaning": "（スイッチなど）を消す、（水・ガスなど）を止める、（明かりなどが）消える",
+        "part_of_speech": "",
+        "pronunciation": "[ˈɔːf]",
+        "word": "turn off (～)"
+    },
+    "81": {
+        "meaning": "①～を脱ぐ、～を取り除く ②離陸する、（流行・売り上げなどが）急増［急伸］する ③～を休暇としてとる",
+        "part_of_speech": "",
+        "pronunciation": "[ˈɔːf]",
+        "word": "take off (～)"
+    },
+    "82": {
+        "meaning": "①暮らす、（なんとか）やっていく ②仲良くやっていく、進む",
+        "part_of_speech": "",
+        "pronunciation": "[əlˈɔːng]",
+        "word": "get along"
+    },
+    "83": {
+        "meaning": "集まる、～を集める",
+        "part_of_speech": "",
+        "pronunciation": "[təgˈɛdhɚ]",
+        "word": "get together (～)"
+    },
+    "84": {
+        "meaning": "～を落ち着かせる［静める］、落ち着く［静まる］",
+        "part_of_speech": "",
+        "pronunciation": "[dˈaʊn]",
+        "word": "calm down (～)"
+    },
+    "85": {
+        "meaning": "～をよく考える",
+        "part_of_speech": "",
+        "pronunciation": "[ˈoʊvɚ]",
+        "word": "think over ～"
+    },
+    "86": {
+        "meaning": "…し続ける",
+        "part_of_speech": "",
+        "pronunciation": "[dˈuːɪng]",
+        "word": "keep doing"
+    },
+    "87": {
+        "meaning": "催される、起こる",
+        "part_of_speech": "",
+        "pronunciation": "[plˈeɪs]",
+        "word": "take place"
+    },
+    "88": {
+        "meaning": "（～で）役割を演じる［果たす］",
+        "part_of_speech": "",
+        "pronunciation": "[ɪn]",
+        "word": "play a role/part (in ～)"
+    },
+    "89": {
+        "meaning": "（～を）確かめる、確実に～をする",
+        "part_of_speech": "",
+        "pronunciation": "[shˈʊr]",
+        "word": "make sure (～)"
+    },
+    "90": {
+        "meaning": "意味をなす、道理にかなう",
+        "part_of_speech": "",
+        "pronunciation": "[sˈɛns]",
+        "word": "make sense"
+    },
+    "91": {
+        "meaning": "違いが生じる、重要である",
+        "part_of_speech": "",
+        "pronunciation": "[dˈɪfɚəns]",
+        "word": "make a difference"
+    },
+    "92": {
+        "meaning": "間違いをする",
+        "part_of_speech": "",
+        "pronunciation": "[mɪstˈeɪk]",
+        "word": "make a mistake"
+    },
+    "93": {
+        "meaning": "進歩する",
+        "part_of_speech": "",
+        "pronunciation": "[prˈɑːgrˌɛs]",
+        "word": "make progress"
+    },
+    "94": {
+        "meaning": "決心する",
+        "part_of_speech": "",
+        "pronunciation": "[mˈaɪnd]",
+        "word": "make up one's mind"
+    },
+    "95": {
+        "meaning": "最善を尽くす",
+        "part_of_speech": "",
+        "pronunciation": "[bˈɛst]",
+        "word": "do one's best"
+    },
+    "96": {
+        "meaning": "約束を守る",
+        "part_of_speech": "",
+        "pronunciation": "[kˈiːp]",
+        "word": "keep one's promise/word"
+    },
+    "97": {
+        "meaning": "道に迷う",
+        "part_of_speech": "",
+        "pronunciation": "[lˈɔːst]",
+        "word": "get lost"
+    },
+    "98": {
+        "meaning": "楽しい時を過ごす",
+        "part_of_speech": "",
+        "pronunciation": "[wˌʌnsˈɛlf]",
+        "word": "enjoy oneself"
+    },
+    "99": {
+        "meaning": "～を休みとしてとる",
+        "part_of_speech": "",
+        "pronunciation": "[ˈɔːf]",
+        "word": "have/take ～ off"
+    },
+    "100": {
+        "meaning": "～に注意を払う",
+        "part_of_speech": "",
+        "pronunciation": "[tˈuː]",
+        "word": "pay attention to ～"
+    },
+    "101": {
+        "meaning": "～に気をつける、～の世話をする",
+        "part_of_speech": "",
+        "pronunciation": "[ˈʌv]",
+        "word": "take care of ～"
+    },
+    "102": {
+        "meaning": "～を楽しみに待つ",
+        "part_of_speech": "",
+        "pronunciation": "[tˈuː]",
+        "word": "look forward to ～"
+    },
+    "103": {
+        "meaning": "～を求める",
+        "part_of_speech": "",
+        "pronunciation": "[fˈɔːr]",
+        "word": "ask for ～"
+    },
+    "104": {
+        "meaning": "（厄介なもの）を取り除く",
+        "part_of_speech": "",
+        "pronunciation": "[ˈʌv]",
+        "word": "get rid of ～"
+    },
+    "105": {
+        "meaning": "（事・物）を大好きになる、（人）と恋に落ちる",
+        "part_of_speech": "",
+        "pronunciation": "[wˈɪdh]",
+        "word": "fall in love with ～"
+    },
+    "106": {
+        "meaning": "～したものだった、昔は～であった",
+        "part_of_speech": "",
+        "pronunciation": "[jˈuːzd]",
+        "word": "used to do/be"
+    },
+    "107": {
+        "meaning": "…したほうがいい、…すべきだ",
+        "part_of_speech": "",
+        "pronunciation": "[dˈuː]",
+        "word": "had better do"
+    },
+    "108": {
+        "meaning": "AのBを手伝う、AをBで助ける",
+        "part_of_speech": "",
+        "pronunciation": "[bˈiː]",
+        "word": "help A with B"
+    },
+    "109": {
+        "meaning": "ＢよりＡを好む",
+        "part_of_speech": "",
+        "pronunciation": "[bˈiː]",
+        "word": "prefer A to B"
+    },
+    "110": {
+        "meaning": "ＡをＢに（質的に）変える",
+        "part_of_speech": "",
+        "pronunciation": "[bˈiː]",
+        "word": "turn A into B"
+    },
+    "111": {
+        "meaning": "AがBするのを妨げる、AをBから防ぐ",
+        "part_of_speech": "",
+        "pronunciation": "[bˈiː]",
+        "word": "prevent A from B"
+    },
+    "112": {
+        "meaning": "AにBを思い出させる",
+        "part_of_speech": "",
+        "pronunciation": "[bˈiː]",
+        "word": "remind A of/about B"
+    },
+    "113": {
+        "meaning": "AをBとみなす",
+        "part_of_speech": "",
+        "pronunciation": "[bˈiː]",
+        "word": "regard A as B"
+    },
+    "114": {
+        "meaning": "ＡをＢと結びつけて考える",
+        "part_of_speech": "",
+        "pronunciation": "[bˈiː]",
+        "word": "associate A with B"
+    },
+    "115": {
+        "meaning": "AにBを知らせる",
+        "part_of_speech": "",
+        "pronunciation": "[bˈiː]",
+        "word": "inform A of/about B"
+    },
+    "116": {
+        "meaning": "結局（は）、やっぱり",
+        "part_of_speech": "",
+        "pronunciation": "[ˈɔːl]",
+        "word": "after all"
+    },
+    "117": {
+        "meaning": "いつも、常に",
+        "part_of_speech": "",
+        "pronunciation": "[tˈaɪm]",
+        "word": "all the time"
+    },
+    "118": {
+        "meaning": "ずっと、はるばる",
+        "part_of_speech": "",
+        "pronunciation": "[wˈeɪ]",
+        "word": "all the way"
+    },
+    "119": {
+        "meaning": "～など",
+        "part_of_speech": "",
+        "pronunciation": "[ənd]",
+        "word": "～ and so on/forth"
+    },
+    "120": {
+        "meaning": "それにも関わらず",
+        "part_of_speech": "",
+        "pronunciation": "[jˈɛt]",
+        "word": "and yet"
+    },
+    "121": {
+        "meaning": "できる限り～",
+        "part_of_speech": "",
+        "pronunciation": "[kˈæn]",
+        "word": "as ～ as possible/one can"
+    },
+    "122": {
+        "meaning": "（～の）結果として",
+        "part_of_speech": "",
+        "pronunciation": "[ˈʌv]",
+        "word": "as a result (of ～)"
+    },
+    "123": {
+        "meaning": "全体として（の）",
+        "part_of_speech": "",
+        "pronunciation": "[hhˈoʊl]",
+        "word": "as a whole"
+    },
+    "124": {
+        "meaning": "いつものように",
+        "part_of_speech": "",
+        "pronunciation": "[jˈuːzhəwəl]",
+        "word": "as usual"
+    },
+    "125": {
+        "meaning": "よくても、せいぜい",
+        "part_of_speech": "",
+        "pronunciation": "[bˈɛst]",
+        "word": "at best"
+    },
+    "126": {
+        "meaning": "少なくとも",
+        "part_of_speech": "",
+        "pronunciation": "[lˈiːst]",
+        "word": "at least"
+    },
+    "127": {
+        "meaning": "せいぜい、多くても",
+        "part_of_speech": "",
+        "pronunciation": "[mˈoʊst]",
+        "word": "at (the) most"
+    },
+    "128": {
+        "meaning": "一度に",
+        "part_of_speech": "",
+        "pronunciation": "[tˈaɪm]",
+        "word": "at a time"
+    },
+    "129": {
+        "meaning": "①すぐに ②同時に",
+        "part_of_speech": "",
+        "pronunciation": "[wˈʌns]",
+        "word": "at once"
+    },
+    "130": {
+        "meaning": "①（否定文で）まったく ②（疑問文で）一体、そもそも ③（肯定文で）そもそも、ともかく",
+        "part_of_speech": "",
+        "pronunciation": "[ˈɔːl]",
+        "word": "at all"
+    },
+    "131": {
+        "meaning": "とにかく、いずれにしても",
+        "part_of_speech": "",
+        "pronunciation": "[rˈeɪt]",
+        "word": "at any rate"
+    },
+    "132": {
+        "meaning": "無作為に、手当たり次第に",
+        "part_of_speech": "",
+        "pronunciation": "[rˈændəm]",
+        "word": "at random"
+    },
+    "133": {
+        "meaning": "①多かれ少なかれ、程度の差はあれ②ほぼ、おおよそ",
+        "part_of_speech": "",
+        "pronunciation": "[lˈɛs]",
+        "word": "more or less"
+    },
+    "134": {
+        "meaning": "ときどき",
+        "part_of_speech": "",
+        "pronunciation": "[tˈaɪmz]",
+        "word": "at times"
+    },
+    "135": {
+        "meaning": "ここだけの話だが、内緒だが",
+        "part_of_speech": "",
+        "pronunciation": "[mˈiː]",
+        "word": "between you and me"
+    },
+    "136": {
+        "meaning": "手で",
+        "part_of_speech": "",
+        "pronunciation": "[hhˈænd]",
+        "word": "by hand"
+    },
+    "137": {
+        "meaning": "間違って",
+        "part_of_speech": "",
+        "pronunciation": "[mɪstˈeɪk]",
+        "word": "by mistake"
+    },
+    "138": {
+        "meaning": "全然～ない",
+        "part_of_speech": "",
+        "pronunciation": "[mˈiːnz]",
+        "word": "by no means"
+    },
+    "139": {
+        "meaning": "ところで",
+        "part_of_speech": "",
+        "pronunciation": "[wˈeɪ]",
+        "word": "by the way"
+    },
+    "140": {
+        "meaning": "～からほど遠い、～どころではない",
+        "part_of_speech": "",
+        "pronunciation": "[frˈʌm]",
+        "word": "far from ～"
+    },
+    "141": {
+        "meaning": "しばらくの間",
+        "part_of_speech": "",
+        "pronunciation": "[wˈaɪl]",
+        "word": "for a while"
+    },
+    "142": {
+        "meaning": "例えば",
+        "part_of_speech": "",
+        "pronunciation": "[fˈɔːr]",
+        "word": "for example/instance"
+    },
+    "143": {
+        "meaning": "一つには",
+        "part_of_speech": "",
+        "pronunciation": "[thˈɪng]",
+        "word": "for one thing"
+    },
+    "144": {
+        "meaning": "急いで、あせって",
+        "part_of_speech": "",
+        "pronunciation": "[hhˈɝiː]",
+        "word": "in a hurry"
+    },
+    "145": {
+        "meaning": "（～に）加えて、さらに",
+        "part_of_speech": "",
+        "pronunciation": "[tˈuː]",
+        "word": "in addition (to ～)"
+    },
+    "146": {
+        "meaning": "とにかく、いずれにしても",
+        "part_of_speech": "",
+        "pronunciation": "[ɪn]",
+        "word": "in any case/event"
+    },
+    "147": {
+        "meaning": "詳細に",
+        "part_of_speech": "",
+        "pronunciation": "[dɪtˈeɪl]",
+        "word": "in detail"
+    },
+    "148": {
+        "meaning": "①実際に ②（前言と対照して）（ところが）実際は",
+        "part_of_speech": "",
+        "pronunciation": "[fˈækt]",
+        "word": "in fact"
+    },
+    "149": {
+        "meaning": "①一般に ②（名詞の後に置いて）一般の",
+        "part_of_speech": "",
+        "pronunciation": "[jhˈɛnɚəl]",
+        "word": "in general"
+    },
+    "150": {
+        "meaning": "言い換えれば、つまり",
+        "part_of_speech": "",
+        "pronunciation": "[wˈɝdz]",
+        "word": "in other words"
+    },
+    "151": {
+        "meaning": "人前で、公然と",
+        "part_of_speech": "",
+        "pronunciation": "[pˈʌblɪk]",
+        "word": "in public"
+    },
+    "152": {
+        "meaning": "（ところが）実際には、（想像などではなく）現実に",
+        "part_of_speech": "",
+        "pronunciation": "[rˌiːˈælətˌiː]",
+        "word": "in reality"
+    },
+    "153": {
+        "meaning": "結局は、ついには",
+        "part_of_speech": "",
+        "pronunciation": "[ˈɛnd]",
+        "word": "in the end"
+    },
+    "154": {
+        "meaning": "将来は、今後は",
+        "part_of_speech": "",
+        "pronunciation": "[fjˈuːchɚ]",
+        "word": "in the future"
+    },
+    "155": {
+        "meaning": "長い目で見れば、結局は",
+        "part_of_speech": "",
+        "pronunciation": "[rˈʌn]",
+        "word": "in the long run"
+    },
+    "156": {
+        "meaning": "おそらく、たぶん",
+        "part_of_speech": "",
+        "pronunciation": "[dˈaʊt]",
+        "word": "no doubt"
+    },
+    "157": {
+        "meaning": "もはや～ない",
+        "part_of_speech": "",
+        "pronunciation": "[lˈɔːnggɚ]",
+        "word": "no longer ～"
+    },
+    "158": {
+        "meaning": "必ずしも～ではない",
+        "part_of_speech": "",
+        "pronunciation": "[ˈɔːlwˌeɪz]",
+        "word": "not always ～"
+    },
+    "159": {
+        "meaning": "①（疑問詞を強めて）一体全体 ②（最上級を強めて）世界中で",
+        "part_of_speech": "",
+        "pronunciation": "[ˈɝth]",
+        "word": "on earth"
+    },
+    "160": {
+        "meaning": "他方では、これに反して",
+        "part_of_speech": "",
+        "pronunciation": "[hhˈænd]",
+        "word": "on the other hand"
+    },
+    "161": {
+        "meaning": "今までの所",
+        "part_of_speech": "",
+        "pronunciation": "[fˈɑːr]",
+        "word": "so far"
+    },
+    "162": {
+        "meaning": "遅かれ早かれ",
+        "part_of_speech": "",
+        "pronunciation": "[lˈeɪtɚ]",
+        "word": "sooner or later"
+    },
+    "163": {
+        "meaning": "近頃は、この頃は",
+        "part_of_speech": "",
+        "pronunciation": "[dˈeɪz]",
+        "word": "these days"
+    },
+    "164": {
+        "meaning": "①～によれば ②～に従って、～に応じて",
+        "part_of_speech": "",
+        "pronunciation": "[tˈuː]",
+        "word": "according to ～"
+    },
+    "165": {
+        "meaning": "～のために",
+        "part_of_speech": "",
+        "pronunciation": "[tˈuː]",
+        "word": "owing/due to ～"
+    },
+    "166": {
+        "meaning": "～のおかげで",
+        "part_of_speech": "",
+        "pronunciation": "[tˈuː]",
+        "word": "thanks to ～"
+    },
+    "167": {
+        "meaning": "～にもかかわらず",
+        "part_of_speech": "",
+        "pronunciation": "[ˈʌv]",
+        "word": "in spite of ～"
+    },
+    "168": {
+        "meaning": "（～の）至る所に［で］、一面に",
+        "part_of_speech": "",
+        "pronunciation": "[ˈoʊvɚ]",
+        "word": "all over (～)"
+    },
+    "169": {
+        "meaning": "①～のほかに ②～を除いては",
+        "part_of_speech": "",
+        "pronunciation": "[frˈʌm]",
+        "word": "apart from ～"
+    },
+    "170": {
+        "meaning": "～を除いては、～のほかに",
+        "part_of_speech": "",
+        "pronunciation": "[frˈʌm]",
+        "word": "aside from ～"
+    },
+    "171": {
+        "meaning": "（時間的に）～より先に、（位置的に）～の前に、～より進歩して",
+        "part_of_speech": "",
+        "pronunciation": "[ˈʌv]",
+        "word": "ahead of ～"
+    },
+    "172": {
+        "meaning": "～を求めて［探して］",
+        "part_of_speech": "",
+        "pronunciation": "[ˈʌv]",
+        "word": "in search of ～"
+    },
+    "173": {
+        "meaning": "～の準備中で",
+        "part_of_speech": "",
+        "pronunciation": "[prˌɛpɚˈeɪshən]",
+        "word": "in preparation"
+    },
+    "174": {
+        "meaning": "お互い",
+        "part_of_speech": "",
+        "pronunciation": "[ˈʌdhɚ]",
+        "word": "each other"
+    },
+    "175": {
+        "meaning": "（結果を表して）非常に～なので…する",
+        "part_of_speech": "",
+        "pronunciation": "[dhˈæt]",
+        "word": "so ～ that …"
+    },
+    "176": {
+        "meaning": "BだけでなくAも",
+        "part_of_speech": "",
+        "pronunciation": "[bˈiː]",
+        "word": "A as well as B"
+    },
+    "177": {
+        "meaning": "AだけでなくBも",
+        "part_of_speech": "",
+        "pronunciation": "[bˈiː]",
+        "word": "not only A but (also) B"
+    },
+    "178": {
+        "meaning": "まるで…するように",
+        "part_of_speech": "",
+        "pronunciation": "[ˈæz]",
+        "word": "as if/though …"
+    },
+    "179": {
+        "meaning": "…するやいなや",
+        "part_of_speech": "",
+        "pronunciation": "[ˈæz]",
+        "word": "as soon as …"
+    },
+    "180": {
+        "meaning": "～はどこか調子がおかしい［故障している］",
+        "part_of_speech": "",
+        "pronunciation": "[wˈɪdh]",
+        "word": "Something is wrong with ～."
+    },
+    "181": {
+        "meaning": "①～を育てる②（問題・話題など）を持ち出す = raise",
+        "part_of_speech": "",
+        "pronunciation": "[ˈʌp]",
+        "word": "bring up ～"
+    },
+    "182": {
+        "meaning": "～を中止する［取り消す］ = cancel",
+        "part_of_speech": "",
+        "pronunciation": "[ˈɔːf]",
+        "word": "call off ～"
+    },
+    "183": {
+        "meaning": "（～を）続ける = happen, occur",
+        "part_of_speech": "",
+        "pronunciation": "[ˈɑːn]",
+        "word": "carry on (～)"
+    },
+    "184": {
+        "meaning": "起こる = continue",
+        "part_of_speech": "",
+        "pronunciation": "[əbˈaʊt]",
+        "word": "come about"
+    },
+    "185": {
+        "meaning": "～を手に入れる = get, obtain",
+        "part_of_speech": "",
+        "pronunciation": "[bˈaɪ]",
+        "word": "come by ～"
+    },
+    "186": {
+        "meaning": "（解決策など）を思いつく = devise, invent, conceive",
+        "part_of_speech": "",
+        "pronunciation": "[wˈɪdh]",
+        "word": "come up with ～"
+    },
+    "187": {
+        "meaning": "～を取り除く、～を廃止する = eliminate, abolish",
+        "part_of_speech": "",
+        "pronunciation": "[wˈɪdh]",
+        "word": "do away with ～"
+    },
+    "188": {
+        "meaning": "～にけちをつける、～を非難する = criticize",
+        "part_of_speech": "",
+        "pronunciation": "[wˈɪdh]",
+        "word": "find fault with ～"
+    },
+    "189": {
+        "meaning": "～を克服する、（病気など）から回復する = overcome",
+        "part_of_speech": "",
+        "pronunciation": "[ˈoʊvɚ]",
+        "word": "get over"
+    },
+    "190": {
+        "meaning": "（手渡しで）～を提出する［届ける］ = submit",
+        "part_of_speech": "",
+        "pronunciation": "[ɪn]",
+        "word": "hand in ～"
+    },
+    "191": {
+        "meaning": "～を暗記する = memorize",
+        "part_of_speech": "",
+        "pronunciation": "[hhˈɑːrt]",
+        "word": "learn ～ by heart"
+    },
+    "192": {
+        "meaning": "～を調べる = investigate",
+        "part_of_speech": "",
+        "pronunciation": "[ˈɪntuː]",
+        "word": "look into ～"
+    },
+    "193": {
+        "meaning": "～を（ざっと）調べる = examine",
+        "part_of_speech": "",
+        "pronunciation": "[ˈoʊvɚ]",
+        "word": "look over ～"
+    },
+    "194": {
+        "meaning": "死ぬ = die",
+        "part_of_speech": "",
+        "pronunciation": "[əwˈeɪ]",
+        "word": "pass away"
+    },
+    "195": {
+        "meaning": "～を延期する = postpone",
+        "part_of_speech": "",
+        "pronunciation": "[ˈɔːf]",
+        "word": "put off ～"
+    },
+    "196": {
+        "meaning": "（部品など）を組み立てる、（考えなど）をまとめる = assemble, build",
+        "part_of_speech": "",
+        "pronunciation": "[təgˈɛdhɚ]",
+        "word": "put together ～"
+    },
+    "197": {
+        "meaning": "①～を掲げる、～を上げる、～を建てる②～を泊める = raise, lift, erect, construct/accommodete",
+        "part_of_speech": "",
+        "pronunciation": "[ˈʌp]",
+        "word": "put up ～"
+    },
+    "198": {
+        "meaning": "～を我慢する = tolerate, endure, stand",
+        "part_of_speech": "",
+        "pronunciation": "[wˈɪdh]",
+        "word": "put up with ～"
+    },
+    "199": {
+        "meaning": "～を始める = begin, start",
+        "part_of_speech": "",
+        "pronunciation": "[əbˈaʊt]",
+        "word": "set about ～"
+    },
+    "200": {
+        "meaning": "始まる = begin, start",
+        "part_of_speech": "",
+        "pronunciation": "[ɪn]",
+        "word": "set in"
+    },
+    "201": {
+        "meaning": "～に似ている = resemble",
+        "part_of_speech": "",
+        "pronunciation": "[ˈæftɚ]",
+        "word": "take after ～"
+    },
+    "202": {
+        "meaning": "重要な = important",
+        "part_of_speech": "",
+        "pronunciation": "[ˌɪmpˈɔːrtəns]",
+        "word": "of importance"
+    },
+    "203": {
+        "meaning": "～と一緒に、～に加えて = besides",
+        "part_of_speech": "",
+        "pronunciation": "[wˈɪdh]",
+        "word": "along with ～"
+    },
+    "204": {
+        "meaning": "～に関連して = concerning, about",
+        "part_of_speech": "",
+        "pronunciation": "[wˈɪdh]",
+        "word": "in connection with ～"
+    },
+    "205": {
+        "meaning": "（乗り物）に乗って、乗って（た） = aboard",
+        "part_of_speech": "",
+        "pronunciation": "[bˈɔːrd]",
+        "word": "on board (～)"
+    },
+    "206": {
+        "meaning": "～より前で = before",
+        "part_of_speech": "",
+        "pronunciation": "[tˈuː]",
+        "word": "prior to ～"
+    },
+    "207": {
+        "meaning": "ときどき = sometimes, occasionally",
+        "part_of_speech": "",
+        "pronunciation": "[wˈaɪl]",
+        "word": "(every) once in a while"
+    },
+    "208": {
+        "meaning": "とりわけ、特に = especially, particularly",
+        "part_of_speech": "",
+        "pronunciation": "[ˈɛls]",
+        "word": "above all (else)"
+    },
+    "209": {
+        "meaning": "突然に、不意に = suddenly, abruptly",
+        "part_of_speech": "",
+        "pronunciation": "[sˈʌdən]",
+        "word": "all of a sudden"
+    },
+    "210": {
+        "meaning": "それでもやはり = nevertheless",
+        "part_of_speech": "",
+        "pronunciation": "[sˈeɪm]",
+        "word": "(all/just) the same"
+    },
+    "211": {
+        "meaning": "普通は、概して = generally, usually",
+        "part_of_speech": "",
+        "pronunciation": "[rˈuːl]",
+        "word": "as a (general) rule"
+    },
+    "212": {
+        "meaning": "～もまた = too, also",
+        "part_of_speech": "",
+        "pronunciation": "[wˈɛl]",
+        "word": "as well"
+    },
+    "213": {
+        "meaning": "間もなく = soon",
+        "part_of_speech": "",
+        "pronunciation": "[lˈɔːng]",
+        "word": "before long"
+    },
+    "214": {
+        "meaning": "徐々に = gradually",
+        "part_of_speech": "",
+        "pronunciation": "[dɪgrˈiːz]",
+        "word": "by degrees"
+    },
+    "215": {
+        "meaning": "永久に = forever, permanently",
+        "part_of_speech": "",
+        "pronunciation": "[gˈʊd]",
+        "word": "for good"
+    },
+    "216": {
+        "meaning": "大体は、大部分は = mostly, generally",
+        "part_of_speech": "",
+        "pronunciation": "[pˈɑːrt]",
+        "word": "for the most part"
+    },
+    "217": {
+        "meaning": "ときどき = sometimes, occationally",
+        "part_of_speech": "",
+        "pronunciation": "[tˈaɪm]",
+        "word": "from time to time"
+    },
+    "218": {
+        "meaning": "前もって = beforehand",
+        "part_of_speech": "",
+        "pronunciation": "[ədvˈæns]",
+        "word": "in advance"
+    },
+    "219": {
+        "meaning": "全部で = altogether",
+        "part_of_speech": "",
+        "pronunciation": "[ˈɔːl]",
+        "word": "in all"
+    },
+    "220": {
+        "meaning": "特に =especially, particularly",
+        "part_of_speech": "",
+        "pronunciation": "[pɚtˈɪkjəlɚ]",
+        "word": "in particular"
+    },
+    "221": {
+        "meaning": "ときどき = sometimes, occationally",
+        "part_of_speech": "",
+        "pronunciation": "[ɔːkˈeɪzhənz]",
+        "word": "on occasion(s)"
+    },
+    "222": {
+        "meaning": "わざと、故意に = intentionally, purposely",
+        "part_of_speech": "",
+        "pronunciation": "[pˈɝpəs]",
+        "word": "on purpose"
+    },
+    "223": {
+        "meaning": "何度も繰り返し = repeatedly",
+        "part_of_speech": "",
+        "pronunciation": "[əgˈɛn]",
+        "word": "over and over (again)"
+    },
+    "224": {
+        "meaning": "今すぐ、直ちに = immediately",
+        "part_of_speech": "",
+        "pronunciation": "[əwˈeɪ]",
+        "word": "right away"
+    },
+    "225": {
+        "meaning": "（提案・計画・条件など）に同意する",
+        "part_of_speech": "",
+        "pronunciation": "[tˈuː]",
+        "word": "agree to ～"
+    },
+    "226": {
+        "meaning": "（人が）（人・考えなど）に同意する、（気候・食物などが）～に合う、～に一致［適合］する",
+        "part_of_speech": "",
+        "pronunciation": "[wˈɪdh]",
+        "word": "agree with ～"
+    },
+    "227": {
+        "meaning": "（仕事・許可など）を申し込む［志願する］",
+        "part_of_speech": "",
+        "pronunciation": "[fˈɔːr]",
+        "word": "apply for ～"
+    },
+    "228": {
+        "meaning": "①～に当てはまる ②（人・場所・組織）に申し込む",
+        "part_of_speech": "",
+        "pronunciation": "[tˈuː]",
+        "word": "apply to ～"
+    },
+    "229": {
+        "meaning": "…したのを覚えている",
+        "part_of_speech": "",
+        "pronunciation": "[dˈuːɪng]",
+        "word": "remember doing"
+    },
+    "230": {
+        "meaning": "忘れずに…する",
+        "part_of_speech": "",
+        "pronunciation": "[dˈuː]",
+        "word": "remember to do"
+    },
+    "231": {
+        "meaning": "（遅れた状態から）～に追いつく",
+        "part_of_speech": "",
+        "pronunciation": "[kˈæch]",
+        "word": "catch up with/to ～"
+    },
+    "232": {
+        "meaning": "～に遅れずについていく",
+        "part_of_speech": "",
+        "pronunciation": "[wˈɪdh]",
+        "word": "keep pace with ～"
+    },
+    "233": {
+        "meaning": "～に遅れずについていく",
+        "part_of_speech": "",
+        "pronunciation": "[wˈɪdh]",
+        "word": "keep up with ～"
+    },
+    "234": {
+        "meaning": "～をそのままにしておく、～に干渉しない",
+        "part_of_speech": "",
+        "pronunciation": "[əlˈoʊn]",
+        "word": "leave ～ alone"
+    },
+    "235": {
+        "meaning": "～は言うまでもなく",
+        "part_of_speech": "",
+        "pronunciation": "[əlˈoʊn]",
+        "word": "let alone ～"
+    },
+    "236": {
+        "meaning": "～に一致する、～に相当する",
+        "part_of_speech": "",
+        "pronunciation": "[tˈuː]",
+        "word": "correspond to ～"
+    },
+    "237": {
+        "meaning": "～とやりとりを交わす、～と文通する",
+        "part_of_speech": "",
+        "pronunciation": "[wˈɪdh]",
+        "word": "correspond with ～"
+    },
+    "238": {
+        "meaning": "～を思いつく、～に出くわす",
+        "part_of_speech": "",
+        "pronunciation": "[hhˈɪt]",
+        "word": "hit on/upon ～"
+    },
+    "239": {
+        "meaning": "ふと（人）の心に浮かぶ",
+        "part_of_speech": "",
+        "pronunciation": "[tˈuː]",
+        "word": "occur to ～"
+    },
+    "240": {
+        "meaning": "（考えなどが）（人）にわかり始める［思い浮かぶ］",
+        "part_of_speech": "",
+        "pronunciation": "[ˈɑːn]",
+        "word": "dawn on ～"
+    },
+    "241": {
+        "meaning": "（不利な状況で）～を最大限に利用する［善処する］",
+        "part_of_speech": "",
+        "pronunciation": "[ˈʌv]",
+        "word": "make the best of ～"
+    },
+    "242": {
+        "meaning": "～を最大限に利用する",
+        "part_of_speech": "",
+        "pronunciation": "[ˈʌv]",
+        "word": "make the most of ～"
+    },
+    "243": {
+        "meaning": "～を一時解雇する",
+        "part_of_speech": "",
+        "pronunciation": "[ˈɔːf]",
+        "word": "lay off ～"
+    },
+    "244": {
+        "meaning": "～を並べる、～を設計する",
+        "part_of_speech": "",
+        "pronunciation": "[ˈaʊt]",
+        "word": "lay out ～"
+    },
+    "245": {
+        "meaning": "～を心配している",
+        "part_of_speech": "",
+        "pronunciation": "[bˈiː]",
+        "word": "be concerned about/for ～"
+    },
+    "246": {
+        "meaning": "～に関係している",
+        "part_of_speech": "",
+        "pronunciation": "[wɪdhˈɪn]",
+        "word": "be concerned with/in ～"
+    },
+    "247": {
+        "meaning": "～がない",
+        "part_of_speech": "",
+        "pronunciation": "[bˈiː]",
+        "word": "be free from/of ～"
+    },
+    "248": {
+        "meaning": "自由に…できる",
+        "part_of_speech": "",
+        "pronunciation": "[dˈuː]",
+        "word": "be free to do"
+    },
+    "249": {
+        "meaning": "（人）によく知られている",
+        "part_of_speech": "",
+        "pronunciation": "[tˈuː]",
+        "word": "be familiar to ～"
+    },
+    "250": {
+        "meaning": "（物事）をよく知っている",
+        "part_of_speech": "",
+        "pronunciation": "[wˈɪdh]",
+        "word": "be familiar with ～"
+    },
+    "251": {
+        "meaning": "～に当てはめる",
+        "part_of_speech": "",
+        "pronunciation": "[ˈʌv]",
+        "word": "be true of ～"
+    },
+    "252": {
+        "meaning": "～に忠実である",
+        "part_of_speech": "",
+        "pronunciation": "[tˈuː]",
+        "word": "be true to ～"
+    },
+    "253": {
+        "meaning": "～で疲れる",
+        "part_of_speech": "",
+        "pronunciation": "[bˈiː]",
+        "word": "be tired from/with ～"
+    },
+    "254": {
+        "meaning": "～に飽きる［うんざりしている］",
+        "part_of_speech": "",
+        "pronunciation": "[ˈʌv]",
+        "word": "be tired of ～"
+    },
+    "255": {
+        "meaning": "～行きである",
+        "part_of_speech": "",
+        "pronunciation": "[fˈɔːr]",
+        "word": "be bound for ～"
+    },
+    "256": {
+        "meaning": "きっと…する、…する責任がある",
+        "part_of_speech": "",
+        "pronunciation": "[dˈuː]",
+        "word": "be bound to do"
+    },
+    "257": {
+        "meaning": "～を心配している",
+        "part_of_speech": "",
+        "pronunciation": "[əbˈaʊt]",
+        "word": "be anxious about ～"
+    },
+    "258": {
+        "meaning": "…したがる",
+        "part_of_speech": "",
+        "pronunciation": "[dˈuː]",
+        "word": "be anxious to do"
+    },
+    "259": {
+        "meaning": "（名詞の後に置いて）将来の～、来たるべき～",
+        "part_of_speech": "",
+        "pronunciation": "[kˈʌm]",
+        "word": "～ to come"
+    },
+    "260": {
+        "meaning": "（名詞の後に置いて）あと～、残りの～、持ち帰り用の～",
+        "part_of_speech": "",
+        "pronunciation": "[gˈoʊ]",
+        "word": "～ to go"
+    },
+    "261": {
+        "meaning": "全然～ではない、～どころではない",
+        "part_of_speech": "",
+        "pronunciation": "[bˈʌt]",
+        "word": "anything but ～"
+    },
+    "262": {
+        "meaning": "ただ～だけ、～にすぎない",
+        "part_of_speech": "",
+        "pronunciation": "[bˈʌt]",
+        "word": "nothing but ～"
+    },
+    "263": {
+        "meaning": "最初は",
+        "part_of_speech": "",
+        "pronunciation": "[fˈɝst]",
+        "word": "at first"
+    },
+    "264": {
+        "meaning": "初めて",
+        "part_of_speech": "",
+        "pronunciation": "[tˈaɪm]",
+        "word": "for the first time"
+    },
+    "265": {
+        "meaning": "（～の）邪魔になって",
+        "part_of_speech": "",
+        "pronunciation": "[ˈʌv]",
+        "word": "in the way (of ～)"
+    },
+    "266": {
+        "meaning": "（～への）途中で",
+        "part_of_speech": "",
+        "pronunciation": "[tˈuː]",
+        "word": "on the way (to ～)"
+    },
+    "267": {
+        "meaning": "今はもう、今頃は",
+        "part_of_speech": "",
+        "pronunciation": "[nˈaʊ]",
+        "word": "by now"
+    },
+    "268": {
+        "meaning": "今のところは、当分は",
+        "part_of_speech": "",
+        "pronunciation": "[nˈaʊ]",
+        "word": "for now"
+    },
+    "269": {
+        "meaning": "それどころか、それに反して",
+        "part_of_speech": "",
+        "pronunciation": "[kˈɑːntrɛriː]",
+        "word": "on the contrary"
+    },
+    "270": {
+        "meaning": "それと反対の［に］",
+        "part_of_speech": "",
+        "pronunciation": "[kˈɑːntrɛriː]",
+        "word": "to the contrary"
+    },
+    "271": {
+        "meaning": "未決定で、空中で［の］、（雰囲気などが）感じられて",
+        "part_of_speech": "",
+        "pronunciation": "[ˈɛr]",
+        "word": "in the air"
+    },
+    "272": {
+        "meaning": "放送中の［で］",
+        "part_of_speech": "",
+        "pronunciation": "[ˈɛr]",
+        "word": "on the air"
+    },
+    "273": {
+        "meaning": "偶然に",
+        "part_of_speech": "",
+        "pronunciation": "[chˈæns]",
+        "word": "by chance"
+    },
+    "274": {
+        "meaning": "（疑問文で）もしかして",
+        "part_of_speech": "",
+        "pronunciation": "[chˈæns]",
+        "word": "by any chance"
+    },
+    "275": {
+        "meaning": "当然のこととして",
+        "part_of_speech": "",
+        "pronunciation": "[kˈɔːrs]",
+        "word": "as a matter of course"
+    },
+    "276": {
+        "meaning": "実を言うと、実際は",
+        "part_of_speech": "",
+        "pronunciation": "[fˈækt]",
+        "word": "as a matter of fact"
+    },
+    "277": {
+        "meaning": "ある距離を置いて",
+        "part_of_speech": "",
+        "pronunciation": "[dˈɪstəns]",
+        "word": "at a distance"
+    },
+    "278": {
+        "meaning": "遠方に［で］",
+        "part_of_speech": "",
+        "pronunciation": "[dˈɪstəns]",
+        "word": "in the distance"
+    },
+    "279": {
+        "meaning": "裏返して、ひっくり返して",
+        "part_of_speech": "",
+        "pronunciation": "[ˈaʊt]",
+        "word": "inside out"
+    },
+    "280": {
+        "meaning": "逆さまに、ひっくり返って",
+        "part_of_speech": "",
+        "pronunciation": "[dˈaʊn]",
+        "word": "upside down"
+    },
+    "281": {
+        "meaning": "AにBを供給する",
+        "part_of_speech": "",
+        "pronunciation": "[bˈiː]",
+        "word": "provide A with B"
+    },
+    "282": {
+        "meaning": "AにBを供給する",
+        "part_of_speech": "",
+        "pronunciation": "[bˈiː]",
+        "word": "supply A with B"
+    },
+    "283": {
+        "meaning": "AをBと間違える",
+        "part_of_speech": "",
+        "pronunciation": "[bˈiː]",
+        "word": "mistake A for B"
+    },
+    "284": {
+        "meaning": "AをBだと（誤って）思う［間違える］",
+        "part_of_speech": "",
+        "pronunciation": "[bˈiː]",
+        "word": "take A for B"
+    },
+    "285": {
+        "meaning": "AをBと見なす",
+        "part_of_speech": "",
+        "pronunciation": "[bˈiː]",
+        "word": "look on/upon A as B"
+    },
+    "286": {
+        "meaning": "AをBと見なす",
+        "part_of_speech": "",
+        "pronunciation": "[bˈiː]",
+        "word": "think of A as B"
+    },
+    "287": {
+        "meaning": "AをBと区別する",
+        "part_of_speech": "",
+        "pronunciation": "[bˈiː]",
+        "word": "distinguish A from B"
+    },
+    "288": {
+        "meaning": "AとBを区別する",
+        "part_of_speech": "",
+        "pronunciation": "[bˈiː]",
+        "word": "tell A from B"
+    },
+    "289": {
+        "meaning": "～に参加する",
+        "part_of_speech": "",
+        "pronunciation": "[ɪn]",
+        "word": "participate in ～"
+    },
+    "290": {
+        "meaning": "～に参加する",
+        "part_of_speech": "",
+        "pronunciation": "[ɪn]",
+        "word": "take part in ～"
+    },
+    "291": {
+        "meaning": "～の埋め合わせをする、～を補償する",
+        "part_of_speech": "",
+        "pronunciation": "[fˈɔːr]",
+        "word": "compensate for ～"
+    },
+    "292": {
+        "meaning": "①～を構成する、～を作り上げる ②仲直りをする ③～の埋め合わせをする",
+        "part_of_speech": "",
+        "pronunciation": "[ˈʌp]",
+        "word": "make up (～)"
+    },
+    "293": {
+        "meaning": "①～の世話をする ②～を好む、～を望む",
+        "part_of_speech": "",
+        "pronunciation": "[fˈɔːr]",
+        "word": "care for ～"
+    },
+    "294": {
+        "meaning": "～の世話をする",
+        "part_of_speech": "",
+        "pronunciation": "[ˈæftɚ]",
+        "word": "look after ～"
+    },
+    "295": {
+        "meaning": "①（予定の所に）現れる ②目立つ、～を目立たせる",
+        "part_of_speech": "",
+        "pronunciation": "[ˈʌp]",
+        "word": "show up (～)"
+    },
+    "296": {
+        "meaning": "①現れる、起こる ②（ガス・音量など）を大きくする、～を探し出す",
+        "part_of_speech": "",
+        "pronunciation": "[ˈʌp]",
+        "word": "turn up (～)"
+    },
+    "297": {
+        "meaning": "～にある",
+        "part_of_speech": "",
+        "pronunciation": "[ɪn]",
+        "word": "consist in ～"
+    },
+    "298": {
+        "meaning": "～にある",
+        "part_of_speech": "",
+        "pronunciation": "[ɪn]",
+        "word": "lie in ～"
+    },
+    "299": {
+        "meaning": "①屈服する ②～を提出する",
+        "part_of_speech": "",
+        "pronunciation": "[ɪn]",
+        "word": "give in (～)"
+    },
+    "300": {
+        "meaning": "（～に）屈服する、（～に）道を譲る",
+        "part_of_speech": "",
+        "pronunciation": "[tˈuː]",
+        "word": "give way (to ～)"
+    },
+    "301": {
+        "meaning": "際立つ、目立つ",
+        "part_of_speech": "",
+        "pronunciation": "[ˈaʊt]",
+        "word": "stand out"
+    },
+    "302": {
+        "meaning": "突き出る、目立つ",
+        "part_of_speech": "",
+        "pronunciation": "[ˈaʊt]",
+        "word": "stick out"
+    },
+    "303": {
+        "meaning": "～にくっつく、～に固執［執着］する",
+        "part_of_speech": "",
+        "pronunciation": "[tˈuː]",
+        "word": "cling to ～"
+    },
+    "304": {
+        "meaning": "（主義・決定など）を堅持する、～にくっつく",
+        "part_of_speech": "",
+        "pronunciation": "[tˈuː]",
+        "word": "stick to ～"
+    },
+    "305": {
+        "meaning": "～に頼る、～を当てする",
+        "part_of_speech": "",
+        "pronunciation": "[kˈaʊnt]",
+        "word": "count on/upon ～"
+    },
+    "306": {
+        "meaning": "～に基づく、～に頼る",
+        "part_of_speech": "",
+        "pronunciation": "[rˈɛst]",
+        "word": "rest on/upon"
+    },
+    "307": {
+        "meaning": "～に気をつける",
+        "part_of_speech": "",
+        "pronunciation": "[fˈɔːr]",
+        "word": "look out for ～"
+    },
+    "308": {
+        "meaning": "～に気をつける",
+        "part_of_speech": "",
+        "pronunciation": "[fˈɔːr]",
+        "word": "watch out for ～"
+    },
+    "309": {
+        "meaning": "～を引き渡す、～を手渡す",
+        "part_of_speech": "",
+        "pronunciation": "[ˈoʊvɚ]",
+        "word": "hand over ～"
+    },
+    "310": {
+        "meaning": "①～を引き渡す、～を譲る ②～をひっくり返す、（ページなど）をめくる、ひっくり返る",
+        "part_of_speech": "",
+        "pronunciation": "[ˈoʊvɚ]",
+        "word": "turn over ～"
+    },
+    "311": {
+        "meaning": "～にさかのぼる、～に始まる",
+        "part_of_speech": "",
+        "pronunciation": "[tˈuː]",
+        "word": "date back to ～"
+    },
+    "312": {
+        "meaning": "～から始まる、～にさかのぼる",
+        "part_of_speech": "",
+        "pronunciation": "[frˈʌm]",
+        "word": "date from ～"
+    },
+    "313": {
+        "meaning": "～を蓄える、～をわきに置く、～を取っておく",
+        "part_of_speech": "",
+        "pronunciation": "[əsˈaɪd]",
+        "word": "put aside ～"
+    },
+    "314": {
+        "meaning": "～を蓄える、～を取っておく、～をわきに置く",
+        "part_of_speech": "",
+        "pronunciation": "[əsˈaɪd]",
+        "word": "set aside ～"
+    },
+    "315": {
+        "meaning": "①（寝ないで）起きている ②（寝た状態から）上半身を起こす ③きちんと座る",
+        "part_of_speech": "",
+        "pronunciation": "[ˈʌp]",
+        "word": "sit up"
+    },
+    "316": {
+        "meaning": "（寝ないで）起きている",
+        "part_of_speech": "",
+        "pronunciation": "[ˈʌp]",
+        "word": "stay up"
+    },
+    "317": {
+        "meaning": "～を制止する、（真相など）を隠す",
+        "part_of_speech": "",
+        "pronunciation": "[bˈæk]",
+        "word": "hold back ～"
+    },
+    "318": {
+        "meaning": "（真相など）を隠す、～を制止する",
+        "part_of_speech": "",
+        "pronunciation": "[bˈæk]",
+        "word": "keep back ～"
+    },
+    "319": {
+        "meaning": "～を気の毒に思う、～に同情する",
+        "part_of_speech": "",
+        "pronunciation": "[fˈɔːr]",
+        "word": "feel sorry for ～"
+    },
+    "320": {
+        "meaning": "～に同情する",
+        "part_of_speech": "",
+        "pronunciation": "[ˈɑːn]",
+        "word": "take/have pity on ～"
+    },
+    "321": {
+        "meaning": "～に同情する",
+        "part_of_speech": "",
+        "pronunciation": "[wˈɪdh]",
+        "word": "sympathize with ～"
+    },
+    "322": {
+        "meaning": "～を誇り［自慢］に思う",
+        "part_of_speech": "",
+        "pronunciation": "[ɪn]",
+        "word": "take pride in ～"
+    },
+    "323": {
+        "meaning": "～を誇り［自慢］に思う",
+        "part_of_speech": "",
+        "pronunciation": "[ˈɑːn]",
+        "word": "pride oneself on ～"
+    },
+    "324": {
+        "meaning": "～に屈する",
+        "part_of_speech": "",
+        "pronunciation": "[tˈuː]",
+        "word": "surrender to ～"
+    },
+    "325": {
+        "meaning": "～に屈する、～に道を譲る",
+        "part_of_speech": "",
+        "pronunciation": "[tˈuː]",
+        "word": "yield to ～"
+    },
+    "326": {
+        "meaning": "～にとって不可欠である",
+        "part_of_speech": "",
+        "pronunciation": "[tˈuː]",
+        "word": "be essential to ～"
+    },
+    "327": {
+        "meaning": "～にとって不可欠である",
+        "part_of_speech": "",
+        "pronunciation": "[bˈiː]",
+        "word": "be indispensable to/for ～"
+    },
+    "328": {
+        "meaning": "～に等しい",
+        "part_of_speech": "",
+        "pronunciation": "[tˈuː]",
+        "word": "be equal to ～"
+    },
+    "329": {
+        "meaning": "～に等しい",
+        "part_of_speech": "",
+        "pronunciation": "[tˈuː]",
+        "word": "be equivalent to ～"
+    },
+    "330": {
+        "meaning": "～しがちである",
+        "part_of_speech": "",
+        "pronunciation": "[dˈuː]",
+        "word": "be apt to do"
+    },
+    "331": {
+        "meaning": "～する傾向がある、～したい気がする",
+        "part_of_speech": "",
+        "pronunciation": "[dˈuː]",
+        "word": "be inclined to do"
+    },
+    "332": {
+        "meaning": "ある意味では、ある点で",
+        "part_of_speech": "",
+        "pronunciation": "[sˈɛns]",
+        "word": "in a sense"
+    },
+    "333": {
+        "meaning": "ある意味では、ある点で",
+        "part_of_speech": "",
+        "pronunciation": "[wˈeɪ]",
+        "word": "in a way"
+    },
+    "334": {
+        "meaning": "まず第一に",
+        "part_of_speech": "",
+        "pronunciation": "[ˈɔːl]",
+        "word": "first of all"
+    },
+    "335": {
+        "meaning": "まず第一に",
+        "part_of_speech": "",
+        "pronunciation": "[plˈeɪs]",
+        "word": "in the first place"
+    },
+    "336": {
+        "meaning": "行ったり来たり、前後［左右］に",
+        "part_of_speech": "",
+        "pronunciation": "[fˈɔːrth]",
+        "word": "back and forth"
+    },
+    "337": {
+        "meaning": "行ったり来たり、上下に",
+        "part_of_speech": "",
+        "pronunciation": "[dˈaʊn]",
+        "word": "up and down"
+    },
+    "338": {
+        "meaning": "現在は、目下",
+        "part_of_speech": "",
+        "pronunciation": "[prˈɛzənt]",
+        "word": "at present"
+    },
+    "339": {
+        "meaning": "（現在時制で）現在は、（過去時制で）ちょうどその時",
+        "part_of_speech": "",
+        "pronunciation": "[mˈoʊmənt]",
+        "word": "at the moment"
+    },
+    "340": {
+        "meaning": "要するに、つまり",
+        "part_of_speech": "",
+        "pronunciation": "[wˈɝd]",
+        "word": "in a word"
+    },
+    "341": {
+        "meaning": "つまり、手短に言えば",
+        "part_of_speech": "",
+        "pronunciation": "[shˈɔːrt]",
+        "word": "in short"
+    },
+    "342": {
+        "meaning": "一般的に言えば",
+        "part_of_speech": "",
+        "pronunciation": "[spˈiːkɪng]",
+        "word": "generally speaking"
+    },
+    "343": {
+        "meaning": "全体的には、概して",
+        "part_of_speech": "",
+        "pronunciation": "[hhˈoʊl]",
+        "word": "on the whole"
+    },
+    "344": {
+        "meaning": "全体的には、概して",
+        "part_of_speech": "",
+        "pronunciation": "[ˈɔːl]",
+        "word": "all in all"
+    },
+    "345": {
+        "meaning": "理論的に（は）、原則的に（は）",
+        "part_of_speech": "",
+        "pronunciation": "[prˈɪnsəpəl]",
+        "word": "in principle"
+    },
+    "346": {
+        "meaning": "理論上は",
+        "part_of_speech": "",
+        "pronunciation": "[thˈɪriː]",
+        "word": "in theory"
+    },
+    "347": {
+        "meaning": "ぜひとも",
+        "part_of_speech": "",
+        "pronunciation": "[kˈɑːst]",
+        "word": "at all cost(s)/any cost"
+    },
+    "348": {
+        "meaning": "①ぜひとも、必ず ②（承諾の返事として）ぜひどうぞ",
+        "part_of_speech": "",
+        "pronunciation": "[mˈiːnz]",
+        "word": "by all means"
+    },
+    "349": {
+        "meaning": "いわば",
+        "part_of_speech": "",
+        "pronunciation": "[wˈɝ]",
+        "word": "as it were"
+    },
+    "350": {
+        "meaning": "いわば",
+        "part_of_speech": "",
+        "pronunciation": "[spˈiːk]",
+        "word": "so to speak"
+    },
+    "351": {
+        "meaning": "～としては、～に関する限りは",
+        "part_of_speech": "",
+        "pronunciation": "[pˈɑːrt]",
+        "word": "for one's (own) part"
+    },
+    "352": {
+        "meaning": "～の側での、～としては",
+        "part_of_speech": "",
+        "pronunciation": "[pˈɑːrt]",
+        "word": "on one's part"
+    },
+    "353": {
+        "meaning": "当分の間（は）、差し当たり",
+        "part_of_speech": "",
+        "pronunciation": "[prˈɛzənt]",
+        "word": "for the present"
+    },
+    "354": {
+        "meaning": "当分の間（は）、差し当たり",
+        "part_of_speech": "",
+        "pronunciation": "[bˈiːɪng]",
+        "word": "for the time being"
+    },
+    "355": {
+        "meaning": "（距離・時間的に）すぐ近くに",
+        "part_of_speech": "",
+        "pronunciation": "[hhˈænd]",
+        "word": "close/near at hand"
+    },
+    "356": {
+        "meaning": "（距離・時間的に）すぐ近くに",
+        "part_of_speech": "",
+        "pronunciation": "[kˈɔːrnɚ]",
+        "word": "(just) around the corner"
+    },
+    "357": {
+        "meaning": "～にもかかわらず",
+        "part_of_speech": "",
+        "pronunciation": "[ˈɔːl]",
+        "word": "for all ～"
+    },
+    "358": {
+        "meaning": "～にもかかわらず",
+        "part_of_speech": "",
+        "pronunciation": "[ˈɔːl]",
+        "word": "with all ～"
+    },
+    "359": {
+        "meaning": "（人・物）～について言えば、～に関する限り",
+        "part_of_speech": "",
+        "pronunciation": "[fˈɔːr]",
+        "word": "as for ～"
+    },
+    "360": {
+        "meaning": "（物）～に関しては",
+        "part_of_speech": "",
+        "pronunciation": "[tˈuː]",
+        "word": "as to ～"
+    },
+    "361": {
+        "meaning": "～は言うまでもなく",
+        "part_of_speech": "",
+        "pronunciation": "[mˈɛnshən]",
+        "word": "not to mention ～"
+    },
+    "362": {
+        "meaning": "～は言うまでもなく",
+        "part_of_speech": "",
+        "pronunciation": "[ˈʌv]",
+        "word": "to say nothing of ～"
+    },
+    "363": {
+        "meaning": "～に依存している",
+        "part_of_speech": "",
+        "pronunciation": "[bˈiː]",
+        "word": "be dependent on/upon ～"
+    },
+    "364": {
+        "meaning": "～から独立している",
+        "part_of_speech": "",
+        "pronunciation": "[ˈʌv]",
+        "word": "be independent of ～"
+    },
+    "365": {
+        "meaning": "整頓されて、順調で、適切で",
+        "part_of_speech": "",
+        "pronunciation": "[ˈɔːrdɚ]",
+        "word": "in order"
+    },
+    "366": {
+        "meaning": "故障して、順序が狂って",
+        "part_of_speech": "",
+        "pronunciation": "[ˈɔːrdɚ]",
+        "word": "out of order"
+    },
+    "367": {
+        "meaning": "～を見下す",
+        "part_of_speech": "",
+        "pronunciation": "[lˈʊk]",
+        "word": "look down on/upon ～"
+    },
+    "368": {
+        "meaning": "～を尊敬する",
+        "part_of_speech": "",
+        "pronunciation": "[tˈuː]",
+        "word": "look up to ～"
+    },
+    "369": {
+        "meaning": "①（couldを伴って）～があればありがたい ②（受動態で）～をすませた、～を縁を切った ③（whatを使った疑問文・否定文で）を処理［処置］する",
+        "part_of_speech": "",
+        "pronunciation": "[wˈɪdh]",
+        "word": "do with ～"
+    },
+    "370": {
+        "meaning": "～なしですます",
+        "part_of_speech": "",
+        "pronunciation": "[wɪthˈaʊt]",
+        "word": "do without ～"
+    },
+    "371": {
+        "meaning": "見えて、視界に入って",
+        "part_of_speech": "",
+        "pronunciation": "[sˈaɪt]",
+        "word": "in/within sight"
+    },
+    "372": {
+        "meaning": "見えなくて、視界から消えて",
+        "part_of_speech": "",
+        "pronunciation": "[sˈaɪt]",
+        "word": "out of sight"
+    },
+    "373": {
+        "meaning": "くつろいで",
+        "part_of_speech": "",
+        "pronunciation": "[ˈiːz]",
+        "word": "at one's ease"
+    },
+    "374": {
+        "meaning": "不安で、落ち着かないで",
+        "part_of_speech": "",
+        "pronunciation": "[ˈiːz]",
+        "word": "ill at ease"
+    },
+    "375": {
+        "meaning": "①～に取り組む、～に作用する ②（命令・信念など）に従って行動する",
+        "part_of_speech": "",
+        "pronunciation": "[ˈækt]",
+        "word": "act on/upon ～"
+    },
+    "376": {
+        "meaning": "①押し入る、口を挟む ②～を慣らす",
+        "part_of_speech": "",
+        "pronunciation": "[ɪn]",
+        "word": "break in ～"
+    },
+    "377": {
+        "meaning": "①（火事・戦争などが）起こる ②（汗・吹き出物などが）出る、急にしだす",
+        "part_of_speech": "",
+        "pronunciation": "[ˈaʊt]",
+        "word": "break out"
+    },
+    "378": {
+        "meaning": "①ばらばらになる［解散する］、～をばらばらにする［解散させる］ ②（人が）別れる、（関係などが）終わる、～を終わらせる",
+        "part_of_speech": "",
+        "pronunciation": "[ˈʌp]",
+        "word": "break up ～"
+    },
+    "379": {
+        "meaning": "①～を必要とする、～を求める ②（人）を誘い［迎え］に行く、（物）を取りに行く",
+        "part_of_speech": "",
+        "pronunciation": "[fˈɔːr]",
+        "word": "call for ～"
+    },
+    "380": {
+        "meaning": "①（人）を訪問する ②～に要求する",
+        "part_of_speech": "",
+        "pronunciation": "[kˈɔːl]",
+        "word": "call on/upon ～"
+    },
+    "381": {
+        "meaning": "①～を偶然見つける、～に偶然出会う ②（考えなどが）（相手に）伝わる［理解される］",
+        "part_of_speech": "",
+        "pronunciation": "[əkrˈɔːs]",
+        "word": "come across ～"
+    },
+    "382": {
+        "meaning": "①～に達する、～に来る ②（～to do）…するようになる③意識を回復する、正気に戻る",
+        "part_of_speech": "",
+        "pronunciation": "[tˈuː]",
+        "word": "come to ～"
+    },
+    "383": {
+        "meaning": "①～を配る、～を発する ②（供給物・力などが）尽きる［なくなる］",
+        "part_of_speech": "",
+        "pronunciation": "[ˈaʊt]",
+        "word": "give out ～"
+    },
+    "384": {
+        "meaning": "①（時などが）たつ、通り過ぎる ②～の名で通る［知られる］、～によって行動［判断］する",
+        "part_of_speech": "",
+        "pronunciation": "[bˈaɪ]",
+        "word": "go by ～"
+    },
+    "385": {
+        "meaning": "①出かける、去る、（電灯などが）消える ②（仕掛けが）作動する、（爆薬が）爆発する、（銃などが）発射される",
+        "part_of_speech": "",
+        "pronunciation": "[ˈɔːf]",
+        "word": "go off"
+    },
+    "386": {
+        "meaning": "①（状況などが）続く、（時間が）過ぎる ②（進行形で）起こる、行われる ③（旅行など）に出かける",
+        "part_of_speech": "",
+        "pronunciation": "[ˈɑːn]",
+        "word": "go on ～"
+    },
+    "387": {
+        "meaning": "①出かける②（灯火などが）消える、気絶する、死ぬ",
+        "part_of_speech": "",
+        "pronunciation": "[ˈaʊt]",
+        "word": "go out"
+    },
+    "388": {
+        "meaning": "①～に詳細に目を通す、～を調べる ②～を復習する、～を繰り返す",
+        "part_of_speech": "",
+        "pronunciation": "[ˈoʊvɚ]",
+        "word": "go over ～"
+    },
+    "389": {
+        "meaning": "①～と付き合う、～と一緒に行く ②～に似合う",
+        "part_of_speech": "",
+        "pronunciation": "[wˈɪdh]",
+        "word": "go with ～"
+    },
+    "390": {
+        "meaning": "①（手など）を差し出す ②（希望など）を抱かせる、持ちこたえる［耐える］",
+        "part_of_speech": "",
+        "pronunciation": "[ˈaʊt]",
+        "word": "hold out ～"
+    },
+    "391": {
+        "meaning": "①～を持ち上げる、～を支える、持ちこたえる ②～を遅らせる ③～に強盗に入る",
+        "part_of_speech": "",
+        "pronunciation": "[ˈʌp]",
+        "word": "hold up ～"
+    },
+    "392": {
+        "meaning": "①～を常食にする ②（～の収入・金額）で生活する ③生き続ける",
+        "part_of_speech": "",
+        "pronunciation": "[ˈɑːn]",
+        "word": "live on ～"
+    },
+    "393": {
+        "meaning": "①～の方を見る、～に気をつける ②～に頼る、～を当てにする",
+        "part_of_speech": "",
+        "pronunciation": "[tˈuː]",
+        "word": "look to ～"
+    },
+    "394": {
+        "meaning": "①（辞書などで）～を調べる ②（人）を訪ねる ③（景気などが）上向く［好転する］",
+        "part_of_speech": "",
+        "pronunciation": "[ˈʌp]",
+        "word": "look up ～"
+    },
+    "395": {
+        "meaning": "①（火・明かりなど）を消す ②～を出す",
+        "part_of_speech": "",
+        "pronunciation": "[ˈaʊt]",
+        "word": "put out ～"
+    },
+    "396": {
+        "meaning": "①定住する、落ち着く ②（腰を据えて）始める",
+        "part_of_speech": "",
+        "pronunciation": "[dˈaʊn]",
+        "word": "settle down"
+    },
+    "397": {
+        "meaning": "①傍観する、待機する ②～を支持［擁護］する、（約束など）を守る",
+        "part_of_speech": "",
+        "pronunciation": "[bˈaɪ]",
+        "word": "stand by ～"
+    },
+    "398": {
+        "meaning": "①～意味する、～の略である ②（否定文・疑問文で）～を許容する、を我慢する",
+        "part_of_speech": "",
+        "pronunciation": "[fˈɔːr]",
+        "word": "stand for ～"
+    },
+    "399": {
+        "meaning": "①～を取り入れる、～を理解する ②～をだます ③～を見物をする",
+        "part_of_speech": "",
+        "pronunciation": "[ɪn]",
+        "word": "take in ～"
+    },
+    "400": {
+        "meaning": "①～を引き受ける、～を雇う ②（様相・色・性質など）を呈する［帯びる］",
+        "part_of_speech": "",
+        "pronunciation": "[ˈɑːn]",
+        "word": "take on ～"
+    },
+    "401": {
+        "meaning": "（習慣的に）～を始める、～にふける",
+        "part_of_speech": "",
+        "pronunciation": "[tˈuː]",
+        "word": "take to ～"
+    },
+    "402": {
+        "meaning": "①（場所・時間）を取る、～を取り上げる ②（仕事・趣味など）を始める",
+        "part_of_speech": "",
+        "pronunciation": "[ˈʌp]",
+        "word": "take up ～"
+    },
+    "403": {
+        "meaning": "①～を却下［拒絶］する ②（音量・火力など）を小さくする",
+        "part_of_speech": "",
+        "pronunciation": "[dˈaʊn]",
+        "word": "turn down ～"
+    },
+    "404": {
+        "meaning": "①～を提出する ②～を引き渡す、～を返却する",
+        "part_of_speech": "",
+        "pronunciation": "[ɪn]",
+        "word": "turn in ～"
+    },
+    "405": {
+        "meaning": "①～のほうへ進む ②～に寄与する［役立つ］",
+        "part_of_speech": "",
+        "pronunciation": "[fˈɔːr]",
+        "word": "make for ～"
+    },
+    "406": {
+        "meaning": "①（通例canを伴い、否定文・疑問文で）～を理解する ②（通例canを伴って）～を見分ける ③（書類・小切手など）を作成する",
+        "part_of_speech": "",
+        "pronunciation": "[ˈaʊt]",
+        "word": "make out ～"
+    },
+    "407": {
+        "meaning": "①～を受ける、～を経験する ②～と（約束して）会う、～と会見する",
+        "part_of_speech": "",
+        "pronunciation": "[wˈɪdh]",
+        "word": "meet with ～"
+    },
+    "408": {
+        "meaning": "①～を扶養する ②～に備える、（法律が）～を規定する",
+        "part_of_speech": "",
+        "pronunciation": "[fˈɔːr]",
+        "word": "provide for ～"
+    },
+    "409": {
+        "meaning": "①～を置く ②～を鎮める［抑える］",
+        "part_of_speech": "",
+        "pronunciation": "[dˈaʊn]",
+        "word": "put down ～"
+    },
+    "410": {
+        "meaning": "①（車が）～をひく ②（～から）あふれる",
+        "part_of_speech": "",
+        "pronunciation": "[ˈoʊvɚ]",
+        "word": "run over ～"
+    },
+    "411": {
+        "meaning": "①出発する ②～し始める ③～を並べる、～を設計する",
+        "part_of_speech": "",
+        "pronunciation": "[ˈaʊt]",
+        "word": "set out ～"
+    },
+    "412": {
+        "meaning": "①～のため［結果］である ②～する予定である",
+        "part_of_speech": "",
+        "pronunciation": "[dˈuː]",
+        "word": "be due to do"
+    },
+    "413": {
+        "meaning": "①～まで ②～次第である、～の責任である ③（悪いこと）をしようとしている",
+        "part_of_speech": "",
+        "pronunciation": "[tˈuː]",
+        "word": "up to ～"
+    },
+    "414": {
+        "meaning": "①（名詞の前に置いて）一般の、全体としての ②逃走中で、逮捕されないで",
+        "part_of_speech": "",
+        "pronunciation": "[lˈɑːrjh]",
+        "word": "at large"
+    },
+    "415": {
+        "meaning": "①事実上、実際は ②（法律などが）実施されて",
+        "part_of_speech": "",
+        "pronunciation": "[ɪfˈɛkt]",
+        "word": "in effect"
+    },
+    "416": {
+        "meaning": "①～も同然、ほとんど～ ②～以外すべて",
+        "part_of_speech": "",
+        "pronunciation": "[bˈʌt]",
+        "word": "all but ～"
+    },
+    "417": {
+        "meaning": "①詳細に、長々と②とうとう、ついに",
+        "part_of_speech": "",
+        "pronunciation": "[lˈɛngkth]",
+        "word": "at length"
+    },
+    "418": {
+        "meaning": "①（場所・位置）～の次の［に］ ②（否定を表す語の前に置いて）ほとんど～",
+        "part_of_speech": "",
+        "pronunciation": "[tˈuː]",
+        "word": "next to ～"
+    },
+    "419": {
+        "meaning": "①連続して ②直立して、垂直にして",
+        "part_of_speech": "",
+        "pronunciation": "[ˈɛnd]",
+        "word": "on end"
+    },
+    "420": {
+        "meaning": "①～経由で ②～として、～のつもりで（の）",
+        "part_of_speech": "",
+        "pronunciation": "[ˈʌv]",
+        "word": "by way of ～"
+    },
+    "421": {
+        "meaning": "～を増やす",
+        "part_of_speech": "",
+        "pronunciation": "[tˈuː]",
+        "word": "add to ～"
+    },
+    "422": {
+        "meaning": "（環境など）に順応する［慣れる］",
+        "part_of_speech": "",
+        "pronunciation": "[tˈuː]",
+        "word": "adapt to ～"
+    },
+    "423": {
+        "meaning": "～に反対する",
+        "part_of_speech": "",
+        "pronunciation": "[tˈuː]",
+        "word": "object to ～"
+    },
+    "424": {
+        "meaning": "～を認める［告白する］",
+        "part_of_speech": "",
+        "pronunciation": "[tˈuː]",
+        "word": "admit to ～"
+    },
+    "425": {
+        "meaning": "～と一致する、～に従う［合わせる］",
+        "part_of_speech": "",
+        "pronunciation": "[kənfˈɔːrm]",
+        "word": "conform to/with ～"
+    },
+    "426": {
+        "meaning": "（手段など）に訴える［頼る］",
+        "part_of_speech": "",
+        "pronunciation": "[tˈuː]",
+        "word": "resort to ～"
+    },
+    "427": {
+        "meaning": "～に沿って進む、～から離れない、～に従う",
+        "part_of_speech": "",
+        "pronunciation": "[tˈuː]",
+        "word": "keep to ～"
+    },
+    "428": {
+        "meaning": "①～に到着する ②～できる、～するようになる",
+        "part_of_speech": "",
+        "pronunciation": "[tˈuː]",
+        "word": "get to ～"
+    },
+    "429": {
+        "meaning": "（主義・規則など）に忠実に従う、～にくっつく",
+        "part_of_speech": "",
+        "pronunciation": "[tˈuː]",
+        "word": "adhere to ～"
+    },
+    "430": {
+        "meaning": "～を熟考［反省］する",
+        "part_of_speech": "",
+        "pronunciation": "[rəflˈɛkt]",
+        "word": "reflect on/upon ～"
+    },
+    "431": {
+        "meaning": "～を（どれにするか）決める、（複数の選択肢から）～に決める",
+        "part_of_speech": "",
+        "pronunciation": "[dˌɪsˈaɪd]",
+        "word": "decide on/upon ～"
+    },
+    "432": {
+        "meaning": "（責任・仕事などが）～に降りかかる、（休日などが）～に当たる",
+        "part_of_speech": "",
+        "pronunciation": "[fˈɔːl]",
+        "word": "fall on/upon ～"
+    },
+    "433": {
+        "meaning": "～を常食［餌］にする",
+        "part_of_speech": "",
+        "pronunciation": "[ˈɑːn]",
+        "word": "feed on ～"
+    },
+    "434": {
+        "meaning": "～に偶然出会う、～を偶然見つける、～にぶつかる",
+        "part_of_speech": "",
+        "pronunciation": "[ˈɪntuː]",
+        "word": "run into ～"
+    },
+    "435": {
+        "meaning": "①～に侵入する②急に～をしだす",
+        "part_of_speech": "",
+        "pronunciation": "[ˈɪntuː]",
+        "word": "break into ～"
+    },
+    "436": {
+        "meaning": "（契約など）を取り結ぶ、（議論など）を始める",
+        "part_of_speech": "",
+        "pronunciation": "[ˈɪntuː]",
+        "word": "enter into ～"
+    },
+    "437": {
+        "meaning": "急に～をしだす、突然～に入る",
+        "part_of_speech": "",
+        "pronunciation": "[ˈɪntuː]",
+        "word": "burst into ～"
+    },
+    "438": {
+        "meaning": "～を処分する、～を平らげる",
+        "part_of_speech": "",
+        "pronunciation": "[ˈʌv]",
+        "word": "dispose of ～"
+    },
+    "439": {
+        "meaning": "～に賛成する、～を承認する",
+        "part_of_speech": "",
+        "pronunciation": "[ˈʌv]",
+        "word": "approve of ～"
+    },
+    "440": {
+        "meaning": "～を自慢する、～を誇らしげに話す",
+        "part_of_speech": "",
+        "pronunciation": "[bˈoʊst]",
+        "word": "boast of/about ～"
+    },
+    "441": {
+        "meaning": "（what, whatever を主語にして） ～はどうなるか",
+        "part_of_speech": "",
+        "pronunciation": "[ˈʌv]",
+        "word": "become of ～"
+    },
+    "442": {
+        "meaning": "～に由来する、～から出ている",
+        "part_of_speech": "",
+        "pronunciation": "[frˈʌm]",
+        "word": "derive from ～"
+    },
+    "443": {
+        "meaning": "～を目指す、～を狙う",
+        "part_of_speech": "",
+        "pronunciation": "[ˈæt]",
+        "word": "aim at ～"
+    },
+    "444": {
+        "meaning": "～の邪魔をする、～を妨げる",
+        "part_of_speech": "",
+        "pronunciation": "[wˈɪdh]",
+        "word": "interfere with ～"
+    },
+    "445": {
+        "meaning": "（物）を（しぶしぶ）手放す",
+        "part_of_speech": "",
+        "pronunciation": "[wˈɪdh]",
+        "word": "part with ～"
+    },
+    "446": {
+        "meaning": "～を切望する",
+        "part_of_speech": "",
+        "pronunciation": "[fˈɔːr]",
+        "word": "long for ～"
+    },
+    "447": {
+        "meaning": "（人）を呼ぶ、（物）を取り寄せる",
+        "part_of_speech": "",
+        "pronunciation": "[fˈɔːr]",
+        "word": "send for ～"
+    },
+    "448": {
+        "meaning": "～に取りかかる、～に精を出す",
+        "part_of_speech": "",
+        "pronunciation": "[əbˈaʊt]",
+        "word": "go about ～"
+    },
+    "449": {
+        "meaning": "①～を偶然見つける、～に偶然で会う ②～を走って横切る",
+        "part_of_speech": "",
+        "pronunciation": "[əkrˈɔːs]",
+        "word": "run across ～"
+    },
+    "450": {
+        "meaning": "最後には～になる",
+        "part_of_speech": "",
+        "pronunciation": "[ˈʌp]",
+        "word": "end up"
+    },
+    "451": {
+        "meaning": "～を使い果たす",
+        "part_of_speech": "",
+        "pronunciation": "[ˈʌp]",
+        "word": "use up ～"
+    },
+    "452": {
+        "meaning": "（～を）要約する、～を合計する",
+        "part_of_speech": "",
+        "pronunciation": "[ˈʌp]",
+        "word": "sum up ～"
+    },
+    "453": {
+        "meaning": "（天候が）晴れる、（疑念・不明点など）を明らかにする",
+        "part_of_speech": "",
+        "pronunciation": "[ˈʌp]",
+        "word": "clear up ～"
+    },
+    "454": {
+        "meaning": "（人）を拘束する、～を固く縛る、提携する",
+        "part_of_speech": "",
+        "pronunciation": "[ˈʌp]",
+        "word": "tie up ～"
+    },
+    "455": {
+        "meaning": "元気づく、～を元気づける［応援する］",
+        "part_of_speech": "",
+        "pronunciation": "[ˈʌp]",
+        "word": "cheer up ～"
+    },
+    "456": {
+        "meaning": "爆発する、かっとなる、～を爆破する",
+        "part_of_speech": "",
+        "pronunciation": "[ˈʌp]",
+        "word": "blow up ～"
+    },
+    "457": {
+        "meaning": "（～に）電話をかける、（記憶・勇気など）を呼び起こす",
+        "part_of_speech": "",
+        "pronunciation": "[ˈʌp]",
+        "word": "call up ～"
+    },
+    "458": {
+        "meaning": "話をやめる、～を散らせる",
+        "part_of_speech": "",
+        "pronunciation": "[ˈʌp]",
+        "word": "shut up ～"
+    },
+    "459": {
+        "meaning": "①近づく、（壇上などに）上がる ②（量・速度など）を増す、（活動など）を促進する",
+        "part_of_speech": "",
+        "pronunciation": "[ˈʌp]",
+        "word": "step up ～"
+    },
+    "460": {
+        "meaning": "～（の量）を減らす、～を切り詰める",
+        "part_of_speech": "",
+        "pronunciation": "[ˈɑːn]",
+        "word": "cut down/back (on) ～"
+    },
+    "461": {
+        "meaning": "（～の）速度を落とす、ペースが落ちる",
+        "part_of_speech": "",
+        "pronunciation": "[dˈaʊn]",
+        "word": "slow down ～"
+    },
+    "462": {
+        "meaning": "①～を分解する、～を壊す ②故障する、取り乱す、肉体的［精神的］に参る",
+        "part_of_speech": "",
+        "pronunciation": "[dˈaʊn]",
+        "word": "break down ～"
+    },
+    "463": {
+        "meaning": "～を（子孫［後世］に）伝える",
+        "part_of_speech": "",
+        "pronunciation": "[dˈaʊn]",
+        "word": "hand down ～"
+    },
+    "464": {
+        "meaning": "～を書き留める、（建築など）を取り壊す",
+        "part_of_speech": "",
+        "pronunciation": "[dˈaʊn]",
+        "word": "take down ～"
+    },
+    "465": {
+        "meaning": "～を全焼させる、（建物が）全焼する",
+        "part_of_speech": "",
+        "pronunciation": "[dˈaʊn]",
+        "word": "burn down ～"
+    },
+    "466": {
+        "meaning": "現れる、ばれる、出版される",
+        "part_of_speech": "",
+        "pronunciation": "[ˈaʊt]",
+        "word": "come out"
+    },
+    "467": {
+        "meaning": "使い果たす、尽きる",
+        "part_of_speech": "",
+        "pronunciation": "[ˈaʊt]",
+        "word": "run out"
+    },
+    "468": {
+        "meaning": "はっきり［思い切って］話す",
+        "part_of_speech": "",
+        "pronunciation": "[spˈiːk]",
+        "word": "speak out/up"
+    },
+    "469": {
+        "meaning": "脱落する、中途退学する",
+        "part_of_speech": "",
+        "pronunciation": "[ˈaʊt]",
+        "word": "drop out"
+    },
+    "470": {
+        "meaning": "～を整理する、～を処理する",
+        "part_of_speech": "",
+        "pronunciation": "[ˈaʊt]",
+        "word": "sort out ～"
+    },
+    "471": {
+        "meaning": "～をすり減らす［疲れ果てさせる］、すり減らす",
+        "part_of_speech": "",
+        "pronunciation": "[ˈaʊt]",
+        "word": "wear out ～"
+    },
+    "472": {
+        "meaning": "（新製品）を製造［発売］する、～を転がして出す、転がり出る",
+        "part_of_speech": "",
+        "pronunciation": "[ˈaʊt]",
+        "word": "roll out ～"
+    },
+    "473": {
+        "meaning": "（問題など）を解決［調節する］",
+        "part_of_speech": "",
+        "pronunciation": "[ˈaʊt]",
+        "word": "iron out ～"
+    },
+    "474": {
+        "meaning": "出発する、～を引き起こす",
+        "part_of_speech": "",
+        "pronunciation": "[ˈɔːf]",
+        "word": "set off ～"
+    },
+    "475": {
+        "meaning": "（～を）見せびらかす",
+        "part_of_speech": "",
+        "pronunciation": "[ˈɔːf]",
+        "word": "show off ～"
+    },
+    "476": {
+        "meaning": "～を近づけない、～に近づかない、～を慎む",
+        "part_of_speech": "",
+        "pronunciation": "[ˈɔːf]",
+        "word": "keep off ～"
+    },
+    "477": {
+        "meaning": "（光・音・においなど）を発する",
+        "part_of_speech": "",
+        "pronunciation": "[ˈɔːf]",
+        "word": "give off ～"
+    },
+    "478": {
+        "meaning": "（～を）急にやめる、～を切り離す",
+        "part_of_speech": "",
+        "pronunciation": "[ˈɔːf]",
+        "word": "break off ～"
+    },
+    "479": {
+        "meaning": "（～を）引き継ぐ、～を支配する",
+        "part_of_speech": "",
+        "pronunciation": "[ˈoʊvɚ]",
+        "word": "take over ～"
+    },
+    "480": {
+        "meaning": "①（物・言葉など）を差し入れる［加える］、（設備など）を取り付ける ②（労力・時間・金など）を注ぎ込む［投入する］",
+        "part_of_speech": "",
+        "pronunciation": "[ɪn]",
+        "word": "put in ～"
+    },
+    "481": {
+        "meaning": "（口調で）ちょっと立ち寄る",
+        "part_of_speech": "",
+        "pronunciation": "[ɪn]",
+        "word": "drop in"
+    },
+    "482": {
+        "meaning": "（人・車が）割り込む",
+        "part_of_speech": "",
+        "pronunciation": "[ɪn]",
+        "word": "cut in"
+    },
+    "483": {
+        "meaning": "（物・情報など）を次に回す［伝える］",
+        "part_of_speech": "",
+        "pronunciation": "[ˈɑːn]",
+        "word": "pass on ～"
+    },
+    "484": {
+        "meaning": "（秘密など）を漏らす、～をただでやる、～を配る",
+        "part_of_speech": "",
+        "pronunciation": "[əwˈeɪ]",
+        "word": "give away ～"
+    },
+    "485": {
+        "meaning": "（Aを）Bに合わせて調節する",
+        "part_of_speech": "",
+        "pronunciation": "[bˈiː]",
+        "word": "adjust (A) to B"
+    },
+    "486": {
+        "meaning": "AとBを比較する、AをBにたとえる",
+        "part_of_speech": "",
+        "pronunciation": "[bˈiː]",
+        "word": "compare A with/to B"
+    },
+    "487": {
+        "meaning": "AをBにさらす",
+        "part_of_speech": "",
+        "pronunciation": "[bˈiː]",
+        "word": "expose A to B"
+    },
+    "488": {
+        "meaning": "AをBに任せる、AをBに残す",
+        "part_of_speech": "",
+        "pronunciation": "[bˈiː]",
+        "word": "leave A (up) to B"
+    },
+    "489": {
+        "meaning": "AをBに取りつける［付与する］",
+        "part_of_speech": "",
+        "pronunciation": "[bˈiː]",
+        "word": "attach A to B"
+    },
+    "490": {
+        "meaning": "AをBのせい［結果］と考える",
+        "part_of_speech": "",
+        "pronunciation": "[bˈiː]",
+        "word": "attribute A to B"
+    },
+    "491": {
+        "meaning": "A（恩・義務など）をBに負っている、A（金）をBに借りている",
+        "part_of_speech": "",
+        "pronunciation": "[bˈiː]",
+        "word": "owe A to B"
+    },
+    "492": {
+        "meaning": "AをBに限定する、AをBに閉じ込める",
+        "part_of_speech": "",
+        "pronunciation": "[bˈiː]",
+        "word": "confine A to B"
+    },
+    "493": {
+        "meaning": "AをBにたとえる",
+        "part_of_speech": "",
+        "pronunciation": "[bˈiː]",
+        "word": "liken A to B"
+    },
+    "494": {
+        "meaning": "AにBをさせない、AをBから守る",
+        "part_of_speech": "",
+        "pronunciation": "[bˈiː]",
+        "word": "keep A from B"
+    },
+    "495": {
+        "meaning": "A（人）にBを思いとどまらせる",
+        "part_of_speech": "",
+        "pronunciation": "[bˈiː]",
+        "word": "discourage A from B"
+    },
+    "496": {
+        "meaning": "A（人）にBを禁止する",
+        "part_of_speech": "",
+        "pronunciation": "[bˈiː]",
+        "word": "forbid A from B"
+    },
+    "497": {
+        "meaning": "A（人）にBを禁止する",
+        "part_of_speech": "",
+        "pronunciation": "[bˈiː]",
+        "word": "prohibit A from B"
+    },
+    "498": {
+        "meaning": "BにAを注文する",
+        "part_of_speech": "",
+        "pronunciation": "[bˈiː]",
+        "word": "order A from B"
+    },
+    "499": {
+        "meaning": "Bの代わりにAを使う",
+        "part_of_speech": "",
+        "pronunciation": "[bˈiː]",
+        "word": "substitute A for B"
+    },
+    "500": {
+        "meaning": "AをBと交換する",
+        "part_of_speech": "",
+        "pronunciation": "[bˈiː]",
+        "word": "exchange A for B"
+    },
+    "501": {
+        "meaning": "BのことでAを非難する、BをAのせいにする",
+        "part_of_speech": "",
+        "pronunciation": "[bˈiː]",
+        "word": "blame A for B"
+    },
+    "502": {
+        "meaning": "BのことでAを罰する",
+        "part_of_speech": "",
+        "pronunciation": "[bˈiː]",
+        "word": "punish A for B"
+    },
+    "503": {
+        "meaning": "BのことでAを許す",
+        "part_of_speech": "",
+        "pronunciation": "[bˈiː]",
+        "word": "forgive A for B"
+    },
+    "504": {
+        "meaning": "AからBを奪う",
+        "part_of_speech": "",
+        "pronunciation": "[bˈiː]",
+        "word": "deprive A of B"
+    },
+    "505": {
+        "meaning": "（暴力・脅迫などで）AからBを奪う",
+        "part_of_speech": "",
+        "pronunciation": "[bˈiː]",
+        "word": "rob A of B"
+    },
+    "506": {
+        "meaning": "AのBを治す、A（人）のB（悪癖など）を取り除く",
+        "part_of_speech": "",
+        "pronunciation": "[bˈiː]",
+        "word": "cure A of B"
+    },
+    "507": {
+        "meaning": "BのことでAを非難［告訴］する",
+        "part_of_speech": "",
+        "pronunciation": "[bˈiː]",
+        "word": "accuse A of B"
+    },
+    "508": {
+        "meaning": "BについてAを疑う",
+        "part_of_speech": "",
+        "pronunciation": "[bˈiː]",
+        "word": "suspect A of B"
+    },
+    "509": {
+        "meaning": "A（人）にB（物・事）を請け合う［保証する］",
+        "part_of_speech": "",
+        "pronunciation": "[bˈiː]",
+        "word": "assure A of B"
+    },
+    "510": {
+        "meaning": "AをBに変える［変質させる］",
+        "part_of_speech": "",
+        "pronunciation": "[bˈiː]",
+        "word": "transform A into/to B"
+    },
+    "511": {
+        "meaning": "A（人）を説得してBをさせる",
+        "part_of_speech": "",
+        "pronunciation": "[bˈiː]",
+        "word": "talk A into B"
+    },
+    "512": {
+        "meaning": "AにBを贈る［与える］",
+        "part_of_speech": "",
+        "pronunciation": "[bˈiː]",
+        "word": "present A with B"
+    },
+    "513": {
+        "meaning": "AをBと診断する",
+        "part_of_speech": "",
+        "pronunciation": "[bˈiː]",
+        "word": "diagnose A as B"
+    },
+    "514": {
+        "meaning": "A（人）にBの印象を与える",
+        "part_of_speech": "",
+        "pronunciation": "[bˈiː]",
+        "word": "strike A as B"
+    },
+    "515": {
+        "meaning": "BのことでAを祝う",
+        "part_of_speech": "",
+        "pronunciation": "[bˈiː]",
+        "word": "congratulate A on/for B"
+    },
+    "516": {
+        "meaning": "AをBにちなんで名づける",
+        "part_of_speech": "",
+        "pronunciation": "[bˈiː]",
+        "word": "name A after B"
+    },
+    "517": {
+        "meaning": "努力する",
+        "part_of_speech": "",
+        "pronunciation": "[mˈeɪk]",
+        "word": "make an effort/efforts"
+    },
+    "518": {
+        "meaning": "道をあける",
+        "part_of_speech": "",
+        "pronunciation": "[wˈeɪ]",
+        "word": "make way"
+    },
+    "519": {
+        "meaning": "［～］の生活をする",
+        "part_of_speech": "",
+        "pronunciation": "[lˈaɪf]",
+        "word": "live/lead a ～ life"
+    },
+    "520": {
+        "meaning": "生計を立てる",
+        "part_of_speech": "",
+        "pronunciation": "[lˈɪvɪng]",
+        "word": "make/earn a/one's living"
+    },
+    "521": {
+        "meaning": "①いつもの席に着く、特定の地位を占める ②～に取って代わる",
+        "part_of_speech": "",
+        "pronunciation": "[plˈeɪs]",
+        "word": "take one's place"
+    },
+    "522": {
+        "meaning": "交代でする",
+        "part_of_speech": "",
+        "pronunciation": "[tˈɝnz]",
+        "word": "take turns"
+    },
+    "523": {
+        "meaning": "思い切ってやってみる、賭ける",
+        "part_of_speech": "",
+        "pronunciation": "[tˈeɪk]",
+        "word": "take a chance/chances"
+    },
+    "524": {
+        "meaning": "（はっきりした）形をとる",
+        "part_of_speech": "",
+        "pronunciation": "[shˈeɪp]",
+        "word": "take shape"
+    },
+    "525": {
+        "meaning": "着席する",
+        "part_of_speech": "",
+        "pronunciation": "[sˈiːt]",
+        "word": "take/have a seat"
+    },
+    "526": {
+        "meaning": "（あえて）危険を冒す、賭ける",
+        "part_of_speech": "",
+        "pronunciation": "[tˈeɪk]",
+        "word": "take a risk/risks"
+    },
+    "527": {
+        "meaning": "握手する",
+        "part_of_speech": "",
+        "pronunciation": "[hhˈændz]",
+        "word": "shake hands"
+    },
+    "528": {
+        "meaning": "持ち主が変わる",
+        "part_of_speech": "",
+        "pronunciation": "[hhˈændz]",
+        "word": "change hands"
+    },
+    "529": {
+        "meaning": "（～に）発言権［発言力］を持つ",
+        "part_of_speech": "",
+        "pronunciation": "[ɪn]",
+        "word": "have a say (in ～)"
+    },
+    "530": {
+        "meaning": "思い通りにする",
+        "part_of_speech": "",
+        "pronunciation": "[wˈeɪ]",
+        "word": "have/got one's (own) way"
+    },
+    "531": {
+        "meaning": "冷静さを保つ",
+        "part_of_speech": "",
+        "pronunciation": "[tˈɛmpɚ]",
+        "word": "keep/hold one's temper"
+    },
+    "532": {
+        "meaning": "～を利用する、～につけ込む",
+        "part_of_speech": "",
+        "pronunciation": "[ˈʌv]",
+        "word": "take advantage of ～"
+    },
+    "533": {
+        "meaning": "～を制御［管理・支配］する",
+        "part_of_speech": "",
+        "pronunciation": "[ˈʌv]",
+        "word": "take control of ～"
+    },
+    "534": {
+        "meaning": "～を利用する",
+        "part_of_speech": "",
+        "pronunciation": "[ˈʌv]",
+        "word": "make use of ～"
+    },
+    "535": {
+        "meaning": "～をからかう",
+        "part_of_speech": "",
+        "pronunciation": "[ˈʌv]",
+        "word": "make fun of ～"
+    },
+    "536": {
+        "meaning": "～と親しくなる",
+        "part_of_speech": "",
+        "pronunciation": "[wˈɪdh]",
+        "word": "make friends with ～"
+    },
+    "537": {
+        "meaning": "～を重要視する、（否定文で）～を理解する",
+        "part_of_speech": "",
+        "pronunciation": "[ˈʌv]",
+        "word": "make much of ～"
+    },
+    "538": {
+        "meaning": "～するのが困難である、苦労しながら～する",
+        "part_of_speech": "",
+        "pronunciation": "[dˈuːɪng]",
+        "word": "have difficulty (in) doing"
+    },
+    "539": {
+        "meaning": "～を利用できる、～に近づける",
+        "part_of_speech": "",
+        "pronunciation": "[tˈuː]",
+        "word": "have access to ～"
+    },
+    "540": {
+        "meaning": "～に影響を与える",
+        "part_of_speech": "",
+        "pronunciation": "[ˈɑːn]",
+        "word": "have an influence/effect on ～"
+    },
+    "541": {
+        "meaning": "～を好む",
+        "part_of_speech": "",
+        "pronunciation": "[fˈɔːr]",
+        "word": "have a liking for ～"
+    },
+    "542": {
+        "meaning": "～を引き起こす［生む］",
+        "part_of_speech": "",
+        "pronunciation": "[tˈuː]",
+        "word": "give rise to ～"
+    },
+    "543": {
+        "meaning": "～を産む、～の原因になる",
+        "part_of_speech": "",
+        "pronunciation": "[tˈuː]",
+        "word": "give birth to ～"
+    },
+    "544": {
+        "meaning": "～へたどり着く、～まで道を探しながら進む",
+        "part_of_speech": "",
+        "pronunciation": "[tˈuː]",
+        "word": "find one's way to ～"
+    },
+    "545": {
+        "meaning": "～に気を付けている、～から目を離さない",
+        "part_of_speech": "",
+        "pronunciation": "[ˈɑːn]",
+        "word": "keep an eye on ～"
+    },
+    "546": {
+        "meaning": "～の犠牲［餌食］になる",
+        "part_of_speech": "",
+        "pronunciation": "[tˈuː]",
+        "word": "fall victim to ～"
+    },
+    "547": {
+        "meaning": "～を見つける［見かける］",
+        "part_of_speech": "",
+        "pronunciation": "[ˈʌv]",
+        "word": "catch sight of ～"
+    },
+    "548": {
+        "meaning": "～を強調［重視］する",
+        "part_of_speech": "",
+        "pronunciation": "[pˈʊt]",
+        "word": "put emphasis/stress on/upon ～"
+    },
+    "549": {
+        "meaning": "～と関係がある、～と婚姻関係がある",
+        "part_of_speech": "",
+        "pronunciation": "[tˈuː]",
+        "word": "be related to ～"
+    },
+    "550": {
+        "meaning": "～に似ている",
+        "part_of_speech": "",
+        "pronunciation": "[tˈuː]",
+        "word": "be similar to ～"
+    },
+    "551": {
+        "meaning": "～を受けやすい、～に服従している",
+        "part_of_speech": "",
+        "pronunciation": "[tˈuː]",
+        "word": "be subject to ～"
+    },
+    "552": {
+        "meaning": "～より優れている",
+        "part_of_speech": "",
+        "pronunciation": "[tˈuː]",
+        "word": "be superior to ～"
+    },
+    "553": {
+        "meaning": "～に敏感である",
+        "part_of_speech": "",
+        "pronunciation": "[tˈuː]",
+        "word": "be sensitive to ～"
+    },
+    "554": {
+        "meaning": "～に慣れている",
+        "part_of_speech": "",
+        "pronunciation": "[tˈuː]",
+        "word": "be accustomed to ～"
+    },
+    "555": {
+        "meaning": "～に反している",
+        "part_of_speech": "",
+        "pronunciation": "[tˈuː]",
+        "word": "be contrary to ～"
+    },
+    "556": {
+        "meaning": "～に無関心［無頓着］である",
+        "part_of_speech": "",
+        "pronunciation": "[bˈiː]",
+        "word": "be indifferent to/toward(s) ～"
+    },
+    "557": {
+        "meaning": "～より好ましい［優れている］",
+        "part_of_speech": "",
+        "pronunciation": "[tˈuː]",
+        "word": "be preferable to ～"
+    },
+    "558": {
+        "meaning": "（仕事・目的など）に打ち込んでいる",
+        "part_of_speech": "",
+        "pronunciation": "[tˈuː]",
+        "word": "be dedicated to ～"
+    },
+    "559": {
+        "meaning": "～に特有である",
+        "part_of_speech": "",
+        "pronunciation": "[tˈuː]",
+        "word": "be peculiar to ～"
+    },
+    "560": {
+        "meaning": "～になりやすい",
+        "part_of_speech": "",
+        "pronunciation": "[tˈuː]",
+        "word": "be prone to ～"
+    },
+    "561": {
+        "meaning": "～と同じ［同一］である",
+        "part_of_speech": "",
+        "pronunciation": "[bˈiː]",
+        "word": "be identical to/with ～"
+    },
+    "562": {
+        "meaning": "～に携わっている［関係している］、～に熱中している",
+        "part_of_speech": "",
+        "pronunciation": "[ɪn]",
+        "word": "be involved in ～"
+    },
+    "563": {
+        "meaning": "～に熱中している",
+        "part_of_speech": "",
+        "pronunciation": "[ɪn]",
+        "word": "be absorbed in ～"
+    },
+    "564": {
+        "meaning": "～に欠けている",
+        "part_of_speech": "",
+        "pronunciation": "[ɪn]",
+        "word": "be lacking in ～"
+    },
+    "565": {
+        "meaning": "～に精通［熟達］している",
+        "part_of_speech": "",
+        "pronunciation": "[ɪn]",
+        "word": "be versed in ～"
+    },
+    "566": {
+        "meaning": "～が豊富である",
+        "part_of_speech": "",
+        "pronunciation": "[ɪn]",
+        "word": "be abundant in ～"
+    },
+    "567": {
+        "meaning": "～で忙しい",
+        "part_of_speech": "",
+        "pronunciation": "[wˈɪdh]",
+        "word": "be busy with ～"
+    },
+    "568": {
+        "meaning": "～に人気がある",
+        "part_of_speech": "",
+        "pronunciation": "[bˈiː]",
+        "word": "be popular with/among ～"
+    },
+    "569": {
+        "meaning": "～を備えている",
+        "part_of_speech": "",
+        "pronunciation": "[wˈɪdh]",
+        "word": "be equipped with ～"
+    },
+    "570": {
+        "meaning": "～に満足している",
+        "part_of_speech": "",
+        "pronunciation": "[wˈɪdh]",
+        "word": "be content/contented with ～"
+    },
+    "571": {
+        "meaning": "（困難・問題など）に直面している",
+        "part_of_speech": "",
+        "pronunciation": "[bˈiː]",
+        "word": "be confronted with/by ～"
+    },
+    "572": {
+        "meaning": "～に精通している、～と知り合いである",
+        "part_of_speech": "",
+        "pronunciation": "[wˈɪdh]",
+        "word": "be acquainted with ～"
+    },
+    "573": {
+        "meaning": "～に特有である、いかにも～らしい",
+        "part_of_speech": "",
+        "pronunciation": "[ˈʌv]",
+        "word": "be characteristic of ～"
+    },
+    "574": {
+        "meaning": "～に値する［ふさわしい］",
+        "part_of_speech": "",
+        "pronunciation": "[ˈʌv]",
+        "word": "be worthy of ～"
+    },
+    "575": {
+        "meaning": "～を知らない",
+        "part_of_speech": "",
+        "pronunciation": "[ˈʌv]",
+        "word": "be ignorant of ～"
+    },
+    "576": {
+        "meaning": "～を確信している",
+        "part_of_speech": "",
+        "pronunciation": "[bˈiː]",
+        "word": "be confident of/about ～"
+    },
+    "577": {
+        "meaning": "～に対して思いやりのある",
+        "part_of_speech": "",
+        "pronunciation": "[bˈiː]",
+        "word": "be considerate of/to ～"
+    },
+    "578": {
+        "meaning": "～について有罪である、～を犯している",
+        "part_of_speech": "",
+        "pronunciation": "[ˈʌv]",
+        "word": "be guilty of ～"
+    },
+    "579": {
+        "meaning": "～を確信している",
+        "part_of_speech": "",
+        "pronunciation": "[ˈʌv]",
+        "word": "be convinced of ～"
+    },
+    "580": {
+        "meaning": "～に対して寛大である",
+        "part_of_speech": "",
+        "pronunciation": "[ˈʌv]",
+        "word": "be tolerant of ～"
+    },
+    "581": {
+        "meaning": "～に用心深い",
+        "part_of_speech": "",
+        "pronunciation": "[ˈʌv]",
+        "word": "be wary of ～"
+    },
+    "582": {
+        "meaning": "～に適している、（目的など）に合っている",
+        "part_of_speech": "",
+        "pronunciation": "[tˈuː]",
+        "word": "be suitable for/ to ～"
+    },
+    "583": {
+        "meaning": "Bのことで（Aに）感謝している",
+        "part_of_speech": "",
+        "pronunciation": "[bˈiː]",
+        "word": "be grateful (to A) for B"
+    },
+    "584": {
+        "meaning": "～についてやかましい［気難しい］",
+        "part_of_speech": "",
+        "pronunciation": "[bˈiː]",
+        "word": "be particular about/over ～"
+    },
+    "585": {
+        "meaning": "（病気）にかかる",
+        "part_of_speech": "",
+        "pronunciation": "[wˈɪdh]",
+        "word": "come down with ～"
+    },
+    "586": {
+        "meaning": "出現する、生まれ出る",
+        "part_of_speech": "",
+        "pronunciation": "[kˈʌm]",
+        "word": "come into being/existence"
+    },
+    "587": {
+        "meaning": "（夢・予言などが）実現する",
+        "part_of_speech": "",
+        "pronunciation": "[trˈuː]",
+        "word": "come true"
+    },
+    "588": {
+        "meaning": "（人）のためになる［役に立つ］",
+        "part_of_speech": "",
+        "pronunciation": "[gˈʊd]",
+        "word": "do ～ good"
+    },
+    "589": {
+        "meaning": "（～と）連絡を取る",
+        "part_of_speech": "",
+        "pronunciation": "[wˈɪdh]",
+        "word": "get in touch (with ～)"
+    },
+    "590": {
+        "meaning": "失明する",
+        "part_of_speech": "",
+        "pronunciation": "[blˈaɪnd]",
+        "word": "go blind"
+    },
+    "591": {
+        "meaning": "（Bと）共通にAを持っている",
+        "part_of_speech": "",
+        "pronunciation": "[bˈiː]",
+        "word": "have A in common (with B)"
+    },
+    "592": {
+        "meaning": "～を心に留めておく［忘れない］",
+        "part_of_speech": "",
+        "pronunciation": "[mˈaɪnd]",
+        "word": "keep/bear ～ in mind"
+    },
+    "593": {
+        "meaning": "～を回顧［回想］する",
+        "part_of_speech": "",
+        "pronunciation": "[lˈʊk]",
+        "word": "look back on/upon/to ～"
+    },
+    "594": {
+        "meaning": "成功する、うまくやる、間に合う、出席する",
+        "part_of_speech": "",
+        "pronunciation": "[ˈɪt]",
+        "word": "make it"
+    },
+    "595": {
+        "meaning": "～を実行［実施］する",
+        "part_of_speech": "",
+        "pronunciation": "[pˈʊt]",
+        "word": "put into practice/operation"
+    },
+    "596": {
+        "meaning": "（受講など）の届け出をする、～に加わる",
+        "part_of_speech": "",
+        "pronunciation": "[fˈɔːr]",
+        "word": "sign up for ～"
+    },
+    "597": {
+        "meaning": "～を驚かす、～の不意を打つ",
+        "part_of_speech": "",
+        "pronunciation": "[sɚprˈaɪz]",
+        "word": "take ～ by surprise"
+    },
+    "598": {
+        "meaning": "～の観点から、～に換算して",
+        "part_of_speech": "",
+        "pronunciation": "[ˈʌv]",
+        "word": "in terms of ～"
+    },
+    "599": {
+        "meaning": "～と著しく違って、～と対照をなして",
+        "part_of_speech": "",
+        "pronunciation": "[ɪn]",
+        "word": "in contrast to/with ～"
+    },
+    "600": {
+        "meaning": "～の危険があって",
+        "part_of_speech": "",
+        "pronunciation": "[ˈʌv]",
+        "word": "in danger of ～"
+    },
+    "601": {
+        "meaning": "～を必要として",
+        "part_of_speech": "",
+        "pronunciation": "[ˈʌv]",
+        "word": "in need of ～"
+    },
+    "602": {
+        "meaning": "～に応じて［答えて］",
+        "part_of_speech": "",
+        "pronunciation": "[tˈuː]",
+        "word": "in response to ～"
+    },
+    "603": {
+        "meaning": "～に賛成して、～のほうを選んで",
+        "part_of_speech": "",
+        "pronunciation": "[ˈʌv]",
+        "word": "in favor of ～"
+    },
+    "604": {
+        "meaning": "～に直面して、～にもかかわらず",
+        "part_of_speech": "",
+        "pronunciation": "[ˈʌv]",
+        "word": "in (the) face of ～"
+    },
+    "605": {
+        "meaning": "～を預かって［管理して］",
+        "part_of_speech": "",
+        "pronunciation": "[ˈʌv]",
+        "word": "in charge of ～"
+    },
+    "606": {
+        "meaning": "～と比べて、～に関連して",
+        "part_of_speech": "",
+        "pronunciation": "[tˈuː]",
+        "word": "in relation to ～"
+    },
+    "607": {
+        "meaning": "～の代わりに",
+        "part_of_speech": "",
+        "pronunciation": "[ˈʌv]",
+        "word": "in place of ～"
+    },
+    "608": {
+        "meaning": "～のいるところ［面前］で",
+        "part_of_speech": "",
+        "pronunciation": "[ˈʌv]",
+        "word": "in the presence of ～"
+    },
+    "609": {
+        "meaning": "～に敬意を表して、～のために",
+        "part_of_speech": "",
+        "pronunciation": "[ˈʌv]",
+        "word": "in honor of ～"
+    },
+    "610": {
+        "meaning": "～から見て、～を考慮して",
+        "part_of_speech": "",
+        "pronunciation": "[ˈʌv]",
+        "word": "in (the) light of ～"
+    },
+    "611": {
+        "meaning": "～と調和［一致］して",
+        "part_of_speech": "",
+        "pronunciation": "[wˈɪdh]",
+        "word": "in harmony with ～"
+    },
+    "612": {
+        "meaning": "～と交換に",
+        "part_of_speech": "",
+        "pronunciation": "[fˈɔːr]",
+        "word": "in exchange for ～"
+    },
+    "613": {
+        "meaning": "～のために",
+        "part_of_speech": "",
+        "pronunciation": "[ˈʌv]",
+        "word": "for the sake of ～"
+    },
+    "614": {
+        "meaning": "～を恐れて",
+        "part_of_speech": "",
+        "pronunciation": "[ˈʌv]",
+        "word": "for fear of ～"
+    },
+    "615": {
+        "meaning": "～がない［不足している］ために",
+        "part_of_speech": "",
+        "pronunciation": "[ˈʌv]",
+        "word": "for lack/want of ～"
+    },
+    "616": {
+        "meaning": "～を犠牲にして",
+        "part_of_speech": "",
+        "pronunciation": "[ˈʌv]",
+        "word": "at the expense of ～"
+    },
+    "617": {
+        "meaning": "～を見て",
+        "part_of_speech": "",
+        "pronunciation": "[ˈʌv]",
+        "word": "at (the) sight of ～"
+    },
+    "618": {
+        "meaning": "～のなすがままになって",
+        "part_of_speech": "",
+        "pronunciation": "[ˈʌv]",
+        "word": "at the mercy of ～"
+    },
+    "619": {
+        "meaning": "～ではなく、～とは対照的に",
+        "part_of_speech": "",
+        "pronunciation": "[tˈuː]",
+        "word": "as opposed to ～"
+    },
+    "620": {
+        "meaning": "～を用いて、～によって",
+        "part_of_speech": "",
+        "pronunciation": "[ˈʌv]",
+        "word": "by means of ～"
+    },
+    "621": {
+        "meaning": "～のおかげで、～によって",
+        "part_of_speech": "",
+        "pronunciation": "[ˈʌv]",
+        "word": "by/in virtue of ～"
+    },
+    "622": {
+        "meaning": "～を代表して、～のために",
+        "part_of_speech": "",
+        "pronunciation": "[ˈʌv]",
+        "word": "on/in behalf of ～"
+    },
+    "623": {
+        "meaning": "～の容疑［罪］で",
+        "part_of_speech": "",
+        "pronunciation": "[ˈʌv]",
+        "word": "on a/the charge of ～"
+    },
+    "624": {
+        "meaning": "～に関して（は）",
+        "part_of_speech": "",
+        "pronunciation": "[tˈuː]",
+        "word": "with/in regard to ～"
+    },
+    "625": {
+        "meaning": "一部には、幾分（かは）",
+        "part_of_speech": "",
+        "pronunciation": "[pˈɑːrt]",
+        "word": "in part"
+    },
+    "626": {
+        "meaning": "徐々に、（立ち代わって）次に（は）",
+        "part_of_speech": "",
+        "pronunciation": "[tˈɝn]",
+        "word": "in turn"
+    },
+    "627": {
+        "meaning": "あるべき場所に、きちんと整って、用意ができて",
+        "part_of_speech": "",
+        "pronunciation": "[plˈeɪs]",
+        "word": "in place"
+    },
+    "628": {
+        "meaning": "実際には",
+        "part_of_speech": "",
+        "pronunciation": "[prˈæktɪs]",
+        "word": "in practice"
+    },
+    "629": {
+        "meaning": "需要があって、必要とされて",
+        "part_of_speech": "",
+        "pronunciation": "[dɪmˈænd]",
+        "word": "in demand"
+    },
+    "630": {
+        "meaning": "その間（に）、一方で、話は変わって",
+        "part_of_speech": "",
+        "pronunciation": "[ɪn]",
+        "word": "in the meantime/meanwhile"
+    },
+    "631": {
+        "meaning": "十中八九、おおかた",
+        "part_of_speech": "",
+        "pronunciation": "[lˈaɪkliːhhˌʊd]",
+        "word": "in all likelihood"
+    },
+    "632": {
+        "meaning": "①職業で、仕事中で[の] ②作用して、運転［作動］中で[の]",
+        "part_of_speech": "",
+        "pronunciation": "[wˈɝk]",
+        "word": "at work"
+    },
+    "633": {
+        "meaning": "危険な状態で",
+        "part_of_speech": "",
+        "pronunciation": "[rˈɪsk]",
+        "word": "at risk"
+    },
+    "634": {
+        "meaning": "途方に暮れて、困って、損をして",
+        "part_of_speech": "",
+        "pronunciation": "[lˈɔːs]",
+        "word": "at a loss"
+    },
+    "635": {
+        "meaning": "一見したところでは、ひと目で[の]",
+        "part_of_speech": "",
+        "pronunciation": "[sˈaɪt]",
+        "word": "at first sight"
+    },
+    "636": {
+        "meaning": "心の底では、本当は",
+        "part_of_speech": "",
+        "pronunciation": "[hhˈɑːrt]",
+        "word": "at heart"
+    },
+    "637": {
+        "meaning": "時折、あちこちに",
+        "part_of_speech": "",
+        "pronunciation": "[ˈɪntɚvəlz]",
+        "word": "at intervals"
+    },
+    "638": {
+        "meaning": "平均して",
+        "part_of_speech": "",
+        "pronunciation": "[ˈævɚɪjh]",
+        "word": "on the/an average"
+    },
+    "639": {
+        "meaning": "～の基準[原則]で",
+        "part_of_speech": "",
+        "pronunciation": "[bˈeɪsəs]",
+        "word": "on a ～ basis"
+    },
+    "640": {
+        "meaning": "～な規模で[の]",
+        "part_of_speech": "",
+        "pronunciation": "[skˈeɪl]",
+        "word": "on a ～ scale"
+    },
+    "641": {
+        "meaning": "陳列中で[の]、展示して",
+        "part_of_speech": "",
+        "pronunciation": "[dɪsplˈeɪ]",
+        "word": "on display"
+    },
+    "642": {
+        "meaning": "増加中で",
+        "part_of_speech": "",
+        "pronunciation": "[ˌɪnkrˈiːs]",
+        "word": "on the increase"
+    },
+    "643": {
+        "meaning": "警戒して",
+        "part_of_speech": "",
+        "pronunciation": "[gˈɑːrd]",
+        "word": "on (one's) guard"
+    },
+    "644": {
+        "meaning": "～の程度に",
+        "part_of_speech": "",
+        "pronunciation": "[tˈuː]",
+        "word": "to ～ extent/degree"
+    },
+    "645": {
+        "meaning": "～が驚いたことには",
+        "part_of_speech": "",
+        "pronunciation": "[sɚprˈaɪz]",
+        "word": "to one's surprise"
+    },
+    "646": {
+        "meaning": "要を得た、適切な",
+        "part_of_speech": "",
+        "pronunciation": "[pˈɔɪnt]",
+        "word": "to the point"
+    },
+    "647": {
+        "meaning": "さらに悪いことに",
+        "part_of_speech": "",
+        "pronunciation": "[wˈɝs]",
+        "word": "to make matters/things worse"
+    },
+    "648": {
+        "meaning": "（人）に都合がよい[よく]、（人）に有利な[に]",
+        "part_of_speech": "",
+        "pronunciation": "[ædvˈæntɪjh]",
+        "word": "to one's advantage"
+    },
+    "649": {
+        "meaning": "～から以後は",
+        "part_of_speech": "",
+        "pronunciation": "[frˈʌm]",
+        "word": "from ～ on/onward(s)"
+    },
+    "650": {
+        "meaning": "～の視点から（は）",
+        "part_of_speech": "",
+        "pronunciation": "[vjˈuː]",
+        "word": "from ～ point of view"
+    },
+    "651": {
+        "meaning": "確かに",
+        "part_of_speech": "",
+        "pronunciation": "[fˈɔːr]",
+        "word": "for sure/certain"
+    },
+    "652": {
+        "meaning": "（計画などが）進行中で",
+        "part_of_speech": "",
+        "pronunciation": "[wˈeɪ]",
+        "word": "under way"
+    },
+    "653": {
+        "meaning": "建築[工事]中で",
+        "part_of_speech": "",
+        "pronunciation": "[kənstrˈʌkshən]",
+        "word": "under construction"
+    },
+    "654": {
+        "meaning": "最近、近ごろ",
+        "part_of_speech": "",
+        "pronunciation": "[lˈeɪt]",
+        "word": "of late"
+    },
+    "655": {
+        "meaning": "自分の意志で、自発的に",
+        "part_of_speech": "",
+        "pronunciation": "[wˈɪl]",
+        "word": "of one's own accord/free will"
+    },
+    "656": {
+        "meaning": "必ず、間違いなく",
+        "part_of_speech": "",
+        "pronunciation": "[fˈeɪl]",
+        "word": "without fail"
+    },
+    "657": {
+        "meaning": "時代遅れの[で]",
+        "part_of_speech": "",
+        "pronunciation": "[tˈaɪmz]",
+        "word": "behind the times"
+    },
+    "658": {
+        "meaning": "言葉では表現できないほどの[に]",
+        "part_of_speech": "",
+        "pronunciation": "[dɪskrˈɪpshən]",
+        "word": "beyond description"
+    },
+    "659": {
+        "meaning": "息切れして",
+        "part_of_speech": "",
+        "pronunciation": "[brˈɛth]",
+        "word": "out of breath"
+    },
+    "660": {
+        "meaning": "（その人の）性格に合わない[調和しない]、役に不向きな",
+        "part_of_speech": "",
+        "pronunciation": "[kˈɛrɪktɚ]",
+        "word": "out of character"
+    },
+    "661": {
+        "meaning": "どんなに[何が・いつなど]…でも",
+        "part_of_speech": "",
+        "pronunciation": "[ˌɛtsˈɛtɚə]",
+        "word": "no matter how/what/when, etc …"
+    },
+    "662": {
+        "meaning": "いわゆる～",
+        "part_of_speech": "",
+        "pronunciation": "[kˈɔːl]",
+        "word": "what we call ～"
+    },
+    "663": {
+        "meaning": "現在の～",
+        "part_of_speech": "",
+        "pronunciation": "[ˈɪz]",
+        "word": "what ～ is"
+    },
+    "664": {
+        "meaning": "～は役に立つ[用が足りる]",
+        "part_of_speech": "",
+        "pronunciation": "[dˈuː]",
+        "word": "～ will do"
+    },
+    "665": {
+        "meaning": "おそらく…するだろう、…するのはもっともだ",
+        "part_of_speech": "",
+        "pronunciation": "[dˈuː]",
+        "word": "may well do"
+    },
+    "666": {
+        "meaning": "…するのも同じだ、（気は進まないが）～してもよい、（どうせなら）…するほうがいい",
+        "part_of_speech": "",
+        "pronunciation": "[dˈuː]",
+        "word": "might (just) as well do"
+    },
+    "667": {
+        "meaning": "いくら～してもしすぎることはない",
+        "part_of_speech": "",
+        "pronunciation": "[tˈuː]",
+        "word": "cannot ～ too …"
+    },
+    "668": {
+        "meaning": "最も…しそうにない～",
+        "part_of_speech": "",
+        "pronunciation": "[dˈuː]",
+        "word": "the last ～ to do"
+    },
+    "669": {
+        "meaning": "ＢとＡの関係がある",
+        "part_of_speech": "",
+        "pronunciation": "[bˈiː]",
+        "word": "have A to do with B"
+    },
+    "670": {
+        "meaning": "実を言えば",
+        "part_of_speech": "",
+        "pronunciation": "[trˈuːth]",
+        "word": "to tell (you) the truth"
+    },
+    "671": {
+        "meaning": "言うまでもなく",
+        "part_of_speech": "",
+        "pronunciation": "[sˈeɪ]",
+        "word": "needless to say"
+    },
+    "672": {
+        "meaning": "…したい気がする",
+        "part_of_speech": "",
+        "pronunciation": "[dˈuːɪng]",
+        "word": "feel like doing"
+    },
+    "673": {
+        "meaning": "…することに慣れている",
+        "part_of_speech": "",
+        "pronunciation": "[dˈuːɪng]",
+        "word": "be used to doing"
+    },
+    "674": {
+        "meaning": "…せずにはいられない、…せざるを得ない",
+        "part_of_speech": "",
+        "pronunciation": "[dˈuːɪng]",
+        "word": "cannot help doing"
+    },
+    "675": {
+        "meaning": "もう少しで…しそうになる",
+        "part_of_speech": "",
+        "pronunciation": "[dˈuːɪng]",
+        "word": "come close/near to doing"
+    },
+    "676": {
+        "meaning": "…する目的で",
+        "part_of_speech": "",
+        "pronunciation": "[dˈuːɪng]",
+        "word": "with a view to doing"
+    },
+    "677": {
+        "meaning": "冗談はさておき",
+        "part_of_speech": "",
+        "pronunciation": "[əsˈaɪd]",
+        "word": "joking/kidding aside"
+    },
+    "678": {
+        "meaning": "（人）が…しているところを見つける[捕らえる]",
+        "part_of_speech": "",
+        "pronunciation": "[dˈuːɪng]",
+        "word": "catch ～ doing"
+    },
+    "679": {
+        "meaning": "～と言えば",
+        "part_of_speech": "",
+        "pronunciation": "[ˈʌv]",
+        "word": "speaking/talking of ～"
+    },
+    "680": {
+        "meaning": "～から判断すると",
+        "part_of_speech": "",
+        "pronunciation": "[jhˈʌjhɪng]",
+        "word": "judging from/by ～"
+    },
+    "681": {
+        "meaning": "すなわち、つまり",
+        "part_of_speech": "",
+        "pronunciation": "[sˈeɪ]",
+        "word": "that is (to say)"
+    },
+    "682": {
+        "meaning": "それ自体では、本来は",
+        "part_of_speech": "",
+        "pronunciation": "[ˌɪtsˈɛlf]",
+        "word": "in itself"
+    },
+    "683": {
+        "meaning": "①自分だけ（が使うの）に ②自分自身に、心の中に[で]",
+        "part_of_speech": "",
+        "pronunciation": "[wˌʌnsˈɛlf]",
+        "word": "to oneself"
+    },
+    "684": {
+        "meaning": "次々に",
+        "part_of_speech": "",
+        "pronunciation": "[ənˈʌdhɚ]",
+        "word": "one after another"
+    },
+    "685": {
+        "meaning": "ほかならぬ～、まさに～",
+        "part_of_speech": "",
+        "pronunciation": "[dhˈæn]",
+        "word": "none other than ～"
+    },
+    "686": {
+        "meaning": "（～するよりも）むしろ…したい",
+        "part_of_speech": "",
+        "pronunciation": "[dhˈæn]",
+        "word": "would/had rather do (than ～)"
+    },
+    "687": {
+        "meaning": "～もの数[量]の、～と同数[量]の",
+        "part_of_speech": "",
+        "pronunciation": "[ˈæz]",
+        "word": "as many/much as ～"
+    },
+    "688": {
+        "meaning": "～も同然、ほとんど～",
+        "part_of_speech": "",
+        "pronunciation": "[ˈæz]",
+        "word": "as good as ～"
+    },
+    "689": {
+        "meaning": "誰[どれ]にも劣らず～",
+        "part_of_speech": "",
+        "pronunciation": "[ˈɛniː]",
+        "word": "as ～ as any"
+    },
+    "690": {
+        "meaning": "ますます～、それだけいっそう～",
+        "part_of_speech": "",
+        "pronunciation": "[dhə]",
+        "word": "all the + 比較級"
+    },
+    "691": {
+        "meaning": "（口語で）それだけいっそう～",
+        "part_of_speech": "",
+        "pronunciation": "[mˈʌch]",
+        "word": "that much + 比較級"
+    },
+    "692": {
+        "meaning": "（否定文中で）まして～はない",
+        "part_of_speech": "",
+        "pronunciation": "[lˈɛs]",
+        "word": "much/still less ～"
+    },
+    "693": {
+        "meaning": "さらに、おまけに",
+        "part_of_speech": "",
+        "pronunciation": "[mˈɔːr]",
+        "word": "what is more"
+    },
+    "694": {
+        "meaning": "（…しないだけの）分別がある、（…するほど）ばかではない",
+        "part_of_speech": "",
+        "pronunciation": "[dˈuː]",
+        "word": "know better (than to do)"
+    },
+    "695": {
+        "meaning": "最高です、これ以上良い状態はあり得ない",
+        "part_of_speech": "",
+        "pronunciation": "[bˈɛtɚ]",
+        "word": "Couldn't be better."
+    },
+    "696": {
+        "meaning": "いっそう悪いことに",
+        "part_of_speech": "",
+        "pronunciation": "[wˈɝs]",
+        "word": "worse still/yet"
+    },
+    "697": {
+        "meaning": "（人）の知る限り（では）",
+        "part_of_speech": "",
+        "pronunciation": "[nˈɑːləjh]",
+        "word": "to the best of one's knowledge"
+    },
+    "698": {
+        "meaning": "まったく～ない",
+        "part_of_speech": "",
+        "pronunciation": "[lˈiːst]",
+        "word": "not ～ (in) the least"
+    },
+    "699": {
+        "meaning": "心ゆくまで、十分に",
+        "part_of_speech": "",
+        "pronunciation": "[tˈuː]",
+        "word": "to the full/fullest"
+    },
+    "700": {
+        "meaning": "はるかに、ずっと",
+        "part_of_speech": "",
+        "pronunciation": "[fˈɑːr]",
+        "word": "by far"
+    },
+    "701": {
+        "meaning": "もし…ならば",
+        "part_of_speech": "",
+        "pronunciation": "[dhˈæt]",
+        "word": "provided (that) …"
+    },
+    "702": {
+        "meaning": "…するたびに",
+        "part_of_speech": "",
+        "pronunciation": "[tˈaɪm]",
+        "word": "every/each time …"
+    },
+    "703": {
+        "meaning": "…するとすぐに",
+        "part_of_speech": "",
+        "pronunciation": "[dhə]",
+        "word": "the moment/minute …"
+    },
+    "704": {
+        "meaning": "～のこととなると、～をする段になると",
+        "part_of_speech": "",
+        "pronunciation": "[tˈuː]",
+        "word": "when it comes to ～"
+    },
+    "705": {
+        "meaning": "①（通例、仮定法的な表現の直後で）実際のところは ②（事物が）あるがままの（に）",
+        "part_of_speech": "",
+        "pronunciation": "[ˈɪz]",
+        "word": "as it is"
+    },
+    "706": {
+        "meaning": "～に関する限り",
+        "part_of_speech": "",
+        "pronunciation": "[kənsˈɝnd]",
+        "word": "as/so far as ～ be concerned"
+    },
+    "707": {
+        "meaning": "次のとおり",
+        "part_of_speech": "",
+        "pronunciation": "[fˈɑːloʊz]",
+        "word": "as follows"
+    },
+    "708": {
+        "meaning": "（～に関して）よくあることだが",
+        "part_of_speech": "",
+        "pronunciation": "[wˈɪdh]",
+        "word": "as is often the case (with～)"
+    },
+    "709": {
+        "meaning": "一般の～と比べると、～としては",
+        "part_of_speech": "",
+        "pronunciation": "[gˈoʊ]",
+        "word": "as ～ go"
+    },
+    "710": {
+        "meaning": "①…でありさえすれば ②（現在・未来の願望を表して）…でさえあればなあ",
+        "part_of_speech": "",
+        "pronunciation": "[ˈoʊnliː]",
+        "word": "if only …"
+    },
+    "711": {
+        "meaning": "もし～がなければ",
+        "part_of_speech": "",
+        "pronunciation": "[fˈɔːr]",
+        "word": "if it were not for ～"
+    },
+    "712": {
+        "meaning": "…から判断すると、…のように、…のやり方で",
+        "part_of_speech": "",
+        "pronunciation": "[wˈeɪ]",
+        "word": "(in) the way …"
+    },
+    "713": {
+        "meaning": "死ぬまで～、ひどく～",
+        "part_of_speech": "",
+        "pronunciation": "[dˈɛth]",
+        "word": "～ to death"
+    },
+    "714": {
+        "meaning": "容易に",
+        "part_of_speech": "",
+        "pronunciation": "[ˈiːz]",
+        "word": "with ease"
+    },
+    "715": {
+        "meaning": "まさかと思うような話だが",
+        "part_of_speech": "",
+        "pronunciation": "[nˈɑːt]",
+        "word": "believe it or not"
+    },
+    "716": {
+        "meaning": "それほど～ではない",
+        "part_of_speech": "",
+        "pronunciation": "[dhˈæt]",
+        "word": "not all that ～"
+    },
+    "717": {
+        "meaning": "～であればあるほど、いっそう…だ",
+        "part_of_speech": "",
+        "pronunciation": "[dhə]",
+        "word": "the 比較級 ～, the 比較級 …"
+    },
+    "718": {
+        "meaning": "ちょうど～であるように…だ",
+        "part_of_speech": "",
+        "pronunciation": "[sˈoʊ]",
+        "word": "(Just) As ～, so …"
+    },
+    "719": {
+        "meaning": "…なのは当然だ",
+        "part_of_speech": "",
+        "pronunciation": "[dhˈæt]",
+        "word": "(It is) No wonder (that) …"
+    },
+    "720": {
+        "meaning": "たまたま…だ、折良く[運悪く]…だ",
+        "part_of_speech": "",
+        "pronunciation": "[dhˈæt]",
+        "word": "It happens that …"
+    },
+    "721": {
+        "meaning": "ひょっとしたら[たぶん]…だろう",
+        "part_of_speech": "",
+        "pronunciation": "[dhˈæt]",
+        "word": "(The) Chances are (that) …"
+    },
+    "722": {
+        "meaning": "…することはできない",
+        "part_of_speech": "",
+        "pronunciation": "[dˈuːɪng]",
+        "word": "There is no doing"
+    },
+    "723": {
+        "meaning": "AというよりむしろB",
+        "part_of_speech": "",
+        "pronunciation": "[bˈiː]",
+        "word": "not so much A as B"
+    },
+    "724": {
+        "meaning": "～するかしないかのうちに…する",
+        "part_of_speech": "",
+        "pronunciation": "[hhˈɑːrdliː]",
+        "word": "hardly ～ when/before …"
+    },
+    "725": {
+        "meaning": "…すれば必ず～する",
+        "part_of_speech": "",
+        "pronunciation": "[wɪthˈaʊt]",
+        "word": "never do without ～"
+    },
+    "726": {
+        "meaning": "…なのは言うまでもない",
+        "part_of_speech": "",
+        "pronunciation": "[dhˈæt]",
+        "word": "It goes without saying that …"
+    },
+    "727": {
+        "meaning": "確かに～だが、…だ",
+        "part_of_speech": "",
+        "pronunciation": "[bˈʌt]",
+        "word": "(It is) True ～, but …"
+    },
+    "728": {
+        "meaning": "…するのに長くはかからない、間もなく…する",
+        "part_of_speech": "",
+        "pronunciation": "[bɪfˈɔːr]",
+        "word": "It is not long before …"
+    },
+    "729": {
+        "meaning": "（とっくに）…してよいころだ",
+        "part_of_speech": "",
+        "pronunciation": "[dhˈæt]",
+        "word": "It is (high) time (that) …"
+    },
+    "730": {
+        "meaning": "～するやいなや…する",
+        "part_of_speech": "",
+        "pronunciation": "[dhˈæn]",
+        "word": "no sooner ～ than …"
+    },
+    "731": {
+        "meaning": "…しても無駄である",
+        "part_of_speech": "",
+        "pronunciation": "[dˈuːɪng]",
+        "word": "It is no use doing"
+    },
+    "732": {
+        "meaning": "～になって初めて…する",
+        "part_of_speech": "",
+        "pronunciation": "[dhˈæt]",
+        "word": "It is not until ～ that …"
+    },
+    "733": {
+        "meaning": "AのBに対する関係はCのDに対する関係に等しい",
+        "part_of_speech": "",
+        "pronunciation": "[dˈiː]",
+        "word": "A is to B what C is to D"
+    },
+    "734": {
+        "meaning": "…さえしない",
+        "part_of_speech": "",
+        "pronunciation": "[dˈuː]",
+        "word": "not so much as do"
+    },
+    "735": {
+        "meaning": "BほどAなものはない",
+        "part_of_speech": "",
+        "pronunciation": "[bˈiː]",
+        "word": "Nothing is more A than B."
+    },
+    "736": {
+        "meaning": "前者はA、後者はB",
+        "part_of_speech": "",
+        "pronunciation": "[bˈiː]",
+        "word": "the former A, the latter B"
+    },
+    "737": {
+        "meaning": "AとBとは別の物である",
+        "part_of_speech": "",
+        "pronunciation": "[ənˈʌdhɚ]",
+        "word": "A is one thing, and B is another"
+    },
+    "738": {
+        "meaning": "（人は）はただ…すればよい",
+        "part_of_speech": "",
+        "pronunciation": "[dˈuː]",
+        "word": "All one has to do is (to) do"
+    },
+    "739": {
+        "meaning": "…と言えば十分である",
+        "part_of_speech": "",
+        "pronunciation": "[dhˈæt]",
+        "word": "Suffice (it) to say that …"
+    },
+    "740": {
+        "meaning": "①（予定・運命）…することになっている ②（義務）…すべきである ③（意図・目的）…するつもりである ④（可能）…できる",
+        "part_of_speech": "",
+        "pronunciation": "[dˈuː]",
+        "word": "be to do"
+    },
+    "741": {
+        "meaning": "やむなく…する",
+        "part_of_speech": "",
+        "pronunciation": "[dˈuː]",
+        "word": "be forced to do"
+    },
+    "742": {
+        "meaning": "…することになっている、（世間で）…と考えられている",
+        "part_of_speech": "",
+        "pronunciation": "[dˈuː]",
+        "word": "be supposed to do"
+    },
+    "743": {
+        "meaning": "（～に対して）責めを負うべきである[責任がある]",
+        "part_of_speech": "",
+        "pronunciation": "[fˈɔːr]",
+        "word": "be to blame (for ～)"
+    },
+    "744": {
+        "meaning": "～の資格がある",
+        "part_of_speech": "",
+        "pronunciation": "[tˈuː]",
+        "word": "be entitled to ～"
+    },
+    "745": {
+        "meaning": "…する傾向がある、…しがちである",
+        "part_of_speech": "",
+        "pronunciation": "[dˈuː]",
+        "word": "tend to do"
+    },
+    "746": {
+        "meaning": "偶然…する",
+        "part_of_speech": "",
+        "pronunciation": "[dˈuː]",
+        "word": "happen to do"
+    },
+    "747": {
+        "meaning": "なんとか…する[やり遂げる]",
+        "part_of_speech": "",
+        "pronunciation": "[dˈuː]",
+        "word": "manage to do"
+    },
+    "748": {
+        "meaning": "（経済的・時間的に）…する余裕がある",
+        "part_of_speech": "",
+        "pronunciation": "[dˈuː]",
+        "word": "can afford to do"
+    },
+    "749": {
+        "meaning": "わざわざ…する",
+        "part_of_speech": "",
+        "pronunciation": "[dˈuː]",
+        "word": "bother to do"
+    },
+    "750": {
+        "meaning": "終わる",
+        "part_of_speech": "",
+        "pronunciation": "[klˈoʊs]",
+        "word": "come to an end/a close"
+    },
+    "751": {
+        "meaning": "…しさえする",
+        "part_of_speech": "",
+        "pronunciation": "[dˈuː]",
+        "word": "go so far as to do"
+    },
+    "752": {
+        "meaning": "…するよりほかに仕方がない",
+        "part_of_speech": "",
+        "pronunciation": "[dˈuː]",
+        "word": "have no (other) choice but to do"
+    },
+    "753": {
+        "meaning": "…して（時間・期間）を過ごす",
+        "part_of_speech": "",
+        "pronunciation": "[dˈuːɪng]",
+        "word": "spend ～ (in) doing"
+    },
+    "754": {
+        "meaning": "必ず…するよう努力する、…することを重視する",
+        "part_of_speech": "",
+        "pronunciation": "[dˈuːɪng]",
+        "word": "make a point of doing"
+    },
+    "755": {
+        "meaning": "（結果などは）未定である",
+        "part_of_speech": "",
+        "pronunciation": "[sˈiːn]",
+        "word": "remain to be seen"
+    },
+    "756": {
+        "meaning": "…する気持ちになる",
+        "part_of_speech": "",
+        "pronunciation": "[dˈuː]",
+        "word": "bring oneself to do"
+    },
+    "757": {
+        "meaning": "わざわざ[労を惜しまず]…する",
+        "part_of_speech": "",
+        "pronunciation": "[dˈuː]",
+        "word": "take the trouble to do"
+    },
+    "758": {
+        "meaning": "申し分ない",
+        "part_of_speech": "",
+        "pronunciation": "[dɪzˈaɪɚd]",
+        "word": "leave nothing to be desired"
+    },
+    "759": {
+        "meaning": "…するために",
+        "part_of_speech": "",
+        "pronunciation": "[dˈuː]",
+        "word": "in order/so as to do"
+    },
+    "760": {
+        "meaning": "…の点で、…のゆえに",
+        "part_of_speech": "",
+        "pronunciation": "[dhˈæt]",
+        "word": "in that …"
+    },
+    "761": {
+        "meaning": "（条件・時間的限度）…である限り",
+        "part_of_speech": "",
+        "pronunciation": "[ˈæz]",
+        "word": "as/so long as …"
+    },
+    "762": {
+        "meaning": "…するように取り計らう[気をつける]",
+        "part_of_speech": "",
+        "pronunciation": "[dhˈæt]",
+        "word": "see (to it) that …"
+    },
+    "763": {
+        "meaning": "～が…できるように",
+        "part_of_speech": "",
+        "pronunciation": "[dˈuː]",
+        "word": "so that ～ can do"
+    },
+    "764": {
+        "meaning": "…までに（は）",
+        "part_of_speech": "",
+        "pronunciation": "[tˈaɪm]",
+        "word": "by the time …"
+    },
+    "765": {
+        "meaning": "～だ、その結果…だ",
+        "part_of_speech": "",
+        "pronunciation": "[dhˈæt]",
+        "word": "～, so (that) …"
+    },
+    "766": {
+        "meaning": "…である以上、今はもう…なので",
+        "part_of_speech": "",
+        "pronunciation": "[dhˈæt]",
+        "word": "now that …"
+    },
+    "767": {
+        "meaning": "①[主に米]もし…ならば ②[主に英]…するといけないから、…に備えて",
+        "part_of_speech": "",
+        "pronunciation": "[kˈeɪs]",
+        "word": "in case …"
+    },
+    "768": {
+        "meaning": "…を考慮すれば、…なので",
+        "part_of_speech": "",
+        "pronunciation": "[dhˈæt]",
+        "word": "given (that) …"
+    },
+    "769": {
+        "meaning": "まさに…するときに",
+        "part_of_speech": "",
+        "pronunciation": "[ˈæz]",
+        "word": "even as …"
+    },
+    "770": {
+        "meaning": "もしあるとしても、もしあれば",
+        "part_of_speech": "",
+        "pronunciation": "[ˈɛniː]",
+        "word": "if any"
+    },
+    "771": {
+        "meaning": "…という条件で、…ならば",
+        "part_of_speech": "",
+        "pronunciation": "[dhˈæt]",
+        "word": "on (the) condition (that) …"
+    },
+    "772": {
+        "meaning": "～が…しないように、～が…するといけないから",
+        "part_of_speech": "",
+        "pronunciation": "[shˈʊd]",
+        "word": "lest ～ (should) …"
+    },
+    "773": {
+        "meaning": "AやらBやらで",
+        "part_of_speech": "",
+        "pronunciation": "[bˈiː]",
+        "word": "what with A and B"
+    },
+    "774": {
+        "meaning": "Aだ、その上Bでもある",
+        "part_of_speech": "",
+        "pronunciation": "[dhˈæt]",
+        "word": "A, and B at that"
+    },
+    "775": {
+        "meaning": "…だから",
+        "part_of_speech": "",
+        "pronunciation": "[ˈæz]",
+        "word": "inasmuch/in as much as …"
+    },
+    "776": {
+        "meaning": "ほぼ、かろうじて",
+        "part_of_speech": "",
+        "pronunciation": "[əbˈaʊt]",
+        "word": "just about"
+    },
+    "777": {
+        "meaning": "先に行く、（ためらわず）進む",
+        "part_of_speech": "",
+        "pronunciation": "[əhhˈɛd]",
+        "word": "go ahead"
+    },
+    "778": {
+        "meaning": "①（魅力的なので）～を見てみる、～を調査[点検]する ②（図書館などから）～借り出す",
+        "part_of_speech": "",
+        "pronunciation": "[ˈaʊt]",
+        "word": "check out ～"
+    },
+    "779": {
+        "meaning": "①持ちこたえる、頑張る ②待つ、電話を切らずにいる ③しっかりつかむ",
+        "part_of_speech": "",
+        "pronunciation": "[ˈɑːn]",
+        "word": "hold on"
+    },
+    "780": {
+        "meaning": "（電話を）切る、（衣服など）を掛ける、～を中断する",
+        "part_of_speech": "",
+        "pronunciation": "[ˈʌp]",
+        "word": "hang up ～"
+    },
+    "781": {
+        "meaning": "～を試してみる",
+        "part_of_speech": "",
+        "pronunciation": "[trˈaɪ]",
+        "word": "give ～ a try"
+    },
+    "782": {
+        "meaning": "～に手を貸す",
+        "part_of_speech": "",
+        "pronunciation": "[hhˈænd]",
+        "word": "give ～ a hand"
+    },
+    "783": {
+        "meaning": "～に折り返し電話する、～に電話をかけ直す、～を呼び戻す",
+        "part_of_speech": "",
+        "pronunciation": "[bˈæk]",
+        "word": "call back ～"
+    },
+    "784": {
+        "meaning": "最初から",
+        "part_of_speech": "",
+        "pronunciation": "[skrˈæch]",
+        "word": "from scratch"
+    },
+    "785": {
+        "meaning": "～を見送る",
+        "part_of_speech": "",
+        "pronunciation": "[ˈɔːf]",
+        "word": "see ～ off"
+    },
+    "786": {
+        "meaning": "息を止める、（期待して）息をひそめて待つ",
+        "part_of_speech": "",
+        "pronunciation": "[brˈɛth]",
+        "word": "hold one's breath"
+    },
+    "787": {
+        "meaning": "（車・船などを）運転して",
+        "part_of_speech": "",
+        "pronunciation": "[wˈiːl]",
+        "word": "at/behind the wheel"
+    },
+    "788": {
+        "meaning": "そうは言ったものの",
+        "part_of_speech": "",
+        "pronunciation": "[dhˈæt]",
+        "word": "having said that"
+    },
+    "789": {
+        "meaning": "（口語で）時間ちょうどに、きっかりに",
+        "part_of_speech": "",
+        "pronunciation": "[dˈɑːt]",
+        "word": "on the dot"
+    },
+    "790": {
+        "meaning": "～にお願いをする[頼む]",
+        "part_of_speech": "",
+        "pronunciation": "[fˈeɪvɚ]",
+        "word": "ask ～ a favor"
+    },
+    "791": {
+        "meaning": "（whatを目的語に）～のつもりである",
+        "part_of_speech": "",
+        "pronunciation": "[ˈæt]",
+        "word": "drive at ～"
+    },
+    "792": {
+        "meaning": "面目を失う",
+        "part_of_speech": "",
+        "pronunciation": "[fˈeɪs]",
+        "word": "lose (one's) face"
+    },
+    "793": {
+        "meaning": "あっという間に",
+        "part_of_speech": "",
+        "pronunciation": "[ˈɪt]",
+        "word": "before one knows it"
+    },
+    "794": {
+        "meaning": "（口語で）（帰らずに）そこらで待つ",
+        "part_of_speech": "",
+        "pronunciation": "[stˈɪk]",
+        "word": "stick around/about"
+    },
+    "795": {
+        "meaning": "その日の仕事を終える",
+        "part_of_speech": "",
+        "pronunciation": "[dˈeɪ]",
+        "word": "call it a day"
+    },
+    "796": {
+        "meaning": "（外国語など）を自由に使いこなす力がある",
+        "part_of_speech": "",
+        "pronunciation": "[ˈʌv]",
+        "word": "have (a) good command of ～"
+    },
+    "797": {
+        "meaning": "（幸運[成功]を）祈る",
+        "part_of_speech": "",
+        "pronunciation": "[krˈɔːst]",
+        "word": "keep one's fingers crossed"
+    },
+    "798": {
+        "meaning": "（～を）訪問する",
+        "part_of_speech": "",
+        "pronunciation": "[tˈuː]",
+        "word": "pay a visit (to ～）"
+    },
+    "799": {
+        "meaning": "～にとって当然の報いである",
+        "part_of_speech": "",
+        "pronunciation": "[rˈaɪt]",
+        "word": "serve ～ right"
+    },
+    "800": {
+        "meaning": "投票に行く",
+        "part_of_speech": "",
+        "pronunciation": "[pˈoʊlz]",
+        "word": "go to the polls"
+    },
+    "801": {
+        "meaning": "（公職に）就任する",
+        "part_of_speech": "",
+        "pronunciation": "[ˈɔːfəs]",
+        "word": "take office"
+    },
+    "802": {
+        "meaning": "～を見て見ぬふりをする",
+        "part_of_speech": "",
+        "pronunciation": "[tˈuː]",
+        "word": "turn a blind eye to ～"
+    },
+    "803": {
+        "meaning": "最後になったが",
+        "part_of_speech": "",
+        "pronunciation": "[lˈiːst]",
+        "word": "last but not least"
+    },
+    "804": {
+        "meaning": "～の顔を（見て）知っている",
+        "part_of_speech": "",
+        "pronunciation": "[sˈaɪt]",
+        "word": "know ～ by sight"
+    },
+    "805": {
+        "meaning": "（口調で）～をからかう[かつぐ]",
+        "part_of_speech": "",
+        "pronunciation": "[lˈɛg]",
+        "word": "pull ～'s leg"
+    },
+    "806": {
+        "meaning": "（口語で）要点、（決算書の最下行の）数字、最終結果",
+        "part_of_speech": "",
+        "pronunciation": "[lˈaɪn]",
+        "word": "the bottom line"
+    },
+    "807": {
+        "meaning": "（～を）見る",
+        "part_of_speech": "",
+        "pronunciation": "[ˈæt]",
+        "word": "have/take a look (at ～)"
+    },
+    "808": {
+        "meaning": "～はどんなものか",
+        "part_of_speech": "",
+        "pronunciation": "[lˈaɪk]",
+        "word": "What ～ like?"
+    },
+    "809": {
+        "meaning": "どうして～か何の目的で～か",
+        "part_of_speech": "",
+        "pronunciation": "[fˈɔːr]",
+        "word": "What ～ for?"
+    },
+    "810": {
+        "meaning": "見当がつかない",
+        "part_of_speech": "",
+        "pronunciation": "[aɪdˈiːə]",
+        "word": "have no idea"
+    },
+    "811": {
+        "meaning": "（口語で）～があればありがたい、～が欲しい",
+        "part_of_speech": "",
+        "pronunciation": "[jˈuːs]",
+        "word": "could use ～"
+    },
+    "812": {
+        "meaning": "どうして…か [= Why(…)?]",
+        "part_of_speech": "",
+        "pronunciation": "[hhˈaʊ]",
+        "word": "How come SV?"
+    },
+    "813": {
+        "meaning": "（時間をかけて）ゆっくりやる、自分のペースでやる",
+        "part_of_speech": "",
+        "pronunciation": "[tˈaɪm]",
+        "word": "take one's time"
+    },
+    "814": {
+        "meaning": "のんびり構える",
+        "part_of_speech": "",
+        "pronunciation": "[ˈiːziː]",
+        "word": "take it easy"
+    },
+    "815": {
+        "meaning": "（お礼の言葉に対して）どういたしまして",
+        "part_of_speech": "",
+        "pronunciation": "[plˈɛzhɚ]",
+        "word": "My pleasure."
+    },
+    "816": {
+        "meaning": "自分の言うことを相手に分からせる",
+        "part_of_speech": "",
+        "pronunciation": "[ˌʌndɚstˈʊd]",
+        "word": "make oneself understood"
+    },
+    "817": {
+        "meaning": "～によく会う",
+        "part_of_speech": "",
+        "pronunciation": "[ˈʌv]",
+        "word": "see much of ～"
+    },
+    "818": {
+        "meaning": "考え直す、考えを変える",
+        "part_of_speech": "",
+        "pronunciation": "[əgˈɛn]",
+        "word": "think again"
+    },
+    "819": {
+        "meaning": "～を自由に取る",
+        "part_of_speech": "",
+        "pronunciation": "[tˈuː]",
+        "word": "help oneself to ～"
+    },
+    "820": {
+        "meaning": "残念ながらそうではないようです",
+        "part_of_speech": "",
+        "pronunciation": "[nˈɑːt]",
+        "word": "I'm afraid not."
+    },
+    "821": {
+        "meaning": "A(人)にB(食事など)をおごる",
+        "part_of_speech": "",
+        "pronunciation": "[bˈiː]",
+        "word": "treat A to B"
+    },
+    "822": {
+        "meaning": "～にうんざりしている",
+        "part_of_speech": "",
+        "pronunciation": "[wˈɪdh]",
+        "word": "be fed up with ～"
+    },
+    "823": {
+        "meaning": "考えてみると、そういえば",
+        "part_of_speech": "",
+        "pronunciation": "[ˈɪt]",
+        "word": "come to think of it"
+    },
+    "824": {
+        "meaning": "～を高く評価する、～を尊敬[尊重]する",
+        "part_of_speech": "",
+        "pronunciation": "[ˈʌv]",
+        "word": "think much/highly of ～"
+    },
+    "825": {
+        "meaning": "伝説によると…ということだ",
+        "part_of_speech": "",
+        "pronunciation": "[dhˈæt]",
+        "word": "Legend has it (that) …"
+    },
+    "826": {
+        "meaning": "さあ着いた",
+        "part_of_speech": "",
+        "pronunciation": "[ˈɑːr]",
+        "word": "Here we are."
+    },
+    "827": {
+        "meaning": "（人と）仲良くなる[意気投合する]",
+        "part_of_speech": "",
+        "pronunciation": "[wˈɪdh]",
+        "word": "hit it off (with～)"
+    },
+    "828": {
+        "meaning": "足元[言動]に注意する",
+        "part_of_speech": "",
+        "pronunciation": "[stˈɛp]",
+        "word": "watch one's step"
+    },
+    "829": {
+        "meaning": "（伝言・手紙などで）～によろしくと伝える",
+        "part_of_speech": "",
+        "pronunciation": "[tˈuː]",
+        "word": "give one's regard to ～"
+    },
+    "830": {
+        "meaning": "冗談でしょうまさか",
+        "part_of_speech": "",
+        "pronunciation": "[mˈiː]",
+        "word": "You're kidding (me)."
+    },
+    "831": {
+        "meaning": "～の影響を受けやすい、～に感染しやすい",
+        "part_of_speech": "",
+        "pronunciation": "[tˈuː]",
+        "word": "be susceptible to ～"
+    },
+    "832": {
+        "meaning": "（～と）食い違っている、（～と）反目し合っている",
+        "part_of_speech": "",
+        "pronunciation": "[wˈɪdh]",
+        "word": "be at odds (with ～)"
+    },
+    "833": {
+        "meaning": "～に献身する、～と固く約束する[誓う]",
+        "part_of_speech": "",
+        "pronunciation": "[tˈuː]",
+        "word": "be committed to ～"
+    },
+    "834": {
+        "meaning": "定着している",
+        "part_of_speech": "",
+        "pronunciation": "[stˈeɪ]",
+        "word": "be here to stay"
+    },
+    "835": {
+        "meaning": "…しがちである/～にかかりやすい",
+        "part_of_speech": "",
+        "pronunciation": "[dˈoʊtoʊ]",
+        "word": "be liable to do/to ～"
+    },
+    "836": {
+        "meaning": "～に懸命[熱心]である",
+        "part_of_speech": "",
+        "pronunciation": "[bˈiː]",
+        "word": "be intent on/upon ～"
+    },
+    "837": {
+        "meaning": "とても～にはかなわない",
+        "part_of_speech": "",
+        "pronunciation": "[fˈɔːr]",
+        "word": "be no match for ～"
+    },
+    "838": {
+        "meaning": "（病気・誘惑など）に弱い、（非難・攻撃など）を受けやすい",
+        "part_of_speech": "",
+        "pronunciation": "[tˈuː]",
+        "word": "be vulnerable to ～"
+    },
+    "839": {
+        "meaning": "～の資格がある",
+        "part_of_speech": "",
+        "pronunciation": "[fˈɔːr]",
+        "word": "be eligible for ～"
+    },
+    "840": {
+        "meaning": "…する価値がある",
+        "part_of_speech": "",
+        "pronunciation": "[dˈuːɪng]",
+        "word": "be worth doing"
+    },
+    "841": {
+        "meaning": "…しようと狙っている",
+        "part_of_speech": "",
+        "pronunciation": "[dˈuː]",
+        "word": "be out to do"
+    },
+    "842": {
+        "meaning": "一心を耳に傾けている",
+        "part_of_speech": "",
+        "pronunciation": "[ˈɪrz]",
+        "word": "be all ears"
+    },
+    "843": {
+        "meaning": "（～で）我を忘れる、（～に）夢中である",
+        "part_of_speech": "",
+        "pronunciation": "[wˈɪdh]",
+        "word": "be beside oneself (with ～)"
+    },
+    "844": {
+        "meaning": "～に向いている[適している]",
+        "part_of_speech": "",
+        "pronunciation": "[bˈiː]",
+        "word": "be cut out to be ～"
+    },
+    "845": {
+        "meaning": "（大）流行している",
+        "part_of_speech": "",
+        "pronunciation": "[rˈeɪjh]",
+        "word": "be (all) the rage"
+    },
+    "846": {
+        "meaning": "①～の説明となる、～の理由を説明する ②（割合など）を占める",
+        "part_of_speech": "",
+        "pronunciation": "[fˈɔːr]",
+        "word": "account for ～"
+    },
+    "847": {
+        "meaning": "～を可能にする、～を考慮に入れる",
+        "part_of_speech": "",
+        "pronunciation": "[fˈɔːr]",
+        "word": "allow for ～"
+    },
+    "848": {
+        "meaning": "（不十分ながら）～で我慢する",
+        "part_of_speech": "",
+        "pronunciation": "[fˈɔːr]",
+        "word": "settle for ～"
+    },
+    "849": {
+        "meaning": "～を恋しがる、～にあこがれる",
+        "part_of_speech": "",
+        "pronunciation": "[fˈɔːr]",
+        "word": "yearn for ～"
+    },
+    "850": {
+        "meaning": "～の価値[重要性]を持つ",
+        "part_of_speech": "",
+        "pronunciation": "[fˈɔːr]",
+        "word": "count for ～"
+    },
+    "851": {
+        "meaning": "～をうまく処理する、～に対処する",
+        "part_of_speech": "",
+        "pronunciation": "[wˈɪdh]",
+        "word": "cope with ～"
+    },
+    "852": {
+        "meaning": "～と一致する、～と同時に起こる",
+        "part_of_speech": "",
+        "pronunciation": "[wˈɪdh]",
+        "word": "coincide with ～"
+    },
+    "853": {
+        "meaning": "（規則・命令など）に従う[応じる]",
+        "part_of_speech": "",
+        "pronunciation": "[wˈɪdh]",
+        "word": "comply with ～"
+    },
+    "854": {
+        "meaning": "～なしですます",
+        "part_of_speech": "",
+        "pronunciation": "[wˈɪdh]",
+        "word": "dispense with ～"
+    },
+    "855": {
+        "meaning": "～を処理する、～に注意を払う、～の世話をする",
+        "part_of_speech": "",
+        "pronunciation": "[tˈuː]",
+        "word": "attend to ～"
+    },
+    "856": {
+        "meaning": "～を熱望する",
+        "part_of_speech": "",
+        "pronunciation": "[tˈuː]",
+        "word": "aspire to ～"
+    },
+    "857": {
+        "meaning": "～に屈する[服従する]",
+        "part_of_speech": "",
+        "pronunciation": "[tˈuː]",
+        "word": "submit to ～"
+    },
+    "858": {
+        "meaning": "～に同意する",
+        "part_of_speech": "",
+        "pronunciation": "[tˈuː]",
+        "word": "consent to ～"
+    },
+    "859": {
+        "meaning": "（商品）を取り扱う、（仕事など）に従事する",
+        "part_of_speech": "",
+        "pronunciation": "[ɪn]",
+        "word": "deal in ～"
+    },
+    "860": {
+        "meaning": "～に固執する、～をやり直す",
+        "part_of_speech": "",
+        "pronunciation": "[ɪn]",
+        "word": "persist in ～"
+    },
+    "861": {
+        "meaning": "思う存分～をする、（快楽など）にふける",
+        "part_of_speech": "",
+        "pronunciation": "[ɪn]",
+        "word": "indulge in ～"
+    },
+    "862": {
+        "meaning": "（事業・計画など）に乗り出す、～を始める",
+        "part_of_speech": "",
+        "pronunciation": "[ɛmbˈɑːrk]",
+        "word": "embark on/upon ～"
+    },
+    "863": {
+        "meaning": "①～を詳しく述べる[書く] ②～をくよくよ[つくづく]考える、～に拘る",
+        "part_of_speech": "",
+        "pronunciation": "[dwˈɛl]",
+        "word": "dwell on/upon ～"
+    },
+    "864": {
+        "meaning": "～に（悪く）影響する、～にこたえる",
+        "part_of_speech": "",
+        "pronunciation": "[tˈɛl]",
+        "word": "tell on/upon ～"
+    },
+    "865": {
+        "meaning": "～を慎む",
+        "part_of_speech": "",
+        "pronunciation": "[frˈʌm]",
+        "word": "refrain from ～"
+    },
+    "866": {
+        "meaning": "～を差別する",
+        "part_of_speech": "",
+        "pronunciation": "[əgˈɛnst]",
+        "word": "discriminate against ～"
+    },
+    "867": {
+        "meaning": "（法など）に従う、（約束など）を守る",
+        "part_of_speech": "",
+        "pronunciation": "[bˈaɪ]",
+        "word": "abide by ～"
+    },
+    "868": {
+        "meaning": "①（問題などが）うまくいく、～を計画する、～を解決する、～の答を出す ②運動する",
+        "part_of_speech": "",
+        "pronunciation": "[ˈaʊt]",
+        "word": "work out ～"
+    },
+    "869": {
+        "meaning": "（可能性など）を排除する、～を認めない",
+        "part_of_speech": "",
+        "pronunciation": "[ˈaʊt]",
+        "word": "rule out ～"
+    },
+    "870": {
+        "meaning": "～を（１つだけ）選び出す",
+        "part_of_speech": "",
+        "pronunciation": "[ˈaʊt]",
+        "word": "single out ～"
+    },
+    "871": {
+        "meaning": "気絶する、酔いつぶれる",
+        "part_of_speech": "",
+        "pronunciation": "[ˈaʊt]",
+        "word": "pass out"
+    },
+    "872": {
+        "meaning": "（好機など）を逃す、～を取り逃す",
+        "part_of_speech": "",
+        "pronunciation": "[ˈɑːn]",
+        "word": "miss out on ～"
+    },
+    "873": {
+        "meaning": "～を終わりにする、終わる",
+        "part_of_speech": "",
+        "pronunciation": "[ˈʌp]",
+        "word": "wind up ～"
+    },
+    "874": {
+        "meaning": "①～を引き抜く[引き上げる]、（いすなど）を引き寄せる②（車などが）止まる、（車など）を止める",
+        "part_of_speech": "",
+        "pronunciation": "[ˈʌp]",
+        "word": "pull up ～"
+    },
+    "875": {
+        "meaning": "①～をさっと上げる、～を投げ上げる ②（食べた物を）吐く、～を吐く",
+        "part_of_speech": "",
+        "pronunciation": "[ˈʌp]",
+        "word": "throw up ～"
+    },
+    "876": {
+        "meaning": "～を寄せ集める、～を検挙[逮捕]する",
+        "part_of_speech": "",
+        "pronunciation": "[ˈʌp]",
+        "word": "round up ～"
+    },
+    "877": {
+        "meaning": "①（ファッション・考えなどが）人気が出る[流行する] ②理解する、気づく",
+        "part_of_speech": "",
+        "pronunciation": "[ˈɑːn]",
+        "word": "catch on"
+    },
+    "878": {
+        "meaning": "①（罰を受けずに）～をうまくやる ②～を持ち逃げする",
+        "part_of_speech": "",
+        "pronunciation": "[wˈɪdh]",
+        "word": "get away with ～"
+    },
+    "879": {
+        "meaning": "（～を）避ける[敬遠する]",
+        "part_of_speech": "",
+        "pronunciation": "[frˈʌm]",
+        "word": "shy away (from ～)"
+    },
+    "880": {
+        "meaning": "ぶらつく、付き合う",
+        "part_of_speech": "",
+        "pronunciation": "[hhˈæng]",
+        "word": "hang around/about/round"
+    },
+    "881": {
+        "meaning": "（仕事・問題など）に本気で取り掛かる",
+        "part_of_speech": "",
+        "pronunciation": "[tˈuː]",
+        "word": "get down to ～"
+    },
+    "882": {
+        "meaning": "～を失望させる",
+        "part_of_speech": "",
+        "pronunciation": "[dˈaʊn]",
+        "word": "let down ～"
+    },
+    "883": {
+        "meaning": "[口語で]（困難なこと）をやってのける",
+        "part_of_speech": "",
+        "pronunciation": "[ˈɔːf]",
+        "word": "pull off ～"
+    },
+    "884": {
+        "meaning": "（～を）やり遂げる",
+        "part_of_speech": "",
+        "pronunciation": "[fˈɑːloʊ]",
+        "word": "follow through (on/with ～)"
+    },
+    "885": {
+        "meaning": "（気がつくと）～にいる[～である]",
+        "part_of_speech": "",
+        "pronunciation": "[wˌʌnsˈɛlf]",
+        "word": "find oneself ～"
+    },
+    "886": {
+        "meaning": "（代用品などで）間に合わせる",
+        "part_of_speech": "",
+        "pronunciation": "[wˈɪdh]",
+        "word": "make do (with～)"
+    },
+    "887": {
+        "meaning": "①成功する②（約束など）を果たす、（損害など）を償う",
+        "part_of_speech": "",
+        "pronunciation": "[gˈʊd]",
+        "word": "make good ～"
+    },
+    "888": {
+        "meaning": "収入内でやりくりする",
+        "part_of_speech": "",
+        "pronunciation": "[mˈiːt]",
+        "word": "make (both) ends meet"
+    },
+    "889": {
+        "meaning": "（…という）ふりをする",
+        "part_of_speech": "",
+        "pronunciation": "[dhˈæt]",
+        "word": "make believe (that …)"
+    },
+    "890": {
+        "meaning": "～を当然のことと思う",
+        "part_of_speech": "",
+        "pronunciation": "[grˈæntəd]",
+        "word": "take ～ for granted"
+    },
+    "891": {
+        "meaning": "～を考慮に入れる",
+        "part_of_speech": "",
+        "pronunciation": "[əkˈaʊnt]",
+        "word": "take ～ into account"
+    },
+    "892": {
+        "meaning": "～をつかむ、～を捕まえる",
+        "part_of_speech": "",
+        "pronunciation": "[ˈʌv]",
+        "word": "take hold of ^"
+    },
+    "893": {
+        "meaning": "（～に）注目する、（～に）気づく",
+        "part_of_speech": "",
+        "pronunciation": "[ˈʌv]",
+        "word": "take notice (of～)"
+    },
+    "894": {
+        "meaning": "①（法律などが）施行[実施]される ②（薬などが）効く",
+        "part_of_speech": "",
+        "pronunciation": "[ɪfˈɛkt]",
+        "word": "take effect"
+    },
+    "895": {
+        "meaning": "骨を折る、努力する",
+        "part_of_speech": "",
+        "pronunciation": "[pˈeɪnz]",
+        "word": "take pains"
+    },
+    "896": {
+        "meaning": "（記録するなどして）～を把握する、～の跡をたどる",
+        "part_of_speech": "",
+        "pronunciation": "[ˈʌv]",
+        "word": "keep track of ～"
+    },
+    "897": {
+        "meaning": "（人）と一緒にいる、（人）の相手をする、（話など）に付き合う",
+        "part_of_speech": "",
+        "pronunciation": "[kˈʌmpənˌiː]",
+        "word": "keep ～ company"
+    },
+    "898": {
+        "meaning": "（時勢など）に遅れずついて行く",
+        "part_of_speech": "",
+        "pronunciation": "[kˈiːp]",
+        "word": "keep abreast of/with ～"
+    },
+    "899": {
+        "meaning": "～を手放す",
+        "part_of_speech": "",
+        "pronunciation": "[ˈʌv]",
+        "word": "let go of ～"
+    },
+    "900": {
+        "meaning": "（期待など）に添う[恥じない行動をする]、（義務など）を果たす",
+        "part_of_speech": "",
+        "pronunciation": "[tˈuː]",
+        "word": "live up to ～"
+    },
+    "901": {
+        "meaning": "～の目を正視する",
+        "part_of_speech": "",
+        "pronunciation": "[ˈaɪz]",
+        "word": "look ～ in the eye(s)"
+    },
+    "902": {
+        "meaning": "当てはまる、有効である",
+        "part_of_speech": "",
+        "pronunciation": "[trˈuː]",
+        "word": "hold true"
+    },
+    "903": {
+        "meaning": "～と折り合いがつく、（あきらめて）～を受け入れる",
+        "part_of_speech": "",
+        "pronunciation": "[wˈɪdh]",
+        "word": "come to terms with ～"
+    },
+    "904": {
+        "meaning": "明るみに出る、現れる",
+        "part_of_speech": "",
+        "pronunciation": "[lˈaɪt]",
+        "word": "come to light"
+    },
+    "905": {
+        "meaning": "（法律的に）成人になる",
+        "part_of_speech": "",
+        "pronunciation": "[ˈeɪjh]",
+        "word": "come of age"
+    },
+    "906": {
+        "meaning": "役に立つ",
+        "part_of_speech": "",
+        "pronunciation": "[hhˈændiː]",
+        "word": "come in handy"
+    },
+    "907": {
+        "meaning": "（目標・基準など）に達しない",
+        "part_of_speech": "",
+        "pronunciation": "[ˈʌv]",
+        "word": "fall short of ～"
+    },
+    "908": {
+        "meaning": "…するのに大いに役立つ",
+        "part_of_speech": "",
+        "pronunciation": "[dˈuː]",
+        "word": "go a long way to do"
+    },
+    "909": {
+        "meaning": "～への準備をする[道を開く]",
+        "part_of_speech": "",
+        "pronunciation": "[pˈeɪv]",
+        "word": "pave the way for/to ～"
+    },
+    "910": {
+        "meaning": "～を利用する",
+        "part_of_speech": "",
+        "pronunciation": "[jˈuːs]",
+        "word": "put ～ to use"
+    },
+    "911": {
+        "meaning": "もっともである、理屈に合う",
+        "part_of_speech": "",
+        "pronunciation": "[rˈiːzən]",
+        "word": "stand to reason"
+    },
+    "912": {
+        "meaning": "（～の）観光をする",
+        "part_of_speech": "",
+        "pronunciation": "[ˈʌv]",
+        "word": "see/do the sights (of～)"
+    },
+    "913": {
+        "meaning": "行間を読む、真意をつかむ",
+        "part_of_speech": "",
+        "pronunciation": "[lˈaɪn]",
+        "word": "read between the line"
+    },
+    "914": {
+        "meaning": "人のまねをする、先例になろう",
+        "part_of_speech": "",
+        "pronunciation": "[sˈuːt]",
+        "word": "follow suit"
+    },
+    "915": {
+        "meaning": "～に（悪意のない）いたずらをする",
+        "part_of_speech": "",
+        "pronunciation": "[ˈɑːn]",
+        "word": "play a joke on ～"
+    },
+    "916": {
+        "meaning": "～の神経にさわる",
+        "part_of_speech": "",
+        "pronunciation": "[nˈɝvz]",
+        "word": "get on ～'s nerves"
+    },
+    "917": {
+        "meaning": "～に勝つ、～を出し抜く",
+        "part_of_speech": "",
+        "pronunciation": "[ˈʌv]",
+        "word": "get/have the better of ～"
+    },
+    "918": {
+        "meaning": "（人）に仕返しをする[恨みを晴らす]",
+        "part_of_speech": "",
+        "pronunciation": "[wˈɪdh]",
+        "word": "get/be even with ～"
+    },
+    "919": {
+        "meaning": "～を抑える[食い止める]",
+        "part_of_speech": "",
+        "pronunciation": "[chˈɛk]",
+        "word": "hold/keep ～ in check"
+    },
+    "920": {
+        "meaning": "～に対する眼識[鑑識力]がある",
+        "part_of_speech": "",
+        "pronunciation": "[fˈɔːr]",
+        "word": "have an eye for ～"
+    },
+    "921": {
+        "meaning": "～を気にしている[心配している]",
+        "part_of_speech": "",
+        "pronunciation": "[mˈaɪnd]",
+        "word": "have ～ on one's mind"
+    },
+    "922": {
+        "meaning": "まだ…していない、これから…しなければならない",
+        "part_of_speech": "",
+        "pronunciation": "[dˈuː]",
+        "word": "have yet to do"
+    },
+    "923": {
+        "meaning": "思い切って[あえて]…する",
+        "part_of_speech": "",
+        "pronunciation": "[dˈuː]",
+        "word": "dare to do"
+    },
+    "924": {
+        "meaning": "AをBに課す[押しつける]",
+        "part_of_speech": "",
+        "pronunciation": "[bˈiː]",
+        "word": "impose A on/upon B"
+    },
+    "925": {
+        "meaning": "AをBのせいにする",
+        "part_of_speech": "",
+        "pronunciation": "[bˈiː]",
+        "word": "ascribe A to B"
+    },
+    "926": {
+        "meaning": "A(ある事柄)をB(人)に痛感させる",
+        "part_of_speech": "",
+        "pronunciation": "[bˈiː]",
+        "word": "bring A home to B"
+    },
+    "927": {
+        "meaning": "①（同一種類のもので）いろいろ[さまざま]な～ ②～の１種[１つの型]",
+        "part_of_speech": "",
+        "pronunciation": "[ˈʌv]",
+        "word": "a variety of ～"
+    },
+    "928": {
+        "meaning": "一握りの～、少数[量]の～",
+        "part_of_speech": "",
+        "pronunciation": "[ˈʌv]",
+        "word": "a handful of ～"
+    },
+    "929": {
+        "meaning": "多数の～",
+        "part_of_speech": "",
+        "pronunciation": "[ˈʌv]",
+        "word": "a host of ～"
+    },
+    "930": {
+        "meaning": "多数の～",
+        "part_of_speech": "",
+        "pronunciation": "[ˈʌv]",
+        "word": "scores of ～"
+    },
+    "931": {
+        "meaning": "多くの～、あまたの～",
+        "part_of_speech": "",
+        "pronunciation": "[mˈɛniː]",
+        "word": "many a/an ～"
+    },
+    "932": {
+        "meaning": "かなりの数の～",
+        "part_of_speech": "",
+        "pronunciation": "[fjˈuː]",
+        "word": "quite a few ～"
+    },
+    "933": {
+        "meaning": "あらゆる種類の～",
+        "part_of_speech": "",
+        "pronunciation": "[ˈʌv]",
+        "word": "all manner of ～"
+    },
+    "934": {
+        "meaning": "（すべて）自分1人で、（すべて）独力で",
+        "part_of_speech": "",
+        "pronunciation": "[ˈoʊn]",
+        "word": "(all) on one's own"
+    },
+    "935": {
+        "meaning": "問題の、論争中の[で]",
+        "part_of_speech": "",
+        "pronunciation": "[ˈɪshuː]",
+        "word": "at issue"
+    },
+    "936": {
+        "meaning": "（人）の自由になって[使えて]",
+        "part_of_speech": "",
+        "pronunciation": "[dɪspˈoʊzəl]",
+        "word": "at ～'s disposal"
+    },
+    "937": {
+        "meaning": "危うくなった[て]、賭けられた[て]",
+        "part_of_speech": "",
+        "pronunciation": "[stˈeɪk]",
+        "word": "at stake"
+    },
+    "938": {
+        "meaning": "全員に行き渡るだけの～",
+        "part_of_speech": "",
+        "pronunciation": "[ɚˈaʊnd]",
+        "word": "(enough) ～ to go around"
+    },
+    "939": {
+        "meaning": "①１つおきの～、～おきに ②残りのすべての～",
+        "part_of_speech": "",
+        "pronunciation": "[ˈʌdhɚ]",
+        "word": "every other ～"
+    },
+    "940": {
+        "meaning": "（将来）まさかの時[緊急時]に備えて",
+        "part_of_speech": "",
+        "pronunciation": "[dˈeɪ]",
+        "word": "for a rainy day"
+    },
+    "941": {
+        "meaning": "本格的に、熱心に",
+        "part_of_speech": "",
+        "pronunciation": "[ˈɝnɪst]",
+        "word": "in earnest"
+    },
+    "942": {
+        "meaning": "調子が良くて",
+        "part_of_speech": "",
+        "pronunciation": "[shˈeɪp]",
+        "word": "in (good) shape"
+    },
+    "943": {
+        "meaning": "（～のために）用意して、（～の身に）降りかかろうとして",
+        "part_of_speech": "",
+        "pronunciation": "[fˈɔːr]",
+        "word": "in store (for～)"
+    },
+    "944": {
+        "meaning": "準備[計画・進行]中で",
+        "part_of_speech": "",
+        "pronunciation": "[wˈɝks]",
+        "word": "in the works"
+    },
+    "945": {
+        "meaning": "まさしく～（の）",
+        "part_of_speech": "",
+        "pronunciation": "[ˈʌv]",
+        "word": "nothing short of ～"
+    },
+    "946": {
+        "meaning": "自分自身の～",
+        "part_of_speech": "",
+        "pronunciation": "[ˈoʊn]",
+        "word": "～ of one's own"
+    },
+    "947": {
+        "meaning": "（人）が…した",
+        "part_of_speech": "",
+        "pronunciation": "[dˈuːɪng]",
+        "word": "of one's (own) doing"
+    },
+    "948": {
+        "meaning": "（忙しく）移動中の[で]、活躍中の[で]",
+        "part_of_speech": "",
+        "pronunciation": "[mˈuːv]",
+        "word": "on the move"
+    },
+    "949": {
+        "meaning": "～気味で[の]",
+        "part_of_speech": "",
+        "pronunciation": "[sˈaɪd]",
+        "word": "on the ～ side"
+    },
+    "950": {
+        "meaning": "①手に負えない ②即座に",
+        "part_of_speech": "",
+        "pronunciation": "[hhˈænd]",
+        "word": "out of hand"
+    },
+    "951": {
+        "meaning": "あり得ない、不可能で",
+        "part_of_speech": "",
+        "pronunciation": "[kwˈɛschən]",
+        "word": "out of the question"
+    },
+    "952": {
+        "meaning": "一人当たりの[で]",
+        "part_of_speech": "",
+        "pronunciation": "[kˈæpɪtə]",
+        "word": "per capita"
+    },
+    "953": {
+        "meaning": "すっかり健康[正常]で",
+        "part_of_speech": "",
+        "pronunciation": "[rˈeɪn]",
+        "word": "right as rain"
+    },
+    "954": {
+        "meaning": "誰[何]にも劣らない",
+        "part_of_speech": "",
+        "pronunciation": "[nˈʌn]",
+        "word": "second to none"
+    },
+    "955": {
+        "meaning": "ちょっとした～、ある程度の～",
+        "part_of_speech": "",
+        "pronunciation": "[ə]",
+        "word": "something of a ～"
+    },
+    "956": {
+        "meaning": "～以上（の）",
+        "part_of_speech": "",
+        "pronunciation": "[ˈʌv]",
+        "word": "upward(s) of ～"
+    },
+    "957": {
+        "meaning": "～に（も）かかわらず、～に関係なく",
+        "part_of_speech": "",
+        "pronunciation": "[ˈʌv]",
+        "word": "regardless of ～"
+    },
+    "958": {
+        "meaning": "～に従って、～に応じて",
+        "part_of_speech": "",
+        "pronunciation": "[wˈɪdh]",
+        "word": "in accordance with ～"
+    },
+    "959": {
+        "meaning": "～に比例して",
+        "part_of_speech": "",
+        "pronunciation": "[tˈuː]",
+        "word": "in proportion to ～"
+    },
+    "960": {
+        "meaning": "～の通過後[跡]に、～の結果として",
+        "part_of_speech": "",
+        "pronunciation": "[ˈʌv]",
+        "word": "in the wake of ～"
+    },
+    "961": {
+        "meaning": "～現在で、～の時点で",
+        "part_of_speech": "",
+        "pronunciation": "[ˈʌv]",
+        "word": "as of ～"
+    },
+    "962": {
+        "meaning": "～がないならば",
+        "part_of_speech": "",
+        "pronunciation": "[fˈɔːr]",
+        "word": "but for ～"
+    },
+    "963": {
+        "meaning": "…と～の関係[間柄]で",
+        "part_of_speech": "",
+        "pronunciation": "[wˈɪdh]",
+        "word": "on ～ terms with …"
+    },
+    "964": {
+        "meaning": "～をしそうで、～の瀬戸際で",
+        "part_of_speech": "",
+        "pronunciation": "[ˈʌv]",
+        "word": "on the verge of ～"
+    },
+    "965": {
+        "meaning": "～から歩いて行けるところに",
+        "part_of_speech": "",
+        "pronunciation": "[ˈʌv]",
+        "word": "within walking distance of ～"
+    },
+    "966": {
+        "meaning": "…という趣旨の[で]",
+        "part_of_speech": "",
+        "pronunciation": "[dhˈæt]",
+        "word": "to the effect that …"
+    },
+    "967": {
+        "meaning": "適例",
+        "part_of_speech": "",
+        "pronunciation": "[pˈɔɪnt]",
+        "word": "a case in point"
+    },
+    "968": {
+        "meaning": "賛否両論",
+        "part_of_speech": "",
+        "pronunciation": "[kˈɑːnz]",
+        "word": "the pros and cons"
+    },
+    "969": {
+        "meaning": "無用の長物",
+        "part_of_speech": "",
+        "pronunciation": "[ˈɛləfənt]",
+        "word": "a white elephant"
+    },
+    "970": {
+        "meaning": "誰も触れたがらない話題",
+        "part_of_speech": "",
+        "pronunciation": "[rˈuːm]",
+        "word": "the elephant in the room"
+    },
+    "971": {
+        "meaning": "（～の）不可分の要素、（～の）最重要部分",
+        "part_of_speech": "",
+        "pronunciation": "[ˈʌv]",
+        "word": "part and parcel (of ～)"
+    },
+    "972": {
+        "meaning": "最初からずっと",
+        "part_of_speech": "",
+        "pronunciation": "[əlˈɔːng]",
+        "word": "all along"
+    },
+    "973": {
+        "meaning": "とても、非常に",
+        "part_of_speech": "",
+        "pronunciation": "[tˈuː]",
+        "word": "all too"
+    },
+    "974": {
+        "meaning": "そういうものとして、それ自体では",
+        "part_of_speech": "",
+        "pronunciation": "[sˈʌch]",
+        "word": "as such"
+    },
+    "975": {
+        "meaning": "直接に、じかに",
+        "part_of_speech": "",
+        "pronunciation": "[hhˈænd]",
+        "word": "(at) first hand"
+    },
+    "976": {
+        "meaning": "～の都合の良いときに",
+        "part_of_speech": "",
+        "pronunciation": "[kənvˈiːnjəns]",
+        "word": "at ～'s convenience"
+    },
+    "977": {
+        "meaning": "急に、即座に",
+        "part_of_speech": "",
+        "pronunciation": "[nˈoʊtɪs]",
+        "word": "at/on short notice"
+    },
+    "978": {
+        "meaning": "思いのままに、随意に",
+        "part_of_speech": "",
+        "pronunciation": "[wˈɪl]",
+        "word": "at will"
+    },
+    "979": {
+        "meaning": "概して",
+        "part_of_speech": "",
+        "pronunciation": "[lˈɑːrjh]",
+        "word": "by and large"
+    },
+    "980": {
+        "meaning": "（口論で）やがては、将来は",
+        "part_of_speech": "",
+        "pronunciation": "[rˈoʊd]",
+        "word": "down the road"
+    },
+    "981": {
+        "meaning": "早い時期に、早くから",
+        "part_of_speech": "",
+        "pronunciation": "[ˈɑːn]",
+        "word": "early on"
+    },
+    "982": {
+        "meaning": "気分転換に、たまには",
+        "part_of_speech": "",
+        "pronunciation": "[chˈeɪnjh]",
+        "word": "for a change"
+    },
+    "983": {
+        "meaning": "よくは知らないが、たぶん",
+        "part_of_speech": "",
+        "pronunciation": "[nˈoʊ]",
+        "word": "for all I know"
+    },
+    "984": {
+        "meaning": "①無料で ②無駄に",
+        "part_of_speech": "",
+        "pronunciation": "[nˈʌthɪng]",
+        "word": "for nothing"
+    },
+    "985": {
+        "meaning": "どちらかと言えば、もしあるとしても",
+        "part_of_speech": "",
+        "pronunciation": "[ˈɛniːthˌɪng]",
+        "word": "if anything"
+    },
+    "986": {
+        "meaning": "連続して",
+        "part_of_speech": "",
+        "pronunciation": "[rˈoʊ]",
+        "word": "in a row"
+    },
+    "987": {
+        "meaning": "（代理人でなく）じかに、自ら",
+        "part_of_speech": "",
+        "pronunciation": "[pˈɝsən]",
+        "word": "in person"
+    },
+    "988": {
+        "meaning": "（過去を）振り返って（みて）",
+        "part_of_speech": "",
+        "pronunciation": "[rˈɛtrəspˌɛkt]",
+        "word": "in retrospect"
+    },
+    "989": {
+        "meaning": "普通は、たいてい",
+        "part_of_speech": "",
+        "pronunciation": "[nˈɑːt]",
+        "word": "more often than not"
+    },
+    "990": {
+        "meaning": "考え直してみて",
+        "part_of_speech": "",
+        "pronunciation": "[thˈɔːt]",
+        "word": "on second thought"
+    },
+    "991": {
+        "meaning": "見たところは、表面上は",
+        "part_of_speech": "",
+        "pronunciation": "[ˈɪt]",
+        "word": "on the face of it"
+    },
+    "992": {
+        "meaning": "①その場で、即座に ②（口語で）窮地に立って、困って",
+        "part_of_speech": "",
+        "pronunciation": "[spˈɑːt]",
+        "word": "on the spot"
+    },
+    "993": {
+        "meaning": "きっぱりと、これを最後に",
+        "part_of_speech": "",
+        "pronunciation": "[ˈɔːl]",
+        "word": "once (and) for all"
+    },
+    "994": {
+        "meaning": "そのうちに",
+        "part_of_speech": "",
+        "pronunciation": "[dˈeɪz]",
+        "word": "one of these days"
+    },
+    "995": {
+        "meaning": "昔々",
+        "part_of_speech": "",
+        "pronunciation": "[tˈaɪm]",
+        "word": "once upon a time"
+    },
+    "996": {
+        "meaning": "①（glad, happy, pleased などの前で）とても、大いに ②遺憾[残念]ながら",
+        "part_of_speech": "",
+        "pronunciation": "[tˈuː]",
+        "word": "only too"
+    },
+    "997": {
+        "meaning": "ちょっと、なんとなく",
+        "part_of_speech": "",
+        "pronunciation": "[ˈʌv]",
+        "word": "sort/kind of ～"
+    },
+    "998": {
+        "meaning": "大したものではないが、こんな程度のものだが、",
+        "part_of_speech": "",
+        "pronunciation": "[ˈɪz]",
+        "word": "such as it is"
+    },
+    "999": {
+        "meaning": "逆に、あべこべに",
+        "part_of_speech": "",
+        "pronunciation": "[dhə]",
+        "word": "the other way around/round/about"
+    },
+    "1000": {
+        "meaning": "現在まで（のところ）",
+        "part_of_speech": "",
+        "pronunciation": "[dˈeɪt]",
+        "word": "to date"
+    },
+    "subject": "英語",
+    "title": "英熟語ターゲット1000"
+}

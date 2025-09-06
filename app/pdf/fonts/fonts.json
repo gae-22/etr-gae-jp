@@ -1,0 +1,80 @@
+{
+  "version": "1.0",
+  "description": "単語テスト生成ツール フォント設定",
+  "fonts": [
+    {
+      "name": "NotoSansJP-Regular",
+      "display_name": "Noto Sans JP Regular",
+      "filename": "NotoSansJP-Regular.ttf",
+      "type": "ttf",
+      "language": "ja",
+      "style": "regular",
+      "weight": 400,
+      "description": "日本語対応のメインフォント（Google Fonts）",
+      "url": "direct:https://fonts.gstatic.com/s/notosansjp/v54/-F6jfjtqLzI2JPCgQBnw7HFyzSD-AsregP8VFBEj75s.ttf",
+      "license": "SIL Open Font License 1.1",
+      "required": true,
+      "priority": 1
+    },
+    {
+      "name": "DejaVuSans",
+      "display_name": "DejaVu Sans",
+      "filename": "DejaVuSans.ttf",
+      "type": "ttf",
+      "language": "en",
+      "style": "regular",
+      "weight": 400,
+      "description": "英数字用のフォールバックフォント（通常体）",
+      "url": "https://github.com/dejavu-fonts/dejavu-fonts/releases/download/version_2_37/dejavu-fonts-ttf-2.37.zip",
+      "license": "Dejavu Fonts License",
+      "required": true,
+      "priority": 2,
+      "fallback": true
+    },
+    {
+      "name": "DejaVuSans-Bold",
+      "display_name": "DejaVu Sans Bold",
+      "filename": "DejaVuSans-Bold.ttf",
+      "type": "ttf",
+      "language": "en",
+      "style": "bold",
+      "weight": 700,
+      "description": "英数字用のフォールバックフォント（太字）",
+      "url": "https://github.com/dejavu-fonts/dejavu-fonts/releases/download/version_2_37/dejavu-fonts-ttf-2.37.zip",
+      "license": "Dejavu Fonts License",
+      "required": true,
+      "priority": 2,
+      "fallback": true
+    },
+    {
+      "name": "NotoSansJP-Bold",
+      "display_name": "Noto Sans JP Bold",
+      "filename": "NotoSansJP-Bold.ttf",
+      "type": "ttf",
+      "language": "ja",
+      "style": "bold",
+      "weight": 700,
+      "description": "日本語対応の太字フォント（Google Fonts）",
+      "url": "direct:https://fonts.gstatic.com/s/notosansjp/v54/-F6jfjtqLzI2JPCgQBnw7HFyzSD-AsregP8VFPYk75s.ttf",
+      "license": "SIL Open Font License 1.1",
+      "required": false,
+      "priority": 1
+    }
+  ],
+  "build_instructions": {
+    "download_method": "automatic",
+    "extract_to": "app/pdf/fonts/",
+    "verify_checksums": true,
+    "cache_downloads": true
+  },
+  "metadata": {
+    "last_updated": "2025-01-21",
+    "created_by": "単語テスト生成ツール",
+    "notes": [
+      "Noto Sans CJK は日本語、中国語、韓国語に対応した高品質フォント",
+      "DejaVu Sans は英数字表示の品質向上とフォールバック用途に使用",
+      "すべてのフォントは SIL Open Font License または同等のライセンス",
+      "ビルド時に自動ダウンロードして配置する"
+    ]
+  }
+}

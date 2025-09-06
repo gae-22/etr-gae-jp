@@ -1,0 +1,289 @@
+{% extends 'base.html' %} {% block content %}
+<section class="hero card" aria-labelledby="heroTitle">
+    <div class="hero-head">
+        <h2 id="heroTitle" class="hero-title">単語テストを作成</h2>
+        <div class="mode-switch" role="tablist" aria-label="モード切替">
+            <button id="modeQuiz" class="btn btn-ghost btn-ghost-brand btn-sm is-active" role="tab" aria-selected="true">小テストモード</button>
+            <button id="modePractice" class="btn btn-ghost btn-ghost-brand btn-sm" role="tab" aria-selected="false">学習モード</button>
+        </div>
+    </div>
+    <p class="hero-sub" id="modeDesc">単語帳を選んで範囲・形式を指定してください。</p>
+</section>
+
+<section class="card">
+    {# デフォルト科目（初期選択のラジオ用）を求める #}
+    {% set ns_def = namespace(default_subj='その他') %}
+    {% for db in databases %}
+        {% if db.identifier == default_series %}
+            {% set ns_def.default_subj = db.subject or 'その他' %}
+        {% endif %}
+    {% endfor %}
+
+    <div class="series-grid">
+        <fieldset class="field radios-vertical" aria-label="科目選択">
+            <legend>科目</legend>
+            {# 科目ごとのラジオを生成 #}
+            {% for group, items in (databases|sort(attribute='subject')|groupby('subject')) %}
+                {% set subj = group or 'その他' %}
+                <label class="radio">
+                    <input type="radio" name="subject" value="{{ subj }}" {% if subj == ns_def.default_subj %}checked{% endif %}>
+                    <span class="r-mark" aria-hidden="true"></span>
+                    <span class="r-label">{{ subj }}</span>
+                </label>
+            {% endfor %}
+        </fieldset>
+
+        <div class="field">
+            <label for="series" data-required>単語帳</label>
+            <div class="input-wrap has-icon">
+                <span class="input-icon" aria-hidden="true"><svg><use href="#i-book"/></svg></span>
+                <select id="series" name="series" aria-describedby="seriesHelp" aria-label="単語帳の選択" required>
+                    {% set ns = namespace(current=None) %}
+                    {% for db in databases|sort(attribute='subject') %}
+                        {% set subj = db.subject or 'その他' %}
+                        {% if ns.current != subj %}
+                            {% if ns.current is not none %}</optgroup>{% endif %}
+                            <optgroup label="{{ subj }}">
+                            {% set ns.current = subj %}
+                        {% endif %}
+                        <option value="{{ db.identifier }}" data-max-index="{{ db.max_index }}" {% if db.identifier == default_series %}selected{% endif %}>
+                            {{ db.display_name }}
+                        </option>
+                    {% endfor %}
+                    {% if ns.current is not none %}</optgroup>{% endif %}
+                </select>
+                <div id="seriesSelectCustom" class="select-custom" hidden></div>
+            </div>
+            <small id="seriesHelp" class="help">使用する単語帳を選択してください</small>
+        </div>
+    </div>
+
+</section>
+
+<form
+    id="quizForm"
+    method="post"
+    action="{{ url_for('main.generate') }}"
+    class="card form-grid"
+>
+    <input type="hidden" name="csrf_token" value="{{ csrf_token }}" />
+    <input type="hidden" name="series" id="seriesHidden" value="{{ default_series }}" />
+    <div class="field">
+        <label for="start" data-required>開始番号</label>
+        <div class="input-wrap has-icon">
+            <span class="input-icon" aria-hidden="true"><svg><use href="#i-hash"/></svg></span>
+            <input
+                id="start"
+                name="start"
+                type="number"
+                class="no-spin"
+                min="1"
+                max="{{ max_idx_map[default_series] if max_idx_map else 1900 }}"
+                value="{{ (defaults.start if defaults else 1) }}"
+                required
+                placeholder="例: 1"
+                aria-describedby="startHelp maxHelp"
+            />
+            <span class="suffix"
+                >/
+                <span id="maxSpan"
+                    >{{ max_idx_map[default_series] if max_idx_map else 1900
+                    }}</span
+                ></span
+            >
+        </div>
+        <small id="startHelp" class="help"
+            >最小 1、最大
+            <span id="maxHelp"
+                >{{ max_idx_map[default_series] if max_idx_map else 1900
+                }}</span
+            ></small
+        >
+    </div>
+
+    <div class="field">
+        <label for="end" data-required>終了番号</label>
+        <div class="input-wrap has-icon">
+            <span class="input-icon" aria-hidden="true"><svg><use href="#i-hash"/></svg></span>
+            <input
+                id="end"
+                name="end"
+                type="number"
+                class="no-spin"
+                min="1"
+                max="{{ max_idx_map[default_series] if max_idx_map else 1900 }}"
+                value="{{ (defaults.end if defaults else 100) }}"
+                required
+                placeholder="例: 100"
+                aria-describedby="endHelp maxHelp2"
+            />
+            <span class="suffix"
+                >/
+                <span id="maxSpan2"
+                    >{{ max_idx_map[default_series] if max_idx_map else 1900
+                    }}</span
+                ></span
+            >
+        </div>
+        <small id="endHelp" class="help"
+            >開始番号以上、最大
+            <span id="maxHelp2"
+                >{{ max_idx_map[default_series] if max_idx_map else 1900
+                }}</span
+            ></small
+        >
+    </div>
+
+    <div class="field" id="countField">
+        <label for="count" data-required>問題数</label>
+        <div class="input-wrap has-icon">
+            <span class="input-icon" aria-hidden="true"><svg><use href="#i-calc"/></svg></span>
+            <input
+                id="count"
+                name="count"
+                type="number"
+                class="no-spin"
+                min="1"
+                value="{{ (defaults.count if defaults else 20) }}"
+                required
+                placeholder="例: 20"
+                aria-describedby="countHelp"
+            />
+            <span class="suffix">/ ページあたり 20 問</span>
+        </div>
+        <small id="countHelp" class="help">20問ごとにPDFのページが分割されます</small>
+    </div>
+
+    <fieldset class="field radios direction-radios" role="radiogroup" aria-label="出題形式">
+        <legend>出題形式</legend>
+        <label class="radio">
+            <input type="radio" name="direction" value="ja" {% if not defaults
+            or defaults.direction == 'ja' %}checked{% endif %}>
+            <span class="r-mark" aria-hidden="true"></span>
+            <span id="directionLabelJA" class="r-label" data-dir="ja">英→日</span>
+        </label>
+        <label class="radio">
+            <input type="radio" name="direction" value="en" {% if defaults and
+            defaults.direction == 'en' %}checked{% endif %}>
+            <span class="r-mark" aria-hidden="true"></span>
+            <span id="directionLabelEN" class="r-label" data-dir="en">日→英</span>
+        </label>
+        <label class="radio">
+            <input type="radio" name="direction" value="mix" {% if defaults and
+            defaults.direction == 'mix' %}checked{% endif %}>
+            <span class="r-mark" aria-hidden="true"></span>
+            <span id="directionLabelMIX" class="r-label" data-dir="mix">混合</span>
+        </label>
+    </fieldset>
+
+    {% if errors %}
+    <div class="errors">
+        <ul>
+            {% for err in errors %}
+            <li>{{ err['loc'] }}: {{ err['msg'] }}</li>
+            {% endfor %}
+        </ul>
+    </div>
+    {% endif %}
+
+    <div class="actions">
+        <button type="submit" class="btn-primary" id="createBtn" aria-controls="panel-quiz" aria-describedby="createHint">
+            <span class="btn-icon" aria-hidden="true"><svg><use href="#i-file"/></svg></span>
+            <span id="createBtnLabel">PDF を作成</span>
+        </button>
+    </div>
+    <p id="createHint" class="sr-only">入力内容を送信してPDFを生成します。生成には数秒かかる場合があります。</p>
+</form>
+
+
+{% if recent_updates %}
+<section class="card" aria-labelledby="recentUpdatesTitle">
+    <div class="ru-header">
+        <h3 id="recentUpdatesTitle" class="hero-title">最近の更新</h3>
+        <a href="{{ url_for('main.updates') }}" class="btn btn-ghost btn-sm" title="すべて見る">すべて見る</a>
+    </div>
+    <ul class="ru-list" role="list">
+        {% for u in recent_updates %}
+            <li class="ru-item">
+                <div class="ru-body">
+                <div class="ru-row">
+                    <time class="ru-date" datetime="{{ u.date }}">{{ u.date }}</time>
+                        <strong class="ru-title">{{ u.title }}</strong>
+                </div>
+                        {% if u.tags %}
+                        <ul class="ru-tags" aria-label="タグ">
+                            {% for t in u.tags %}
+                            <li class="ru-chip">{{ t }}</li>
+                            {% endfor %}
+                        </ul>
+                        {% endif %}
+            </div>
+        </li>
+        {% endfor %}
+    </ul>
+
+</section>
+{% endif %}
+
+
+<section id="previewSection" class="preview-overlay hidden" aria-hidden="true">
+    <div class="preview-dialog" role="dialog" aria-modal="true" aria-labelledby="previewTitle">
+        <div class="preview-header">
+            <h3 id="previewTitle" class="preview-title">プレビュー</h3>
+            <!-- Combined PDF preview: tabs hidden -->
+            {# <div class="preview-actions">
+                <button type="button" class="btn-primary" id="saveBtn" title="保存" aria-controls="pdfFrameQuiz">
+                    <span class="btn-icon" aria-hidden="true"><svg><use href="#i-save"/></svg></span>
+                    <span>保存</span>
+                </button>
+                <button type="button" class="btn-primary" id="printBtn" title="印刷" aria-controls="pdfFrameQuiz">
+                    <span class="btn-icon" aria-hidden="true"><svg><use href="#i-printer"/></svg></span>
+                    <span>印刷</span>
+                </button>
+            </div> #}
+        </div>
+        <div class="preview-body">
+            <div id="panel-quiz" role="tabpanel" aria-labelledby="tab-quiz">
+                <iframe
+                    id="pdfFrameQuiz"
+                    title="問題プレビュー"
+                    loading="lazy"
+                ></iframe>
+            </div>
+        </div>
+        <p class="preview-hint">
+            プレビューが表示されない場合は、ブラウザのPDFビューアを有効にしてください。
+        </p>
+        <a id="downloadLinkQuiz" class="sr-only" download>download</a>
+        <a id="openLinkQuiz" class="sr-only" target="_blank" rel="noopener">open</a>
+        <input type="hidden" id="pdfFilenameQuiz" />
+    </div>
+</section>
+
+<!-- 右端に固定の設定パネル（プレビューとは独立） -->
+<aside class="settings-fixed" aria-labelledby="settingsFixedTitle">
+    <h4 id="settingsFixedTitle" class="preview-sidebar-title">設定</h4>
+    <div class="settings-scroll">
+        <dl class="settings-list" id="previewSettings">
+            <div class="settings-row">
+                <dt>単語帳</dt>
+                <dd id="ps-series">—</dd>
+            </div>
+            <div class="settings-row">
+                <dt>問題範囲</dt>
+                <dd id="ps-range">—</dd>
+            </div>
+            <div class="settings-row" data-only="quiz">
+                <dt>問題数</dt>
+                <dd id="ps-count">—</dd>
+            </div>
+            <div class="settings-row" data-only="quiz">
+                <dt>出題形式</dt>
+                <dd id="ps-direction">—</dd>
+            </div>
+        </dl>
+    </div>
+ </aside>
+
+<script src="{{ url_for('static', filename='js/index.js') }}" defer></script>
+{% endblock %}

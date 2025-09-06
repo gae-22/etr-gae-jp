@@ -1,0 +1,101 @@
+{% extends 'base.html' %} {% block content %}
+<section class="card" aria-labelledby="updatesTitle">
+    <h2 id="updatesTitle" class="hero-title">更新履歴</h2>
+    <p class="hero-sub">最新の変更点と改善内容をお知らせします。</p>
+</section>
+
+<section class="card">
+    {% if entries and entries|length %}
+    <ol class="updates-list">
+        {% for it in entries %}
+        <li class="update-item">
+            <div class="update-header">
+                <time datetime="{{ it.date }}" class="update-date">{{ it.date }}</time>
+                <h3 class="update-title">{{ it.title }}</h3>
+                {% if it.tags %}
+                <ul class="update-tags" aria-label="タグ">
+                    {% for t in it.tags %}
+                    <li class="tag">{{ t }}</li>
+                    {% endfor %}
+                </ul>
+                {% endif %}
+            </div>
+            {% if it.details and it.details|length %}
+            <ul class="update-details">
+                {% for d in it.details %}
+                <li>{{ d }}</li>
+                {% endfor %}
+            </ul>
+            {% endif %} {% if it.link %}
+            <p class="update-link">
+                <a href="{{ it.link }}" target="_blank" rel="noopener">詳しく見る</a>
+            </p>
+            {% endif %}
+        </li>
+        {% endfor %}
+    </ol>
+    {% else %}
+    <p>現在、公開できる更新情報はありません。</p>
+    {% endif %}
+</section>
+
+<style>
+    /***** updates page *****/
+    .updates-list {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+        display: grid;
+        gap: 1rem;
+    }
+    .update-item {
+        border: 1px solid var(--border);
+        border-radius: 12px;
+        padding: 1rem;
+        background: var(--surface);
+    }
+    .update-header {
+        display: grid;
+        gap: 0.25rem;
+    }
+    .update-date {
+        color: var(--muted);
+        font-size: 0.9rem;
+    }
+    .update-title {
+        margin: 0;
+        font-size: 1.05rem;
+    }
+    .update-tags {
+        list-style: none;
+        margin: 0.25rem 0 0;
+        padding: 0;
+        display: flex;
+        gap: 0.5rem;
+        flex-wrap: wrap;
+    }
+    .tag {
+        font-size: 0.75rem;
+        padding: 0.15rem 0.5rem;
+        border-radius: 999px;
+        background: var(--chip-bg);
+        color: var(--chip-fg);
+        border: 1px solid var(--border);
+    }
+    .update-details {
+        margin: 0.5rem 0 0;
+        padding-left: 1.25rem;
+    }
+    .update-link {
+        margin-top: 0.5rem;
+    }
+    :root[data-theme="dark"] {
+        --chip-bg: rgba(255, 255, 255, 0.04);
+        --chip-fg: #d1d5db;
+    }
+    :root[data-theme="light"] {
+        --chip-bg: #f3f4f6;
+        --chip-fg: #374151;
+    }
+</style>
+{% endblock %}

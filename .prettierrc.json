@@ -1,0 +1,22 @@
+{
+    "$schema": "https://json.schemastore.org/prettierrc",
+    "semi": true,
+    "singleQuote": false,
+    "trailingComma": "all",
+    "printWidth": 100,
+    "tabWidth": 4,
+    "useTabs": false,
+    "arrowParens": "always",
+    "endOfLine": "lf",
+    "bracketSpacing": true,
+    "bracketSameLine": false,
+    "embeddedLanguageFormatting": "auto",
+    "overrides": [
+        {
+            "files": ["*.md", "*.yml", "*.yaml", "*.json", "*.html"],
+            "options": {
+                "proseWrap": "preserve"
+            }
+        }
+    ]
+}

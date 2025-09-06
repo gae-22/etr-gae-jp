@@ -1,0 +1,26 @@
+#!/opt/homebrew/bin/bash
+set -euo pipefail
+
+REPO_ROOT="$(git rev-parse --show-toplevel)"
+cd "$REPO_ROOT"
+
+# --- Production-safety guards ---
+
+# Block if obvious debug flags are enabled in committed sources
+if git diff --cached --name-only | grep -E '^(run\.py|app/__init__\.py)$' >/dev/null 2>&1; then
+  if grep -E "debug\s*=\s*True" -n run.py app/__init__.py 2>/dev/null; then
+    echo "[pre-commit] Blocked: debug=True found in run.py/app/__init__.py" >&2
+    exit 1
+  fi
+fi
+
+# --- Lint ---
+if command -v uv >/dev/null 2>&1; then
+  echo "[pre-commit] Running Ruff lint..."
+  if ! uv run ruff check; then
+    echo "[pre-commit] Lint failed." >&2
+    exit 1
+  fi
+else
+  echo "[pre-commit] uv not found. Skipping lint." >&2
+fi

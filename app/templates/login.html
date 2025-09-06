@@ -1,0 +1,62 @@
+{% extends 'base.html' %} {% block content %}
+<section class="card login-card" aria-labelledby="loginTitle">
+    <h2 id="loginTitle" class="login-title">ログイン</h2>
+    <p id="loginDesc" class="login-subtitle">このサイトを利用するにはパスワードが必要です。</p>
+
+    {% if error %}
+    <div class="alert error" role="alert" aria-live="assertive">{{ error }}</div>
+    {% endif %}
+
+    <form method="post" action="{{ url_for('main.do_login') }}" class="field" autocomplete="on">
+        <input type="hidden" name="csrf_token" value="{{ csrf_token }}" />
+        <input type="hidden" name="next" value="{{ request.args.get('next', '') }}" />
+        <label for="password">パスワード</label>
+        <div class="input-wrap has-icon has-suffix">
+            <span class="input-icon" aria-hidden="true"
+                ><svg><use href="#i-lock" /></svg
+            ></span>
+            <input
+                id="password"
+                name="password"
+                type="password"
+                inputmode="text"
+                required
+                autocomplete="current-password"
+                aria-describedby="loginDesc"
+            />
+            <button
+                type="button"
+                class="input-suffix-btn"
+                id="togglePassword"
+                aria-label="パスワードの表示切替"
+                title="パスワードを表示/非表示"
+            >
+                <svg aria-hidden="true"><use href="#i-eye" /></svg>
+            </button>
+        </div>
+
+        <div class="actions" style="justify-content: flex-end">
+            <button class="btn-primary" type="submit">
+                <span class="btn-icon" aria-hidden="true"
+                    ><svg><use href="#i-key" /></svg
+                ></span>
+                <span>ログイン</span>
+            </button>
+        </div>
+    </form>
+</section>
+<script>
+    (function () {
+        const input = document.getElementById("password");
+        const btn = document.getElementById("togglePassword");
+        if (!input || !btn) return;
+        btn.addEventListener("click", () => {
+            const isPassword = input.getAttribute("type") === "password";
+            input.setAttribute("type", isPassword ? "text" : "password");
+            const use = btn.querySelector("use");
+            if (use) use.setAttribute("href", isPassword ? "#i-eye-off" : "#i-eye");
+            btn.setAttribute("aria-pressed", String(isPassword));
+        });
+    })();
+</script>
+{% endblock %}

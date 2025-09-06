@@ -1,0 +1,24 @@
+{
+    "[plaintext]": {
+        "editor.formatOnPaste": false,
+        "editor.formatOnSave": false,
+        "editor.formatOnType": false
+    },
+    "[poml]": {
+        "editor.defaultFormatter": "poml-team.poml",
+        "editor.indentSize": 4,
+        "editor.wordWrap": "on"
+    },
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+    "files.associations": {
+        "**/.github/copilot-instructions.md": "xml",
+    },
+    "[django-html]": {
+        "editor.defaultFormatter": "esbenp.prettier-vscode"
+    },
+    "github.copilot.chat.commitMessageGeneration.instructions": [
+        {
+            "file": "/.github/commit-message-instruction.poml"
+        }
+    ]
+}

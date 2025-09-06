@@ -1,0 +1,32 @@
+# Dependencies / environments
+node_modules
+.venv
+env
+venv
+
+# Build artifacts / caches
+__pycache__
+.ruff_cache
+.pytest_cache
+dist
+build
+
+# Data and binaries
+data/*.sqlite3
+*.sqlite3
+
+# Lock files
+uv.lock
+poetry.lock
+package-lock.json
+pnpm-lock.yaml
+yarn.lock
+
+# Generated or external
+*.min.js
+*.min.css
+*.bundle.*
+
+# OS/editor
+.DS_Store
+.vscode

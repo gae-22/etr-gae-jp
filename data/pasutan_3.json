@@ -1,0 +1,6604 @@
+{
+    "1": {
+        "meaning": "言う",
+        "part_of_speech": "動詞",
+        "pronunciation": "[sˈeɪ]",
+        "word": "say"
+    },
+    "2": {
+        "meaning": "を作る",
+        "part_of_speech": "動詞",
+        "pronunciation": "[mˈeɪk]",
+        "word": "make"
+    },
+    "3": {
+        "meaning": "（時間など）がかかる",
+        "part_of_speech": "動詞",
+        "pronunciation": "[tˈeɪk]",
+        "word": "take"
+    },
+    "4": {
+        "meaning": "が見える",
+        "part_of_speech": "動詞",
+        "pronunciation": "[sˈiː]",
+        "word": "see"
+    },
+    "5": {
+        "meaning": "働く",
+        "part_of_speech": "動詞",
+        "pronunciation": "[wˈɝk]",
+        "word": "work"
+    },
+    "6": {
+        "meaning": "与える",
+        "part_of_speech": "動詞",
+        "pronunciation": "[gˈɪv]",
+        "word": "give"
+    },
+    "7": {
+        "meaning": "見る",
+        "part_of_speech": "動詞",
+        "pronunciation": "[lˈʊk]",
+        "word": "look"
+    },
+    "8": {
+        "meaning": "見つける",
+        "part_of_speech": "動詞",
+        "pronunciation": "[fˈaɪnd]",
+        "word": "find"
+    },
+    "9": {
+        "meaning": "必要とする",
+        "part_of_speech": "動詞",
+        "pronunciation": "[nˈiːd]",
+        "word": "need"
+    },
+    "10": {
+        "meaning": "話す",
+        "part_of_speech": "動詞",
+        "pronunciation": "[tˈɛl]",
+        "word": "tell"
+    },
+    "11": {
+        "meaning": "感じる",
+        "part_of_speech": "動詞",
+        "pronunciation": "[fˈiːl]",
+        "word": "feel"
+    },
+    "12": {
+        "meaning": "見せる",
+        "part_of_speech": "動詞",
+        "pronunciation": "[shˈoʊ]",
+        "word": "show"
+    },
+    "13": {
+        "meaning": "置く",
+        "part_of_speech": "動詞",
+        "pronunciation": "[pˈʊt]",
+        "word": "put"
+    },
+    "14": {
+        "meaning": "変える",
+        "part_of_speech": "動詞",
+        "pronunciation": "[chˈeɪnjh]",
+        "word": "change"
+    },
+    "15": {
+        "meaning": "～になる",
+        "part_of_speech": "動詞",
+        "pronunciation": "[bɪkˈʌm]",
+        "word": "become"
+    },
+    "16": {
+        "meaning": "呼ぶ",
+        "part_of_speech": "動詞",
+        "pronunciation": "[kˈɔːl]",
+        "word": "call"
+    },
+    "17": {
+        "meaning": "曲がる",
+        "part_of_speech": "動詞",
+        "pronunciation": "[tˈɝn]",
+        "word": "turn"
+    },
+    "18": {
+        "meaning": "（会を）開く",
+        "part_of_speech": "動詞",
+        "pronunciation": "[hhˈoʊld]",
+        "word": "hold"
+    },
+    "19": {
+        "meaning": "始める",
+        "part_of_speech": "動詞",
+        "pronunciation": "[bɪgˈɪn]",
+        "word": "begin"
+    },
+    "20": {
+        "meaning": "を保つ",
+        "part_of_speech": "動詞",
+        "pronunciation": "[kˈiːp]",
+        "word": "keep"
+    },
+    "21": {
+        "meaning": "動く",
+        "part_of_speech": "動詞",
+        "pronunciation": "[mˈuːv]",
+        "word": "move"
+    },
+    "22": {
+        "meaning": "建てる",
+        "part_of_speech": "動詞",
+        "pronunciation": "[bˈɪld]",
+        "word": "build"
+    },
+    "23": {
+        "meaning": "持ってくる",
+        "part_of_speech": "動詞",
+        "pronunciation": "[brˈɪng]",
+        "word": "bring"
+    },
+    "24": {
+        "meaning": "支払う",
+        "part_of_speech": "動詞",
+        "pronunciation": "[pˈeɪ]",
+        "word": "pay"
+    },
+    "25": {
+        "meaning": "聞いて知る",
+        "part_of_speech": "動詞",
+        "pronunciation": "[hhˈiːr]",
+        "word": "hear"
+    },
+    "26": {
+        "meaning": "を閉める",
+        "part_of_speech": "動詞",
+        "pronunciation": "[klˈoʊs]",
+        "word": "close"
+    },
+    "27": {
+        "meaning": "試す",
+        "part_of_speech": "動詞",
+        "pronunciation": "[trˈaɪ]",
+        "word": "try"
+    },
+    "28": {
+        "meaning": "費用がかかる",
+        "part_of_speech": "動詞",
+        "pronunciation": "[kˈɑːst]",
+        "word": "cost"
+    },
+    "29": {
+        "meaning": "置き忘れる",
+        "part_of_speech": "動詞",
+        "pronunciation": "[lˈiːv]",
+        "word": "leave"
+    },
+    "30": {
+        "meaning": "他の",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[ˈʌdhɚ]",
+        "word": "other"
+    },
+    "31": {
+        "meaning": "右の",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[rˈaɪt]",
+        "word": "right"
+    },
+    "32": {
+        "meaning": "大部分の",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[mˈoʊst]",
+        "word": "most"
+    },
+    "33": {
+        "meaning": "自分自身の",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[ˈoʊn]",
+        "word": "own"
+    },
+    "34": {
+        "meaning": "そのような",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[sˈʌch]",
+        "word": "such"
+    },
+    "35": {
+        "meaning": "この前の",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[lˈæst]",
+        "word": "last"
+    },
+    "36": {
+        "meaning": "両方の",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[bˈoʊth]",
+        "word": "both"
+    },
+    "37": {
+        "meaning": "遅れた",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[lˈeɪt]",
+        "word": "late"
+    },
+    "38": {
+        "meaning": "同じ",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[sˈeɪm]",
+        "word": "same"
+    },
+    "39": {
+        "meaning": "もう１つの",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[ənˈʌdhɚ]",
+        "word": "another"
+    },
+    "40": {
+        "meaning": "興味深い",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[ˈɪntərˌɛstɪng]",
+        "word": "interesting"
+    },
+    "41": {
+        "meaning": "異なった",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[dˈɪfɚənt]",
+        "word": "different"
+    },
+    "42": {
+        "meaning": "少しの",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[lˈɪtəl]",
+        "word": "little"
+    },
+    "43": {
+        "meaning": "次の",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[nˈɛkst]",
+        "word": "next"
+    },
+    "44": {
+        "meaning": "重要な",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[ˌɪmpˈɔːrtənt]",
+        "word": "important"
+    },
+    "45": {
+        "meaning": "より良い",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[bˈɛtɚ]",
+        "word": "better"
+    },
+    "46": {
+        "meaning": "最も良い",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[bˈɛst]",
+        "word": "best"
+    },
+    "47": {
+        "meaning": "方法",
+        "part_of_speech": "名詞",
+        "pronunciation": "[wˈeɪ]",
+        "word": "way"
+    },
+    "48": {
+        "meaning": "もの",
+        "part_of_speech": "名詞",
+        "pronunciation": "[thˈɪng]",
+        "word": "thing"
+    },
+    "49": {
+        "meaning": "場所",
+        "part_of_speech": "名詞",
+        "pronunciation": "[plˈeɪs]",
+        "word": "place"
+    },
+    "50": {
+        "meaning": "終わり",
+        "part_of_speech": "名詞",
+        "pronunciation": "[ˈɛnd]",
+        "word": "end"
+    },
+    "51": {
+        "meaning": "部分",
+        "part_of_speech": "名詞",
+        "pronunciation": "[pˈɑːrt]",
+        "word": "part"
+    },
+    "52": {
+        "meaning": "グループ",
+        "part_of_speech": "名詞",
+        "pronunciation": "[grˈuːp]",
+        "word": "group"
+    },
+    "53": {
+        "meaning": "地域",
+        "part_of_speech": "名詞",
+        "pronunciation": "[ˈɛriːə]",
+        "word": "area"
+    },
+    "54": {
+        "meaning": "会社",
+        "part_of_speech": "名詞",
+        "pronunciation": "[kˈʌmpənˌiː]",
+        "word": "company"
+    },
+    "55": {
+        "meaning": "問題",
+        "part_of_speech": "名詞",
+        "pronunciation": "[prˈɑːbləm]",
+        "word": "problem"
+    },
+    "56": {
+        "meaning": "会合",
+        "part_of_speech": "名詞",
+        "pronunciation": "[mˈiːtɪng]",
+        "word": "meeting"
+    },
+    "57": {
+        "meaning": "報告",
+        "part_of_speech": "名詞",
+        "pronunciation": "[riːpˈɔːrt]",
+        "word": "report"
+    },
+    "58": {
+        "meaning": "国",
+        "part_of_speech": "名詞",
+        "pronunciation": "[kˈʌntriː]",
+        "word": "country"
+    },
+    "59": {
+        "meaning": "予定",
+        "part_of_speech": "名詞",
+        "pronunciation": "[plˈæn]",
+        "word": "plan"
+    },
+    "60": {
+        "meaning": "一員",
+        "part_of_speech": "名詞",
+        "pronunciation": "[mˈɛmbɚ]",
+        "word": "member"
+    },
+    "61": {
+        "meaning": "建物",
+        "part_of_speech": "名詞",
+        "pronunciation": "[bˈɪldɪng]",
+        "word": "building"
+    },
+    "62": {
+        "meaning": "単語",
+        "part_of_speech": "名詞",
+        "pronunciation": "[wˈɝd]",
+        "word": "word"
+    },
+    "63": {
+        "meaning": "質問",
+        "part_of_speech": "名詞",
+        "pronunciation": "[kwˈɛschən]",
+        "word": "question"
+    },
+    "64": {
+        "meaning": "月",
+        "part_of_speech": "名詞",
+        "pronunciation": "[mˈʌnth]",
+        "word": "month"
+    },
+    "65": {
+        "meaning": "商売",
+        "part_of_speech": "名詞",
+        "pronunciation": "[bˈɪznəs]",
+        "word": "business"
+    },
+    "66": {
+        "meaning": "情報",
+        "part_of_speech": "名詞",
+        "pronunciation": "[ˌɪnfˌɔːrmˈeɪshən]",
+        "word": "information"
+    },
+    "67": {
+        "meaning": "お金",
+        "part_of_speech": "名詞",
+        "pronunciation": "[mˈʌniː]",
+        "word": "money"
+    },
+    "68": {
+        "meaning": "列",
+        "part_of_speech": "名詞",
+        "pronunciation": "[lˈaɪn]",
+        "word": "line"
+    },
+    "69": {
+        "meaning": "たった今",
+        "part_of_speech": "副詞",
+        "pronunciation": "[jhˈʌst]",
+        "word": "just"
+    },
+    "70": {
+        "meaning": "～も",
+        "part_of_speech": "副詞",
+        "pronunciation": "[ˈɔːlsoʊ]",
+        "word": "also"
+    },
+    "71": {
+        "meaning": "よく",
+        "part_of_speech": "副詞",
+        "pronunciation": "[wˈɛl]",
+        "word": "well"
+    },
+    "72": {
+        "meaning": "最初に",
+        "part_of_speech": "副詞",
+        "pronunciation": "[fˈɝst]",
+        "word": "first"
+    },
+    "73": {
+        "meaning": "まだ",
+        "part_of_speech": "副詞",
+        "pronunciation": "[stˈɪl]",
+        "word": "still"
+    },
+    "74": {
+        "meaning": "～でさえ",
+        "part_of_speech": "副詞",
+        "pronunciation": "[ˈiːvɪn]",
+        "word": "even"
+    },
+    "75": {
+        "meaning": "あとで",
+        "part_of_speech": "副詞",
+        "pronunciation": "[lˈeɪtɚ]",
+        "word": "later"
+    },
+    "76": {
+        "meaning": "再び",
+        "part_of_speech": "副詞",
+        "pronunciation": "[əgˈɛn]",
+        "word": "again"
+    },
+    "77": {
+        "meaning": "一度も～ない",
+        "part_of_speech": "副詞",
+        "pronunciation": "[nˈɛvɚ]",
+        "word": "never"
+    },
+    "78": {
+        "meaning": "早く",
+        "part_of_speech": "副詞",
+        "pronunciation": "[ˈɝliː]",
+        "word": "early"
+    },
+    "79": {
+        "meaning": "１個につき",
+        "part_of_speech": "副詞",
+        "pronunciation": "[ˈiːch]",
+        "word": "each"
+    },
+    "80": {
+        "meaning": "よく",
+        "part_of_speech": "副詞",
+        "pronunciation": "[ˈɔːftən]",
+        "word": "often"
+    },
+    "81": {
+        "meaning": "もし～ならば",
+        "part_of_speech": "接続詞",
+        "pronunciation": "[ˈɪf]",
+        "word": "if"
+    },
+    "82": {
+        "meaning": "～するときに",
+        "part_of_speech": "接続詞",
+        "pronunciation": "[wˈɛn]",
+        "word": "when"
+    },
+    "83": {
+        "meaning": "～よりも",
+        "part_of_speech": "接続詞",
+        "pronunciation": "[dhˈæn]",
+        "word": "than"
+    },
+    "84": {
+        "meaning": "～する前に",
+        "part_of_speech": "接続詞",
+        "pronunciation": "[bɪfˈɔːr]",
+        "word": "before"
+    },
+    "85": {
+        "meaning": "～なので",
+        "part_of_speech": "接続詞",
+        "pronunciation": "[bɪkˈɔːz]",
+        "word": "because"
+    },
+    "86": {
+        "meaning": "しかしながら",
+        "part_of_speech": "接続詞",
+        "pronunciation": "[hhˌaʊˈɛvɚ]",
+        "word": "however"
+    },
+    "87": {
+        "meaning": "～する間に",
+        "part_of_speech": "接続詞",
+        "pronunciation": "[wˈaɪl]",
+        "word": "while"
+    },
+    "88": {
+        "meaning": "～で",
+        "part_of_speech": "前置詞",
+        "pronunciation": "[bˈaɪ]",
+        "word": "by"
+    },
+    "89": {
+        "meaning": "～を超えて",
+        "part_of_speech": "前置詞",
+        "pronunciation": "[ˈoʊvɚ]",
+        "word": "over"
+    },
+    "90": {
+        "meaning": "～を通り抜けて",
+        "part_of_speech": "前置詞",
+        "pronunciation": "[thrˈuː]",
+        "word": "through"
+    },
+    "91": {
+        "meaning": "～から",
+        "part_of_speech": "前置詞",
+        "pronunciation": "[sˈɪns]",
+        "word": "since"
+    },
+    "92": {
+        "meaning": "～のあちこちを",
+        "part_of_speech": "前置詞",
+        "pronunciation": "[ɚˈaʊnd]",
+        "word": "around"
+    },
+    "93": {
+        "meaning": "～の間中",
+        "part_of_speech": "前置詞",
+        "pronunciation": "[dˈʊrɪng]",
+        "word": "during"
+    },
+    "94": {
+        "meaning": "～まで",
+        "part_of_speech": "前置詞",
+        "pronunciation": "[əntˈɪl]",
+        "word": "until"
+    },
+    "95": {
+        "meaning": "～できた",
+        "part_of_speech": "助動詞",
+        "pronunciation": "[kˈʊd]",
+        "word": "could"
+    },
+    "96": {
+        "meaning": "～すべきだ",
+        "part_of_speech": "助動詞",
+        "pronunciation": "[shˈʊd]",
+        "word": "should"
+    },
+    "97": {
+        "meaning": "～しなければならない",
+        "part_of_speech": "助動詞",
+        "pronunciation": "[mˈʌst]",
+        "word": "must"
+    },
+    "98": {
+        "meaning": "もの",
+        "part_of_speech": "代名詞",
+        "pronunciation": "[wˈʌn]",
+        "word": "one"
+    },
+    "99": {
+        "meaning": "すべての人",
+        "part_of_speech": "代名詞",
+        "pronunciation": "[ˈɔːl]",
+        "word": "all"
+    },
+    "100": {
+        "meaning": "何か",
+        "part_of_speech": "代名詞",
+        "pronunciation": "[sˈʌmthɪng]",
+        "word": "something"
+    },
+    "101": {
+        "meaning": "信じる",
+        "part_of_speech": "動詞",
+        "pronunciation": "[bɪlˈiːv]",
+        "word": "believe"
+    },
+    "102": {
+        "meaning": "注文する",
+        "part_of_speech": "動詞",
+        "pronunciation": "[ˈɔːrdɚ]",
+        "word": "order"
+    },
+    "103": {
+        "meaning": "起こる",
+        "part_of_speech": "動詞",
+        "pronunciation": "[hhˈæpən]",
+        "word": "happen"
+    },
+    "104": {
+        "meaning": "返す",
+        "part_of_speech": "動詞",
+        "pronunciation": "[rɪtˈɝn]",
+        "word": "return"
+    },
+    "105": {
+        "meaning": "理解する",
+        "part_of_speech": "動詞",
+        "pronunciation": "[ˌʌndɚstˈænd]",
+        "word": "understand"
+    },
+    "106": {
+        "meaning": "望む",
+        "part_of_speech": "動詞",
+        "pronunciation": "[hhˈoʊp]",
+        "word": "hope"
+    },
+    "107": {
+        "meaning": "～をなくす",
+        "part_of_speech": "動詞",
+        "pronunciation": "[lˈuːz]",
+        "word": "lose"
+    },
+    "108": {
+        "meaning": "運ぶ",
+        "part_of_speech": "動詞",
+        "pronunciation": "[kˈæriː]",
+        "word": "carry"
+    },
+    "109": {
+        "meaning": "描く",
+        "part_of_speech": "動詞",
+        "pronunciation": "[drˈɔː]",
+        "word": "draw"
+    },
+    "110": {
+        "meaning": "勝つ",
+        "part_of_speech": "動詞",
+        "pronunciation": "[wˈɪn]",
+        "word": "win"
+    },
+    "111": {
+        "meaning": "話す",
+        "part_of_speech": "動詞",
+        "pronunciation": "[spˈiːk]",
+        "word": "speak"
+    },
+    "112": {
+        "meaning": "思い出す",
+        "part_of_speech": "動詞",
+        "pronunciation": "[rɪmˈɛmbɚ]",
+        "word": "remember"
+    },
+    "113": {
+        "meaning": "を割る",
+        "part_of_speech": "動詞",
+        "pronunciation": "[brˈeɪk]",
+        "word": "break"
+    },
+    "114": {
+        "meaning": "を過ごす",
+        "part_of_speech": "動詞",
+        "pronunciation": "[spˈɛnd]",
+        "word": "spend"
+    },
+    "115": {
+        "meaning": "デザインする",
+        "part_of_speech": "動詞",
+        "pronunciation": "[dɪzˈaɪn]",
+        "word": "design"
+    },
+    "116": {
+        "meaning": "学ぶ",
+        "part_of_speech": "動詞",
+        "pronunciation": "[lˈɝn]",
+        "word": "learn"
+    },
+    "117": {
+        "meaning": "練習する",
+        "part_of_speech": "動詞",
+        "pronunciation": "[prˈæktɪs]",
+        "word": "practice"
+    },
+    "118": {
+        "meaning": "送る",
+        "part_of_speech": "動詞",
+        "pronunciation": "[sˈɛnd]",
+        "word": "send"
+    },
+    "119": {
+        "meaning": "を栽培する",
+        "part_of_speech": "動詞",
+        "pronunciation": "[grˈoʊ]",
+        "word": "grow"
+    },
+    "120": {
+        "meaning": "決める",
+        "part_of_speech": "動詞",
+        "pronunciation": "[dˌɪsˈaɪd]",
+        "word": "decide"
+    },
+    "121": {
+        "meaning": "聞こえる",
+        "part_of_speech": "動詞",
+        "pronunciation": "[sˈaʊnd]",
+        "word": "sound"
+    },
+    "122": {
+        "meaning": "運転する",
+        "part_of_speech": "動詞",
+        "pronunciation": "[drˈaɪv]",
+        "word": "drive"
+    },
+    "123": {
+        "meaning": "を（注意して）見る",
+        "part_of_speech": "動詞",
+        "pronunciation": "[wˈɑːch]",
+        "word": "watch"
+    },
+    "124": {
+        "meaning": "待つ",
+        "part_of_speech": "動詞",
+        "pronunciation": "[wˈeɪt]",
+        "word": "wait"
+    },
+    "125": {
+        "meaning": "合格する",
+        "part_of_speech": "動詞",
+        "pronunciation": "[pˈæs]",
+        "word": "pass"
+    },
+    "126": {
+        "meaning": "売る",
+        "part_of_speech": "動詞",
+        "pronunciation": "[sˈɛl]",
+        "word": "sell"
+    },
+    "127": {
+        "meaning": "乗り遅れる",
+        "part_of_speech": "動詞",
+        "pronunciation": "[mˈɪs]",
+        "word": "miss"
+    },
+    "128": {
+        "meaning": "選ぶ",
+        "part_of_speech": "動詞",
+        "pronunciation": "[chˈuːz]",
+        "word": "choose"
+    },
+    "129": {
+        "meaning": "参加する",
+        "part_of_speech": "動詞",
+        "pronunciation": "[jhˈɔɪn]",
+        "word": "join"
+    },
+    "130": {
+        "meaning": "貯める",
+        "part_of_speech": "動詞",
+        "pronunciation": "[sˈeɪv]",
+        "word": "save"
+    },
+    "131": {
+        "meaning": "身に付ける",
+        "part_of_speech": "動詞",
+        "pronunciation": "[wˈɛr]",
+        "word": "wear"
+    },
+    "132": {
+        "meaning": "捕まえる",
+        "part_of_speech": "動詞",
+        "pronunciation": "[kˈæch]",
+        "word": "catch"
+    },
+    "133": {
+        "meaning": "十分な",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[ɪnˈʌf]",
+        "word": "enough"
+    },
+    "134": {
+        "meaning": "半分の",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[hhˈæf]",
+        "word": "half"
+    },
+    "135": {
+        "meaning": "おもな",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[mˈeɪn]",
+        "word": "main"
+    },
+    "136": {
+        "meaning": "確かな",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[shˈʊr]",
+        "word": "sure"
+    },
+    "137": {
+        "meaning": "無料の",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[frˈiː]",
+        "word": "free"
+    },
+    "138": {
+        "meaning": "特別な",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[spˈɛshəl]",
+        "word": "special"
+    },
+    "139": {
+        "meaning": "国際的な",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[ˌɪntɚnˈæshənɑːl]",
+        "word": "international"
+    },
+    "140": {
+        "meaning": "難しい",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[dˈɪfəkəlt]",
+        "word": "difficult"
+    },
+    "141": {
+        "meaning": "簡単な",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[ˈiːziː]",
+        "word": "easy"
+    },
+    "142": {
+        "meaning": "強い",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[strˈɔːng]",
+        "word": "strong"
+    },
+    "143": {
+        "meaning": "結構な",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[fˈaɪn]",
+        "word": "fine"
+    },
+    "144": {
+        "meaning": "フランスの",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[frˈɛnch]",
+        "word": "French"
+    },
+    "145": {
+        "meaning": "貧しい",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[pˈuːr]",
+        "word": "poor"
+    },
+    "146": {
+        "meaning": "間違った",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[rˈɔːng]",
+        "word": "wrong"
+    },
+    "147": {
+        "meaning": "電車",
+        "part_of_speech": "名詞",
+        "pronunciation": "[trˈeɪn]",
+        "word": "train"
+    },
+    "148": {
+        "meaning": "プレゼント",
+        "part_of_speech": "名詞",
+        "pronunciation": "[prˈɛzənt]",
+        "word": "present"
+    },
+    "149": {
+        "meaning": "考え",
+        "part_of_speech": "名詞",
+        "pronunciation": "[aɪdˈiːə]",
+        "word": "idea"
+    },
+    "150": {
+        "meaning": "仕事",
+        "part_of_speech": "名詞",
+        "pronunciation": "[jhˈɑːb]",
+        "word": "job"
+    },
+    "151": {
+        "meaning": "理由",
+        "part_of_speech": "名詞",
+        "pronunciation": "[rˈiːzən]",
+        "word": "reason"
+    },
+    "152": {
+        "meaning": "１時間",
+        "part_of_speech": "名詞",
+        "pronunciation": "[ˈaʊɚ]",
+        "word": "hour"
+    },
+    "153": {
+        "meaning": "事務所",
+        "part_of_speech": "名詞",
+        "pronunciation": "[ˈɔːfəs]",
+        "word": "office"
+    },
+    "154": {
+        "meaning": "警察",
+        "part_of_speech": "名詞",
+        "pronunciation": "[pəlˈiːs]",
+        "word": "police"
+    },
+    "155": {
+        "meaning": "種類",
+        "part_of_speech": "名詞",
+        "pronunciation": "[kˈaɪnd]",
+        "word": "kind"
+    },
+    "156": {
+        "meaning": "停留所",
+        "part_of_speech": "名詞",
+        "pronunciation": "[stˈɑːp]",
+        "word": "stop"
+    },
+    "157": {
+        "meaning": "１分",
+        "part_of_speech": "名詞",
+        "pronunciation": "[mˈɪnət]",
+        "word": "minute"
+    },
+    "158": {
+        "meaning": "銀行",
+        "part_of_speech": "名詞",
+        "pronunciation": "[bˈængk]",
+        "word": "bank"
+    },
+    "159": {
+        "meaning": "件名",
+        "part_of_speech": "名詞",
+        "pronunciation": "[səbjhˈɛkt]",
+        "word": "subject"
+    },
+    "160": {
+        "meaning": "規則",
+        "part_of_speech": "名詞",
+        "pronunciation": "[rˈuːl]",
+        "word": "rule"
+    },
+    "161": {
+        "meaning": "健康",
+        "part_of_speech": "名詞",
+        "pronunciation": "[hhˈɛlth]",
+        "word": "health"
+    },
+    "162": {
+        "meaning": "通り",
+        "part_of_speech": "名詞",
+        "pronunciation": "[strˈiːt]",
+        "word": "street"
+    },
+    "163": {
+        "meaning": "子ども",
+        "part_of_speech": "名詞",
+        "pronunciation": "[chˈaɪld]",
+        "word": "child"
+    },
+    "164": {
+        "meaning": "未来",
+        "part_of_speech": "名詞",
+        "pronunciation": "[fjˈuːchɚ]",
+        "word": "future"
+    },
+    "165": {
+        "meaning": "紙",
+        "part_of_speech": "名詞",
+        "pronunciation": "[pˈeɪpɚ]",
+        "word": "paper"
+    },
+    "166": {
+        "meaning": "答え",
+        "part_of_speech": "名詞",
+        "pronunciation": "[ˈænsɚ]",
+        "word": "answer"
+    },
+    "167": {
+        "meaning": "手紙",
+        "part_of_speech": "名詞",
+        "pronunciation": "[lˈɛtɚ]",
+        "word": "letter"
+    },
+    "168": {
+        "meaning": "食べ物",
+        "part_of_speech": "名詞",
+        "pronunciation": "[fˈuːd]",
+        "word": "food"
+    },
+    "169": {
+        "meaning": "看板",
+        "part_of_speech": "名詞",
+        "pronunciation": "[sˈaɪn]",
+        "word": "sign"
+    },
+    "170": {
+        "meaning": "行事",
+        "part_of_speech": "名詞",
+        "pronunciation": "[ɪvˈɛnt]",
+        "word": "event"
+    },
+    "171": {
+        "meaning": "模型",
+        "part_of_speech": "名詞",
+        "pronunciation": "[mˈɑːdəl]",
+        "word": "model"
+    },
+    "172": {
+        "meaning": "歴史",
+        "part_of_speech": "名詞",
+        "pronunciation": "[hhˈɪstɚiː]",
+        "word": "history"
+    },
+    "173": {
+        "meaning": "親",
+        "part_of_speech": "名詞",
+        "pronunciation": "[pˈɛrənt]",
+        "word": "parent"
+    },
+    "174": {
+        "meaning": "セール",
+        "part_of_speech": "名詞",
+        "pronunciation": "[sˈeɪl]",
+        "word": "sale"
+    },
+    "175": {
+        "meaning": "色",
+        "part_of_speech": "名詞",
+        "pronunciation": "[kˈʌlɚ]",
+        "word": "color"
+    },
+    "176": {
+        "meaning": "総合大学",
+        "part_of_speech": "名詞",
+        "pronunciation": "[jˌuːnəvˈɝsətiː]",
+        "word": "university"
+    },
+    "177": {
+        "meaning": "（男性に対して）お客様",
+        "part_of_speech": "名詞",
+        "pronunciation": "[sˈɝ]",
+        "word": "sir"
+    },
+    "178": {
+        "meaning": "妻",
+        "part_of_speech": "名詞",
+        "pronunciation": "[wˈaɪf]",
+        "word": "wife"
+    },
+    "179": {
+        "meaning": "病院",
+        "part_of_speech": "名詞",
+        "pronunciation": "[hhˈɑːspˌɪtəl]",
+        "word": "hospital"
+    },
+    "180": {
+        "meaning": "コンピューター",
+        "part_of_speech": "名詞",
+        "pronunciation": "[kəmpjˈuːtɚ]",
+        "word": "computer"
+    },
+    "181": {
+        "meaning": "息子",
+        "part_of_speech": "名詞",
+        "pronunciation": "[sˈʌn]",
+        "word": "son"
+    },
+    "182": {
+        "meaning": "掲示",
+        "part_of_speech": "名詞",
+        "pronunciation": "[nˈoʊtɪs]",
+        "word": "notice"
+    },
+    "183": {
+        "meaning": "動物",
+        "part_of_speech": "名詞",
+        "pronunciation": "[ˈænəməl]",
+        "word": "animal"
+    },
+    "184": {
+        "meaning": "すでに",
+        "part_of_speech": "副詞",
+        "pronunciation": "[ɔːlrˈɛdiː]",
+        "word": "already"
+    },
+    "185": {
+        "meaning": "まだ",
+        "part_of_speech": "副詞",
+        "pronunciation": "[jˈɛt]",
+        "word": "yet"
+    },
+    "186": {
+        "meaning": "ほとんど",
+        "part_of_speech": "副詞",
+        "pronunciation": "[ˈɔːlmˌoʊst]",
+        "word": "almost"
+    },
+    "187": {
+        "meaning": "遠くに",
+        "part_of_speech": "副詞",
+        "pronunciation": "[fˈɑːr]",
+        "word": "far"
+    },
+    "188": {
+        "meaning": "～もまた",
+        "part_of_speech": "副詞",
+        "pronunciation": "[ˈiːdhɚ]",
+        "word": "either"
+    },
+    "189": {
+        "meaning": "１度",
+        "part_of_speech": "副詞",
+        "pronunciation": "[wˈʌns]",
+        "word": "once"
+    },
+    "190": {
+        "meaning": "熱心に",
+        "part_of_speech": "副詞",
+        "pronunciation": "[hhˈɑːrd]",
+        "word": "hard"
+    },
+    "191": {
+        "meaning": "今までに",
+        "part_of_speech": "副詞",
+        "pronunciation": "[ˈɛvɚ]",
+        "word": "ever"
+    },
+    "192": {
+        "meaning": "一緒に",
+        "part_of_speech": "副詞",
+        "pronunciation": "[təgˈɛdhɚ]",
+        "word": "together"
+    },
+    "193": {
+        "meaning": "外で",
+        "part_of_speech": "副詞",
+        "pronunciation": "[ˈaʊtsˈaɪd]",
+        "word": "outside"
+    },
+    "194": {
+        "meaning": "その他に",
+        "part_of_speech": "副詞",
+        "pronunciation": "[ˈɛls]",
+        "word": "else"
+    },
+    "195": {
+        "meaning": "ときどき",
+        "part_of_speech": "副詞",
+        "pronunciation": "[səmtˈaɪmz]",
+        "word": "sometimes"
+    },
+    "196": {
+        "meaning": "～前に",
+        "part_of_speech": "副詞",
+        "pronunciation": "[əgˈoʊ]",
+        "word": "ago"
+    },
+    "197": {
+        "meaning": "たいてい",
+        "part_of_speech": "副詞",
+        "pronunciation": "[jˈuːzhəwəliː]",
+        "word": "usually"
+    },
+    "198": {
+        "meaning": "まもなく",
+        "part_of_speech": "副詞",
+        "pronunciation": "[sˈuːn]",
+        "word": "soon"
+    },
+    "199": {
+        "meaning": "（疑問文で）何か",
+        "part_of_speech": "代名詞",
+        "pronunciation": "[ˈɛniːthˌɪng]",
+        "word": "anything"
+    },
+    "200": {
+        "meaning": "彼女自身",
+        "part_of_speech": "代名詞",
+        "pronunciation": "[hhɚsˈɛlf]",
+        "word": "herself"
+    },
+    "201": {
+        "meaning": "終える",
+        "part_of_speech": "動詞",
+        "pronunciation": "[fˈɪnɪsh]",
+        "word": "finish"
+    },
+    "202": {
+        "meaning": "楽しむ",
+        "part_of_speech": "動詞",
+        "pronunciation": "[ˌɛnjhˈɔɪ]",
+        "word": "enjoy"
+    },
+    "203": {
+        "meaning": "紹介する",
+        "part_of_speech": "動詞",
+        "pronunciation": "[ˌɪntrədˈuːs]",
+        "word": "introduce"
+    },
+    "204": {
+        "meaning": "入る",
+        "part_of_speech": "動詞",
+        "pronunciation": "[ˈɛntɚ]",
+        "word": "enter"
+    },
+    "205": {
+        "meaning": "到着する",
+        "part_of_speech": "動詞",
+        "pronunciation": "[ɚˈaɪv]",
+        "word": "arrive"
+    },
+    "206": {
+        "meaning": "連絡をとる",
+        "part_of_speech": "動詞",
+        "pronunciation": "[kˈɑːntˌækt]",
+        "word": "contact"
+    },
+    "207": {
+        "meaning": "旅行する",
+        "part_of_speech": "動詞",
+        "pronunciation": "[trˈævəl]",
+        "word": "travel"
+    },
+    "208": {
+        "meaning": "結婚する",
+        "part_of_speech": "動詞",
+        "pronunciation": "[mˈɛriː]",
+        "word": "marry"
+    },
+    "209": {
+        "meaning": "心配する",
+        "part_of_speech": "動詞",
+        "pronunciation": "[wˈɝiː]",
+        "word": "worry"
+    },
+    "210": {
+        "meaning": "調べる",
+        "part_of_speech": "動詞",
+        "pronunciation": "[chˈɛk]",
+        "word": "check"
+    },
+    "211": {
+        "meaning": "忘れる",
+        "part_of_speech": "動詞",
+        "pronunciation": "[fɚgˈɛt]",
+        "word": "forget"
+    },
+    "212": {
+        "meaning": "眠る",
+        "part_of_speech": "動詞",
+        "pronunciation": "[slˈiːp]",
+        "word": "sleep"
+    },
+    "213": {
+        "meaning": "投げる",
+        "part_of_speech": "動詞",
+        "pronunciation": "[thrˈoʊ]",
+        "word": "throw"
+    },
+    "214": {
+        "meaning": "きれいにする",
+        "part_of_speech": "動詞",
+        "pronunciation": "[klˈiːn]",
+        "word": "clean"
+    },
+    "215": {
+        "meaning": "を上演する",
+        "part_of_speech": "動詞",
+        "pronunciation": "[pɚfˈɔːrm]",
+        "word": "perform"
+    },
+    "216": {
+        "meaning": "集める",
+        "part_of_speech": "動詞",
+        "pronunciation": "[kəlˈɛkt]",
+        "word": "collect"
+    },
+    "217": {
+        "meaning": "乗る",
+        "part_of_speech": "動詞",
+        "pronunciation": "[rˈaɪd]",
+        "word": "ride"
+    },
+    "218": {
+        "meaning": "雨が降る",
+        "part_of_speech": "動詞",
+        "pronunciation": "[rˈeɪn]",
+        "word": "rain"
+    },
+    "219": {
+        "meaning": "招待する",
+        "part_of_speech": "動詞",
+        "pronunciation": "[ˌɪnvˈaɪt]",
+        "word": "invite"
+    },
+    "220": {
+        "meaning": "傷つける",
+        "part_of_speech": "動詞",
+        "pronunciation": "[hhˈɝt]",
+        "word": "hurt"
+    },
+    "221": {
+        "meaning": "キャンプする",
+        "part_of_speech": "動詞",
+        "pronunciation": "[kˈæmp]",
+        "word": "camp"
+    },
+    "222": {
+        "meaning": "驚いた",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[sɚprˈaɪzd]",
+        "word": "surprised"
+    },
+    "223": {
+        "meaning": "プロの",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[prəfˈɛshənəl]",
+        "word": "professional"
+    },
+    "224": {
+        "meaning": "速い",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[fˈæst]",
+        "word": "fast"
+    },
+    "225": {
+        "meaning": "気の毒な",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[sˈɑːriː]",
+        "word": "sorry"
+    },
+    "226": {
+        "meaning": "人気のある",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[pˈɑːpjəlɚ]",
+        "word": "popular"
+    },
+    "227": {
+        "meaning": "用意ができて",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[rˈɛdiː]",
+        "word": "ready"
+    },
+    "228": {
+        "meaning": "重い",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[hhˈɛviː]",
+        "word": "heavy"
+    },
+    "229": {
+        "meaning": "親愛なる",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[dˈɪr]",
+        "word": "dear"
+    },
+    "230": {
+        "meaning": "暖かい",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[wˈɔːrm]",
+        "word": "warm"
+    },
+    "231": {
+        "meaning": "美しい",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[bjˈuːtəfəl]",
+        "word": "beautiful"
+    },
+    "232": {
+        "meaning": "安い",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[chˈiːp]",
+        "word": "cheap"
+    },
+    "233": {
+        "meaning": "有名な",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[fˈeɪməs]",
+        "word": "famous"
+    },
+    "234": {
+        "meaning": "疲れた",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[tˈaɪɚd]",
+        "word": "tired"
+    },
+    "235": {
+        "meaning": "怖がって",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[əfrˈeɪd]",
+        "word": "afraid"
+    },
+    "236": {
+        "meaning": "高価な",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[ɪkspˈɛnsɪv]",
+        "word": "expensive"
+    },
+    "237": {
+        "meaning": "お気に入りの",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[fˈeɪvɚɪt]",
+        "word": "favorite"
+    },
+    "238": {
+        "meaning": "忙しい",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[bˈɪziː]",
+        "word": "busy"
+    },
+    "239": {
+        "meaning": "わくわくした",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[ɪksˈaɪtəd]",
+        "word": "excited"
+    },
+    "240": {
+        "meaning": "わくわくさせる",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[ɪksˈaɪtɪng]",
+        "word": "exciting"
+    },
+    "241": {
+        "meaning": "イタリアの",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[ˌɪtˈæljən]",
+        "word": "Italian"
+    },
+    "242": {
+        "meaning": "医者",
+        "part_of_speech": "名詞",
+        "pronunciation": "[dˈɑːktɚ]",
+        "word": "doctor"
+    },
+    "243": {
+        "meaning": "鍵",
+        "part_of_speech": "名詞",
+        "pronunciation": "[kˈiː]",
+        "word": "key"
+    },
+    "244": {
+        "meaning": "庭",
+        "part_of_speech": "名詞",
+        "pronunciation": "[gˈɑːrdən]",
+        "word": "garden"
+    },
+    "245": {
+        "meaning": "宇宙",
+        "part_of_speech": "名詞",
+        "pronunciation": "[spˈeɪs]",
+        "word": "space"
+    },
+    "246": {
+        "meaning": "上演",
+        "part_of_speech": "名詞",
+        "pronunciation": "[pɚfˈɔːrməns]",
+        "word": "performance"
+    },
+    "247": {
+        "meaning": "駅",
+        "part_of_speech": "名詞",
+        "pronunciation": "[stˈeɪshən]",
+        "word": "station"
+    },
+    "248": {
+        "meaning": "機械",
+        "part_of_speech": "名詞",
+        "pronunciation": "[məshˈiːn]",
+        "word": "machine"
+    },
+    "249": {
+        "meaning": "競争",
+        "part_of_speech": "名詞",
+        "pronunciation": "[rˈeɪs]",
+        "word": "race"
+    },
+    "250": {
+        "meaning": "階",
+        "part_of_speech": "名詞",
+        "pronunciation": "[flˈɔːr]",
+        "word": "floor"
+    },
+    "251": {
+        "meaning": "ホール",
+        "part_of_speech": "名詞",
+        "pronunciation": "[hhˈɔːl]",
+        "word": "hall"
+    },
+    "252": {
+        "meaning": "単科大学",
+        "part_of_speech": "名詞",
+        "pronunciation": "[kˈɑːlɪjh]",
+        "word": "college"
+    },
+    "253": {
+        "meaning": "季節",
+        "part_of_speech": "名詞",
+        "pronunciation": "[sˈiːzən]",
+        "word": "season"
+    },
+    "254": {
+        "meaning": "理科",
+        "part_of_speech": "名詞",
+        "pronunciation": "[sˈaɪəns]",
+        "word": "science"
+    },
+    "255": {
+        "meaning": "馬",
+        "part_of_speech": "名詞",
+        "pronunciation": "[hhˈɔːrs]",
+        "word": "horse"
+    },
+    "256": {
+        "meaning": "めがね",
+        "part_of_speech": "名詞",
+        "pronunciation": "[glˈæsəz]",
+        "word": "glasses"
+    },
+    "257": {
+        "meaning": "夫",
+        "part_of_speech": "名詞",
+        "pronunciation": "[hhˈʌzbənd]",
+        "word": "husband"
+    },
+    "258": {
+        "meaning": "娘",
+        "part_of_speech": "名詞",
+        "pronunciation": "[dˈɔːtɚ]",
+        "word": "daughter"
+    },
+    "259": {
+        "meaning": "農場",
+        "part_of_speech": "名詞",
+        "pronunciation": "[fˈɑːrm]",
+        "word": "farm"
+    },
+    "260": {
+        "meaning": "星",
+        "part_of_speech": "名詞",
+        "pronunciation": "[stˈɑːr]",
+        "word": "star"
+    },
+    "261": {
+        "meaning": "コピー",
+        "part_of_speech": "名詞",
+        "pronunciation": "[kˈɑːpiː]",
+        "word": "copy"
+    },
+    "262": {
+        "meaning": "休日",
+        "part_of_speech": "名詞",
+        "pronunciation": "[hhˈɑːlədˌeɪ]",
+        "word": "holiday"
+    },
+    "263": {
+        "meaning": "得点",
+        "part_of_speech": "名詞",
+        "pronunciation": "[gˈoʊl]",
+        "word": "goal"
+    },
+    "264": {
+        "meaning": "図書館",
+        "part_of_speech": "名詞",
+        "pronunciation": "[lˈaɪbrɛrˌiː]",
+        "word": "library"
+    },
+    "265": {
+        "meaning": "電話",
+        "part_of_speech": "名詞",
+        "pronunciation": "[fˈoʊn]",
+        "word": "phone"
+    },
+    "266": {
+        "meaning": "音楽バンド",
+        "part_of_speech": "名詞",
+        "pronunciation": "[bˈænd]",
+        "word": "band"
+    },
+    "267": {
+        "meaning": "看護師",
+        "part_of_speech": "名詞",
+        "pronunciation": "[nˈɝs]",
+        "word": "nurse"
+    },
+    "268": {
+        "meaning": "店",
+        "part_of_speech": "名詞",
+        "pronunciation": "[stˈɔːr]",
+        "word": "store"
+    },
+    "269": {
+        "meaning": "台所",
+        "part_of_speech": "名詞",
+        "pronunciation": "[kˈɪchən]",
+        "word": "kitchen"
+    },
+    "270": {
+        "meaning": "スピーチ",
+        "part_of_speech": "名詞",
+        "pronunciation": "[spˈiːch]",
+        "word": "speech"
+    },
+    "271": {
+        "meaning": "旅行",
+        "part_of_speech": "名詞",
+        "pronunciation": "[tˈʊr]",
+        "word": "tour"
+    },
+    "272": {
+        "meaning": "新聞",
+        "part_of_speech": "名詞",
+        "pronunciation": "[nˈuːzpˌeɪpɚ]",
+        "word": "newspaper"
+    },
+    "273": {
+        "meaning": "事故",
+        "part_of_speech": "名詞",
+        "pronunciation": "[ˈæksədənt]",
+        "word": "accident"
+    },
+    "274": {
+        "meaning": "博物館",
+        "part_of_speech": "名詞",
+        "pronunciation": "[mjuːzˈiːəm]",
+        "word": "museum"
+    },
+    "275": {
+        "meaning": "ビデオ",
+        "part_of_speech": "名詞",
+        "pronunciation": "[vˈɪdiːoʊ]",
+        "word": "video"
+    },
+    "276": {
+        "meaning": "週末",
+        "part_of_speech": "名詞",
+        "pronunciation": "[wˈiːkˌɛnd]",
+        "word": "weekend"
+    },
+    "277": {
+        "meaning": "衣服",
+        "part_of_speech": "名詞",
+        "pronunciation": "[klˈoʊdhz]",
+        "word": "clothes"
+    },
+    "278": {
+        "meaning": "作家",
+        "part_of_speech": "名詞",
+        "pronunciation": "[rˈaɪtɚ]",
+        "word": "writer"
+    },
+    "279": {
+        "meaning": "農場経営者",
+        "part_of_speech": "名詞",
+        "pronunciation": "[fˈɑːrmɚ]",
+        "word": "farmer"
+    },
+    "280": {
+        "meaning": "免許証",
+        "part_of_speech": "名詞",
+        "pronunciation": "[lˈaɪsəns]",
+        "word": "license"
+    },
+    "281": {
+        "meaning": "訪問者",
+        "part_of_speech": "名詞",
+        "pronunciation": "[vˈɪzɪtɚ]",
+        "word": "visitor"
+    },
+    "282": {
+        "meaning": "山",
+        "part_of_speech": "名詞",
+        "pronunciation": "[mˈaʊntən]",
+        "word": "mountain"
+    },
+    "283": {
+        "meaning": "劇場",
+        "part_of_speech": "名詞",
+        "pronunciation": "[thˈiːeɪtɚ]",
+        "word": "theater"
+    },
+    "284": {
+        "meaning": "天気",
+        "part_of_speech": "名詞",
+        "pronunciation": "[wˈɛdhɚ]",
+        "word": "weather"
+    },
+    "285": {
+        "meaning": "雑誌",
+        "part_of_speech": "名詞",
+        "pronunciation": "[mˈægəzˌiːn]",
+        "word": "magazine"
+    },
+    "286": {
+        "meaning": "旅行する",
+        "part_of_speech": "名詞",
+        "pronunciation": "[trˈɪp]",
+        "word": "trip"
+    },
+    "287": {
+        "meaning": "びん",
+        "part_of_speech": "名詞",
+        "pronunciation": "[bˈɑːtəl]",
+        "word": "bottle"
+    },
+    "288": {
+        "meaning": "プール",
+        "part_of_speech": "名詞",
+        "pronunciation": "[pˈuːl]",
+        "word": "pool"
+    },
+    "289": {
+        "meaning": "優勝者",
+        "part_of_speech": "名詞",
+        "pronunciation": "[wˈɪnɚ]",
+        "word": "winner"
+    },
+    "290": {
+        "meaning": "果物",
+        "part_of_speech": "名詞",
+        "pronunciation": "[frˈuːt]",
+        "word": "fruit"
+    },
+    "291": {
+        "meaning": "湖",
+        "part_of_speech": "名詞",
+        "pronunciation": "[lˈeɪk]",
+        "word": "lake"
+    },
+    "292": {
+        "meaning": "１人で",
+        "part_of_speech": "副詞",
+        "pronunciation": "[əlˈoʊn]",
+        "word": "alone"
+    },
+    "293": {
+        "meaning": "ついに",
+        "part_of_speech": "副詞",
+        "pronunciation": "[fˈaɪnəliː]",
+        "word": "finally"
+    },
+    "294": {
+        "meaning": "もしかすると",
+        "part_of_speech": "副詞",
+        "pronunciation": "[mˈeɪbiː]",
+        "word": "maybe"
+    },
+    "295": {
+        "meaning": "代わりに",
+        "part_of_speech": "副詞",
+        "pronunciation": "[ˌɪnstˈɛd]",
+        "word": "instead"
+    },
+    "296": {
+        "meaning": "今夜",
+        "part_of_speech": "副詞",
+        "pronunciation": "[tənˈaɪt]",
+        "word": "tonight"
+    },
+    "297": {
+        "meaning": "２度",
+        "part_of_speech": "副詞",
+        "pronunciation": "[twˈaɪs]",
+        "word": "twice"
+    },
+    "298": {
+        "meaning": "～のそばに",
+        "part_of_speech": "前置詞",
+        "pronunciation": "[bɪsˈaɪd]",
+        "word": "beside"
+    },
+    "299": {
+        "meaning": "（疑問文で）誰か",
+        "part_of_speech": "代名詞",
+        "pronunciation": "[ˈɛniːwˌʌn]",
+        "word": "anyone"
+    },
+    "300": {
+        "meaning": "私自身",
+        "part_of_speech": "代名詞",
+        "pronunciation": "[mˌaɪsˈɛlf]",
+        "word": "myself"
+    },
+    "301": {
+        "meaning": "くつろぐ",
+        "part_of_speech": "動詞",
+        "pronunciation": "[rɪlˈæks]",
+        "word": "relax"
+    },
+    "302": {
+        "meaning": "～だと思う",
+        "part_of_speech": "動詞",
+        "pronunciation": "[gˈɛs]",
+        "word": "guess"
+    },
+    "303": {
+        "meaning": "借りる",
+        "part_of_speech": "動詞",
+        "pronunciation": "[bˈɑːrˌoʊ]",
+        "word": "borrow"
+    },
+    "304": {
+        "meaning": "祝う",
+        "part_of_speech": "動詞",
+        "pronunciation": "[sˈɛləbrˌeɪt]",
+        "word": "celebrate"
+    },
+    "305": {
+        "meaning": "雪が降る",
+        "part_of_speech": "動詞",
+        "pronunciation": "[snˈoʊ]",
+        "word": "snow"
+    },
+    "306": {
+        "meaning": "急ぐ",
+        "part_of_speech": "動詞",
+        "pronunciation": "[hhˈɝiː]",
+        "word": "hurry"
+    },
+    "307": {
+        "meaning": "焼く",
+        "part_of_speech": "動詞",
+        "pronunciation": "[bˈeɪk]",
+        "word": "bake"
+    },
+    "308": {
+        "meaning": "ハイキングする",
+        "part_of_speech": "動詞",
+        "pronunciation": "[hhˈaɪk]",
+        "word": "hike"
+    },
+    "309": {
+        "meaning": "おかしい",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[fˈʌniː]",
+        "word": "funny"
+    },
+    "310": {
+        "meaning": "病気の",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[sˈɪk]",
+        "word": "sick"
+    },
+    "311": {
+        "meaning": "ぬれた",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[wˈɛt]",
+        "word": "wet"
+    },
+    "312": {
+        "meaning": "怒っている",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[ˈænggriː]",
+        "word": "angry"
+    },
+    "313": {
+        "meaning": "中国の",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[chaɪnˈiːz]",
+        "word": "Chinese"
+    },
+    "314": {
+        "meaning": "うれしい",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[glˈæd]",
+        "word": "glad"
+    },
+    "315": {
+        "meaning": "健康な",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[hhˈɛlthiː]",
+        "word": "healthy"
+    },
+    "316": {
+        "meaning": "悲しい",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[sˈæd]",
+        "word": "sad"
+    },
+    "317": {
+        "meaning": "スペインの",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[spˈænɪsh]",
+        "word": "Spanish"
+    },
+    "318": {
+        "meaning": "緊張した",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[nˈɝvəs]",
+        "word": "nervous"
+    },
+    "319": {
+        "meaning": "汚れた",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[dˈɝtiː]",
+        "word": "dirty"
+    },
+    "320": {
+        "meaning": "空腹の",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[hhˈʌnggriː]",
+        "word": "hungry"
+    },
+    "321": {
+        "meaning": "混雑した",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[krˈaʊdəd]",
+        "word": "crowded"
+    },
+    "322": {
+        "meaning": "おいしい",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[dɪlˈɪshəs]",
+        "word": "delicious"
+    },
+    "323": {
+        "meaning": "晴れた",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[sˈʌniː]",
+        "word": "sunny"
+    },
+    "324": {
+        "meaning": "かわいい",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[kjˈuːt]",
+        "word": "cute"
+    },
+    "325": {
+        "meaning": "曇った",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[klˈaʊdiː]",
+        "word": "cloudy"
+    },
+    "326": {
+        "meaning": "一節",
+        "part_of_speech": "名詞",
+        "pronunciation": "[pˈæsəjh]",
+        "word": "passage"
+    },
+    "327": {
+        "meaning": "楽しみ",
+        "part_of_speech": "名詞",
+        "pronunciation": "[fˈʌn]",
+        "word": "fun"
+    },
+    "328": {
+        "meaning": "レストラン",
+        "part_of_speech": "名詞",
+        "pronunciation": "[rˈɛstɚˌɑːnt]",
+        "word": "restaurant"
+    },
+    "329": {
+        "meaning": "浜辺",
+        "part_of_speech": "名詞",
+        "pronunciation": "[bˈiːch]",
+        "word": "beach"
+    },
+    "330": {
+        "meaning": "賞",
+        "part_of_speech": "名詞",
+        "pronunciation": "[prˈaɪz]",
+        "word": "prize"
+    },
+    "331": {
+        "meaning": "チケット",
+        "part_of_speech": "名詞",
+        "pronunciation": "[tˈɪkət]",
+        "word": "ticket"
+    },
+    "332": {
+        "meaning": "コート",
+        "part_of_speech": "名詞",
+        "pronunciation": "[kˈoʊt]",
+        "word": "coat"
+    },
+    "333": {
+        "meaning": "贈り物",
+        "part_of_speech": "名詞",
+        "pronunciation": "[gˈɪft]",
+        "word": "gift"
+    },
+    "334": {
+        "meaning": "飛行機",
+        "part_of_speech": "名詞",
+        "pronunciation": "[plˈeɪn]",
+        "word": "plane"
+    },
+    "335": {
+        "meaning": "授業",
+        "part_of_speech": "名詞",
+        "pronunciation": "[lˈɛsən]",
+        "word": "lesson"
+    },
+    "336": {
+        "meaning": "成績",
+        "part_of_speech": "名詞",
+        "pronunciation": "[grˈeɪd]",
+        "word": "grade"
+    },
+    "337": {
+        "meaning": "カメラ",
+        "part_of_speech": "名詞",
+        "pronunciation": "[kˈæmɚə]",
+        "word": "camera"
+    },
+    "338": {
+        "meaning": "おじ",
+        "part_of_speech": "名詞",
+        "pronunciation": "[ˈʌngkəl]",
+        "word": "uncle"
+    },
+    "339": {
+        "meaning": "ドル",
+        "part_of_speech": "名詞",
+        "pronunciation": "[dˈɑːlɚ]",
+        "word": "dollar"
+    },
+    "340": {
+        "meaning": "俳優",
+        "part_of_speech": "名詞",
+        "pronunciation": "[ˈæktɚ]",
+        "word": "actor"
+    },
+    "341": {
+        "meaning": "祭り",
+        "part_of_speech": "名詞",
+        "pronunciation": "[fˈɛstəvəl]",
+        "word": "festival"
+    },
+    "342": {
+        "meaning": "空港",
+        "part_of_speech": "名詞",
+        "pronunciation": "[ˈɛrpˌɔːrt]",
+        "word": "airport"
+    },
+    "343": {
+        "meaning": "おば",
+        "part_of_speech": "名詞",
+        "pronunciation": "[ˈænt]",
+        "word": "aunt"
+    },
+    "344": {
+        "meaning": "皿",
+        "part_of_speech": "名詞",
+        "pronunciation": "[dˈɪsh]",
+        "word": "dish"
+    },
+    "345": {
+        "meaning": "映画",
+        "part_of_speech": "名詞",
+        "pronunciation": "[mˈuːviː]",
+        "word": "movie"
+    },
+    "346": {
+        "meaning": "野菜",
+        "part_of_speech": "名詞",
+        "pronunciation": "[vˈɛjhtəbəl]",
+        "word": "vegetable"
+    },
+    "347": {
+        "meaning": "教室",
+        "part_of_speech": "名詞",
+        "pronunciation": "[klˈæsrˌuːm]",
+        "word": "classroom"
+    },
+    "348": {
+        "meaning": "コンテスト",
+        "part_of_speech": "名詞",
+        "pronunciation": "[kˈɑːntɛst]",
+        "word": "contest"
+    },
+    "349": {
+        "meaning": "演奏会",
+        "part_of_speech": "名詞",
+        "pronunciation": "[kˈɑːnsɚt]",
+        "word": "concert"
+    },
+    "350": {
+        "meaning": "いとこ",
+        "part_of_speech": "名詞",
+        "pronunciation": "[kˈʌzən]",
+        "word": "cousin"
+    },
+    "351": {
+        "meaning": "チョコレート",
+        "part_of_speech": "名詞",
+        "pronunciation": "[chˈɔːklət]",
+        "word": "chocolate"
+    },
+    "352": {
+        "meaning": "おもちゃ",
+        "part_of_speech": "名詞",
+        "pronunciation": "[tˈɔɪ]",
+        "word": "toy"
+    },
+    "353": {
+        "meaning": "自転車",
+        "part_of_speech": "名詞",
+        "pronunciation": "[bˈaɪk]",
+        "word": "bike"
+    },
+    "354": {
+        "meaning": "辞書",
+        "part_of_speech": "名詞",
+        "pronunciation": "[dˈɪkshənˌɛriː]",
+        "word": "dictionary"
+    },
+    "355": {
+        "meaning": "サンドイッチ",
+        "part_of_speech": "名詞",
+        "pronunciation": "[sˈændwɪch]",
+        "word": "sandwich"
+    },
+    "356": {
+        "meaning": "写真",
+        "part_of_speech": "名詞",
+        "pronunciation": "[fˈoʊtˌoʊ]",
+        "word": "photo"
+    },
+    "357": {
+        "meaning": "トーナメント",
+        "part_of_speech": "名詞",
+        "pronunciation": "[tˈʊrnəmənt]",
+        "word": "tournament"
+    },
+    "358": {
+        "meaning": "アパート",
+        "part_of_speech": "名詞",
+        "pronunciation": "[əpˈɑːrtmənt]",
+        "word": "apartment"
+    },
+    "359": {
+        "meaning": "作り方",
+        "part_of_speech": "名詞",
+        "pronunciation": "[rˈɛsəpiː]",
+        "word": "recipe"
+    },
+    "360": {
+        "meaning": "ポスター",
+        "part_of_speech": "名詞",
+        "pronunciation": "[pˈoʊstɚ]",
+        "word": "poster"
+    },
+    "361": {
+        "meaning": "スーパーマーケット",
+        "part_of_speech": "名詞",
+        "pronunciation": "[sˈuːpɚmˌɑːrkɪt]",
+        "word": "supermarket"
+    },
+    "362": {
+        "meaning": "パイ",
+        "part_of_speech": "名詞",
+        "pronunciation": "[pˈaɪ]",
+        "word": "pie"
+    },
+    "363": {
+        "meaning": "祖父",
+        "part_of_speech": "名詞",
+        "pronunciation": "[grˈændfˌɑːdhɚ]",
+        "word": "grandfather"
+    },
+    "364": {
+        "meaning": "パレード",
+        "part_of_speech": "名詞",
+        "pronunciation": "[pɚˈeɪd]",
+        "word": "parade"
+    },
+    "365": {
+        "meaning": "喜劇",
+        "part_of_speech": "名詞",
+        "pronunciation": "[kˈɑːmədiː]",
+        "word": "comedy"
+    },
+    "366": {
+        "meaning": "祖母",
+        "part_of_speech": "名詞",
+        "pronunciation": "[grˈændmˌʌdhɚ]",
+        "word": "grandmother"
+    },
+    "367": {
+        "meaning": "サラダ",
+        "part_of_speech": "名詞",
+        "pronunciation": "[sˈæləd]",
+        "word": "salad"
+    },
+    "368": {
+        "meaning": "トラ",
+        "part_of_speech": "名詞",
+        "pronunciation": "[tˈaɪgɚ]",
+        "word": "tiger"
+    },
+    "369": {
+        "meaning": "ソファ",
+        "part_of_speech": "名詞",
+        "pronunciation": "[sˈoʊfə]",
+        "word": "sofa"
+    },
+    "370": {
+        "meaning": "競技場",
+        "part_of_speech": "名詞",
+        "pronunciation": "[stˈeɪdiːəm]",
+        "word": "stadium"
+    },
+    "371": {
+        "meaning": "趣味",
+        "part_of_speech": "名詞",
+        "pronunciation": "[hhˈɑːbiː]",
+        "word": "hobby"
+    },
+    "372": {
+        "meaning": "喫茶店",
+        "part_of_speech": "名詞",
+        "pronunciation": "",
+        "word": "café"
+    },
+    "373": {
+        "meaning": "教科書",
+        "part_of_speech": "名詞",
+        "pronunciation": "[tˈɛkstbˌʊk]",
+        "word": "textbook"
+    },
+    "374": {
+        "meaning": "動物園",
+        "part_of_speech": "名詞",
+        "pronunciation": "[zˈuː]",
+        "word": "zoo"
+    },
+    "375": {
+        "meaning": "歯医者",
+        "part_of_speech": "名詞",
+        "pronunciation": "[dˈɛntəst]",
+        "word": "dentist"
+    },
+    "376": {
+        "meaning": "軽い食事",
+        "part_of_speech": "名詞",
+        "pronunciation": "[snˈæk]",
+        "word": "snack"
+    },
+    "377": {
+        "meaning": "午前",
+        "part_of_speech": "名詞",
+        "pronunciation": "[ˈæm]",
+        "word": "a.m."
+    },
+    "378": {
+        "meaning": "財布",
+        "part_of_speech": "名詞",
+        "pronunciation": "[wˈɔːlət]",
+        "word": "wallet"
+    },
+    "379": {
+        "meaning": "午後",
+        "part_of_speech": "名詞",
+        "pronunciation": "[pˈiːˈɛm]",
+        "word": "p.m."
+    },
+    "380": {
+        "meaning": "祖父母",
+        "part_of_speech": "名詞",
+        "pronunciation": "[grˈændpˌɛrənt]",
+        "word": "grandparent"
+    },
+    "381": {
+        "meaning": "ピザ",
+        "part_of_speech": "名詞",
+        "pronunciation": "[pˈiːtsə]",
+        "word": "pizza"
+    },
+    "382": {
+        "meaning": "休み",
+        "part_of_speech": "名詞",
+        "pronunciation": "[veɪkˈeɪshən]",
+        "word": "vacation"
+    },
+    "383": {
+        "meaning": "体育館",
+        "part_of_speech": "名詞",
+        "pronunciation": "[jhˈɪm]",
+        "word": "gym"
+    },
+    "384": {
+        "meaning": "ロッカー",
+        "part_of_speech": "名詞",
+        "pronunciation": "[lˈɑːkɚ]",
+        "word": "locker"
+    },
+    "385": {
+        "meaning": "パン屋",
+        "part_of_speech": "名詞",
+        "pronunciation": "[bˈeɪkɚiː]",
+        "word": "bakery"
+    },
+    "386": {
+        "meaning": "バトミントン",
+        "part_of_speech": "名詞",
+        "pronunciation": "[bˈædmˌɪntən]",
+        "word": "badminton"
+    },
+    "387": {
+        "meaning": "Eメール",
+        "part_of_speech": "名詞",
+        "pronunciation": "[ˈiːmˌeɪl]",
+        "word": "e-mail"
+    },
+    "388": {
+        "meaning": "宇宙飛行士",
+        "part_of_speech": "名詞",
+        "pronunciation": "[ˈæstrənˌɑːt]",
+        "word": "astronaut"
+    },
+    "389": {
+        "meaning": "かぼちゃ",
+        "part_of_speech": "名詞",
+        "pronunciation": "[pˈʌmpkɪn]",
+        "word": "pumpkin"
+    },
+    "390": {
+        "meaning": "クッキー",
+        "part_of_speech": "名詞",
+        "pronunciation": "[kˈʊkiː]",
+        "word": "cookie"
+    },
+    "391": {
+        "meaning": "カフェテリア",
+        "part_of_speech": "名詞",
+        "pronunciation": "[kˌæfətˈɪriːə]",
+        "word": "cafeteria"
+    },
+    "392": {
+        "meaning": "インターネット",
+        "part_of_speech": "名詞",
+        "pronunciation": "[ˈɪntɚnˌɛt]",
+        "word": "Internet"
+    },
+    "393": {
+        "meaning": "書店",
+        "part_of_speech": "名詞",
+        "pronunciation": "[bˈʊkstˌɔːr]",
+        "word": "bookstore"
+    },
+    "394": {
+        "meaning": "結婚式",
+        "part_of_speech": "名詞",
+        "pronunciation": "[wˈɛdɪng]",
+        "word": "wedding"
+    },
+    "395": {
+        "meaning": "ウェブサイト",
+        "part_of_speech": "名詞",
+        "pronunciation": "[wˈɛbsˌaɪt]",
+        "word": "website"
+    },
+    "396": {
+        "meaning": "中学校",
+        "part_of_speech": "名詞",
+        "pronunciation": "[skˈuːl]",
+        "word": "junior high school"
+    },
+    "397": {
+        "meaning": "スノーボード",
+        "part_of_speech": "名詞",
+        "pronunciation": "[snˈoʊbˌɔːrd]",
+        "word": "snowboard"
+    },
+    "398": {
+        "meaning": "海外で",
+        "part_of_speech": "副詞",
+        "pronunciation": "[əbrˈɔːd]",
+        "word": "abroad"
+    },
+    "399": {
+        "meaning": "パートタイムで",
+        "part_of_speech": "副詞",
+        "pronunciation": "[pˈɑːrttˈaɪm]",
+        "word": "part-time"
+    },
+    "400": {
+        "meaning": "いつか",
+        "part_of_speech": "副詞",
+        "pronunciation": "[sˈʌmdˌeɪ]",
+        "word": "someday"
+    },
+    "401": {
+        "meaning": "意味する",
+        "part_of_speech": "動詞",
+        "pronunciation": "[mˈiːn]",
+        "word": "mean"
+    },
+    "402": {
+        "meaning": "～のように思われる",
+        "part_of_speech": "動詞",
+        "pronunciation": "[sˈiːm]",
+        "word": "seem"
+    },
+    "403": {
+        "meaning": "従う",
+        "part_of_speech": "動詞",
+        "pronunciation": "[fˈɑːloʊ]",
+        "word": "follow"
+    },
+    "404": {
+        "meaning": "を始める",
+        "part_of_speech": "動詞",
+        "pronunciation": "[stˈɑːrt]",
+        "word": "start"
+    },
+    "405": {
+        "meaning": "導く",
+        "part_of_speech": "動詞",
+        "pronunciation": "[lˈɛd]",
+        "word": "lead"
+    },
+    "406": {
+        "meaning": "支える",
+        "part_of_speech": "動詞",
+        "pronunciation": "[səpˈɔːrt]",
+        "word": "support"
+    },
+    "407": {
+        "meaning": "制御する",
+        "part_of_speech": "動詞",
+        "pronunciation": "[kəntrˈoʊl]",
+        "word": "control"
+    },
+    "408": {
+        "meaning": "演じる",
+        "part_of_speech": "動詞",
+        "pronunciation": "[ˈækt]",
+        "word": "act"
+    },
+    "409": {
+        "meaning": "提供する",
+        "part_of_speech": "動詞",
+        "pronunciation": "[ˈɔːfɚ]",
+        "word": "offer"
+    },
+    "410": {
+        "meaning": "録画する",
+        "part_of_speech": "動詞",
+        "pronunciation": "[rəkˈɔːrd]",
+        "word": "record"
+    },
+    "411": {
+        "meaning": "落ちる",
+        "part_of_speech": "動詞",
+        "pronunciation": "[fˈɔːl]",
+        "word": "fall"
+    },
+    "412": {
+        "meaning": "続ける",
+        "part_of_speech": "動詞",
+        "pronunciation": "[kəntˈɪnjuː]",
+        "word": "continue"
+    },
+    "413": {
+        "meaning": "生産する",
+        "part_of_speech": "動詞",
+        "pronunciation": "[prədˈuːs]",
+        "word": "produce"
+    },
+    "414": {
+        "meaning": "予想する",
+        "part_of_speech": "動詞",
+        "pronunciation": "[ɪkspˈɛkt]",
+        "word": "expect"
+    },
+    "415": {
+        "meaning": "現れる",
+        "part_of_speech": "動詞",
+        "pronunciation": "[əpˈɪr]",
+        "word": "appear"
+    },
+    "416": {
+        "meaning": "引き起こす",
+        "part_of_speech": "動詞",
+        "pronunciation": "[kˈɑːz]",
+        "word": "cause"
+    },
+    "417": {
+        "meaning": "共有する",
+        "part_of_speech": "動詞",
+        "pronunciation": "[shˈɛr]",
+        "word": "share"
+    },
+    "418": {
+        "meaning": "させる",
+        "part_of_speech": "動詞",
+        "pronunciation": "[lˈɛt]",
+        "word": "let"
+    },
+    "419": {
+        "meaning": "加える",
+        "part_of_speech": "動詞",
+        "pronunciation": "[ˈæd]",
+        "word": "add"
+    },
+    "420": {
+        "meaning": "切る",
+        "part_of_speech": "動詞",
+        "pronunciation": "[kˈʌt]",
+        "word": "cut"
+    },
+    "421": {
+        "meaning": "受け取る",
+        "part_of_speech": "動詞",
+        "pronunciation": "[rəsˈiːv]",
+        "word": "receive"
+    },
+    "422": {
+        "meaning": "着く",
+        "part_of_speech": "動詞",
+        "pronunciation": "[rˈiːch]",
+        "word": "reach"
+    },
+    "423": {
+        "meaning": "賛成する",
+        "part_of_speech": "動詞",
+        "pronunciation": "[əgrˈiː]",
+        "word": "agree"
+    },
+    "424": {
+        "meaning": "死ぬ",
+        "part_of_speech": "動詞",
+        "pronunciation": "[dˈaɪ]",
+        "word": "die"
+    },
+    "425": {
+        "meaning": "覆う",
+        "part_of_speech": "動詞",
+        "pronunciation": "[kˈʌvɚ]",
+        "word": "cover"
+    },
+    "426": {
+        "meaning": "上げる",
+        "part_of_speech": "動詞",
+        "pronunciation": "[rˈeɪz]",
+        "word": "raise"
+    },
+    "427": {
+        "meaning": "望む",
+        "part_of_speech": "動詞",
+        "pronunciation": "[wˈɪsh]",
+        "word": "wish"
+    },
+    "428": {
+        "meaning": "その土地の",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[lˈoʊkəl]",
+        "word": "local"
+    },
+    "429": {
+        "meaning": "国民の",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[nˈæshənəl]",
+        "word": "national"
+    },
+    "430": {
+        "meaning": "公の",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[pˈʌblɪk]",
+        "word": "public"
+    },
+    "431": {
+        "meaning": "～より少ない",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[lˈɛs]",
+        "word": "less"
+    },
+    "432": {
+        "meaning": "丸い",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[rˈaʊnd]",
+        "word": "round"
+    },
+    "433": {
+        "meaning": "可能な",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[pˈɑːsəbəl]",
+        "word": "possible"
+    },
+    "434": {
+        "meaning": "道に迷った",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[lˈɔːst]",
+        "word": "lost"
+    },
+    "435": {
+        "meaning": "全体の",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[hhˈoʊl]",
+        "word": "whole"
+    },
+    "436": {
+        "meaning": "満員の",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[fˈʊl]",
+        "word": "full"
+    },
+    "437": {
+        "meaning": "100万の",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[mˈɪljən]",
+        "word": "million"
+    },
+    "438": {
+        "meaning": "壊れた",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[brˈoʊkən]",
+        "word": "broken"
+    },
+    "439": {
+        "meaning": "数個の",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[sˈɛvɚəl]",
+        "word": "several"
+    },
+    "440": {
+        "meaning": "２、３の",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[fjˈuː]",
+        "word": "few"
+    },
+    "441": {
+        "meaning": "短い",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[shˈɔːrt]",
+        "word": "short"
+    },
+    "442": {
+        "meaning": "政府",
+        "part_of_speech": "名詞",
+        "pronunciation": "[gˈʌvɚnmənt]",
+        "word": "government"
+    },
+    "443": {
+        "meaning": "点",
+        "part_of_speech": "名詞",
+        "pronunciation": "[pˈɔɪnt]",
+        "word": "point"
+    },
+    "444": {
+        "meaning": "州",
+        "part_of_speech": "名詞",
+        "pronunciation": "[stˈeɪt]",
+        "word": "state"
+    },
+    "445": {
+        "meaning": "制度",
+        "part_of_speech": "名詞",
+        "pronunciation": "[sˈɪstəm]",
+        "word": "system"
+    },
+    "446": {
+        "meaning": "生涯",
+        "part_of_speech": "名詞",
+        "pronunciation": "[lˈaɪf]",
+        "word": "life"
+    },
+    "447": {
+        "meaning": "事実",
+        "part_of_speech": "名詞",
+        "pronunciation": "[fˈækt]",
+        "word": "fact"
+    },
+    "448": {
+        "meaning": "側",
+        "part_of_speech": "名詞",
+        "pronunciation": "[sˈaɪd]",
+        "word": "side"
+    },
+    "449": {
+        "meaning": "（テニスの）コート",
+        "part_of_speech": "名詞",
+        "pronunciation": "[kˈɔːrt]",
+        "word": "court"
+    },
+    "450": {
+        "meaning": "眺め",
+        "part_of_speech": "名詞",
+        "pronunciation": "[vjˈuː]",
+        "word": "view"
+    },
+    "451": {
+        "meaning": "計画",
+        "part_of_speech": "名詞",
+        "pronunciation": "[prˈoʊgrˌæm]",
+        "word": "program"
+    },
+    "452": {
+        "meaning": "体",
+        "part_of_speech": "名詞",
+        "pronunciation": "[bˈɑːdiː]",
+        "word": "body"
+    },
+    "453": {
+        "meaning": "心",
+        "part_of_speech": "名詞",
+        "pronunciation": "[mˈaɪnd]",
+        "word": "mind"
+    },
+    "454": {
+        "meaning": "法律",
+        "part_of_speech": "名詞",
+        "pronunciation": "[lˈɔː]",
+        "word": "law"
+    },
+    "455": {
+        "meaning": "年齢",
+        "part_of_speech": "名詞",
+        "pronunciation": "[ˈeɪjh]",
+        "word": "age"
+    },
+    "456": {
+        "meaning": "経験",
+        "part_of_speech": "名詞",
+        "pronunciation": "[ɪkspˈɪriːəns]",
+        "word": "experience"
+    },
+    "457": {
+        "meaning": "道路",
+        "part_of_speech": "名詞",
+        "pronunciation": "[rˈoʊd]",
+        "word": "road"
+    },
+    "458": {
+        "meaning": "値段",
+        "part_of_speech": "名詞",
+        "pronunciation": "[prˈaɪs]",
+        "word": "price"
+    },
+    "459": {
+        "meaning": "中心",
+        "part_of_speech": "名詞",
+        "pronunciation": "[sˈɛntɚ]",
+        "word": "center"
+    },
+    "460": {
+        "meaning": "戦争",
+        "part_of_speech": "名詞",
+        "pronunciation": "[wˈɔːr]",
+        "word": "war"
+    },
+    "461": {
+        "meaning": "図",
+        "part_of_speech": "名詞",
+        "pronunciation": "[fˈɪgjɚ]",
+        "word": "figure"
+    },
+    "462": {
+        "meaning": "世話",
+        "part_of_speech": "名詞",
+        "pronunciation": "[kˈɛr]",
+        "word": "care"
+    },
+    "463": {
+        "meaning": "人",
+        "part_of_speech": "名詞",
+        "pronunciation": "[pˈɝsən]",
+        "word": "person"
+    },
+    "464": {
+        "meaning": "声",
+        "part_of_speech": "名詞",
+        "pronunciation": "[vˈɔɪs]",
+        "word": "voice"
+    },
+    "465": {
+        "meaning": "陸",
+        "part_of_speech": "名詞",
+        "pronunciation": "[lˈænd]",
+        "word": "land"
+    },
+    "466": {
+        "meaning": "講座",
+        "part_of_speech": "名詞",
+        "pronunciation": "[kˈɔːrs]",
+        "word": "course"
+    },
+    "467": {
+        "meaning": "型",
+        "part_of_speech": "名詞",
+        "pronunciation": "[tˈaɪp]",
+        "word": "type"
+    },
+    "468": {
+        "meaning": "行動",
+        "part_of_speech": "名詞",
+        "pronunciation": "[ˈækshən]",
+        "word": "action"
+    },
+    "469": {
+        "meaning": "神",
+        "part_of_speech": "名詞",
+        "pronunciation": "[gˈɑːd]",
+        "word": "god"
+    },
+    "470": {
+        "meaning": "頂上",
+        "part_of_speech": "名詞",
+        "pronunciation": "[tˈɑːp]",
+        "word": "top"
+    },
+    "471": {
+        "meaning": "メモ",
+        "part_of_speech": "名詞",
+        "pronunciation": "[nˈoʊt]",
+        "word": "note"
+    },
+    "472": {
+        "meaning": "印",
+        "part_of_speech": "名詞",
+        "pronunciation": "[mˈɑːrk]",
+        "word": "mark"
+    },
+    "473": {
+        "meaning": "職員",
+        "part_of_speech": "名詞",
+        "pronunciation": "[stˈæf]",
+        "word": "staff"
+    },
+    "474": {
+        "meaning": "教会",
+        "part_of_speech": "名詞",
+        "pronunciation": "[chˈɝch]",
+        "word": "church"
+    },
+    "475": {
+        "meaning": "部門",
+        "part_of_speech": "名詞",
+        "pronunciation": "[sˈɛkshən]",
+        "word": "section"
+    },
+    "476": {
+        "meaning": "世紀",
+        "part_of_speech": "名詞",
+        "pronunciation": "[sˈɛnchɚiː]",
+        "word": "century"
+    },
+    "477": {
+        "meaning": "活動",
+        "part_of_speech": "名詞",
+        "pronunciation": "[æktˈɪvɪtiː]",
+        "word": "activity"
+    },
+    "478": {
+        "meaning": "死",
+        "part_of_speech": "名詞",
+        "pronunciation": "[dˈɛth]",
+        "word": "death"
+    },
+    "479": {
+        "meaning": "研究課題",
+        "part_of_speech": "名詞",
+        "pronunciation": "[prˈɑːjhɛkt]",
+        "word": "project"
+    },
+    "480": {
+        "meaning": "舞台",
+        "part_of_speech": "名詞",
+        "pronunciation": "[stˈeɪjh]",
+        "word": "stage"
+    },
+    "481": {
+        "meaning": "言語",
+        "part_of_speech": "名詞",
+        "pronunciation": "[lˈænggwəjh]",
+        "word": "language"
+    },
+    "482": {
+        "meaning": "日付",
+        "part_of_speech": "名詞",
+        "pronunciation": "[dˈeɪt]",
+        "word": "date"
+    },
+    "483": {
+        "meaning": "野原",
+        "part_of_speech": "名詞",
+        "pronunciation": "[fˈiːld]",
+        "word": "field"
+    },
+    "484": {
+        "meaning": "人間",
+        "part_of_speech": "名詞",
+        "pronunciation": "[hhjˈuːmən]",
+        "word": "human"
+    },
+    "485": {
+        "meaning": "賞",
+        "part_of_speech": "名詞",
+        "pronunciation": "[əwˈɔːrd]",
+        "word": "award"
+    },
+    "486": {
+        "meaning": "リスト",
+        "part_of_speech": "名詞",
+        "pronunciation": "[lˈɪst]",
+        "word": "list"
+    },
+    "487": {
+        "meaning": "支配人",
+        "part_of_speech": "名詞",
+        "pronunciation": "[mˈænəjhɚ]",
+        "word": "manager"
+    },
+    "488": {
+        "meaning": "例",
+        "part_of_speech": "名詞",
+        "pronunciation": "[ɪgzˈæmpəl]",
+        "word": "example"
+    },
+    "489": {
+        "meaning": "空気",
+        "part_of_speech": "名詞",
+        "pronunciation": "[ˈɛr]",
+        "word": "air"
+    },
+    "490": {
+        "meaning": "実際",
+        "part_of_speech": "副詞",
+        "pronunciation": "[ˈækchˌuːəliː]",
+        "word": "actually"
+    },
+    "491": {
+        "meaning": "～だけれども",
+        "part_of_speech": "接続詞",
+        "pronunciation": "[ˌɔːldhˈoʊ]",
+        "word": "although"
+    },
+    "492": {
+        "meaning": "2つの間に",
+        "part_of_speech": "前置詞",
+        "pronunciation": "[bɪtwˈiːn]",
+        "word": "between"
+    },
+    "493": {
+        "meaning": "～に反対して",
+        "part_of_speech": "前置詞",
+        "pronunciation": "[əgˈɛnst]",
+        "word": "against"
+    },
+    "494": {
+        "meaning": "～なしで",
+        "part_of_speech": "前置詞",
+        "pronunciation": "[wɪthˈaʊt]",
+        "word": "without"
+    },
+    "495": {
+        "meaning": "何も～ない",
+        "part_of_speech": "前置詞",
+        "pronunciation": "[nˈʌthɪng]",
+        "word": "nothing"
+    },
+    "496": {
+        "meaning": "～の方へ",
+        "part_of_speech": "前置詞",
+        "pronunciation": "[təwˈɔːrd]",
+        "word": "toward"
+    },
+    "497": {
+        "meaning": "～の上に",
+        "part_of_speech": "前置詞",
+        "pronunciation": "[əbˈʌv]",
+        "word": "above"
+    },
+    "498": {
+        "meaning": "～を渡って",
+        "part_of_speech": "前置詞",
+        "pronunciation": "[əkrˈɔːs]",
+        "word": "across"
+    },
+    "499": {
+        "meaning": "～の後ろに",
+        "part_of_speech": "前置詞",
+        "pronunciation": "[bɪhhˈaɪnd]",
+        "word": "behind"
+    },
+    "500": {
+        "meaning": "（３つ以上の）間で",
+        "part_of_speech": "前置詞",
+        "pronunciation": "[əmˈʌng]",
+        "word": "among"
+    },
+    "501": {
+        "meaning": "説明する",
+        "part_of_speech": "動詞",
+        "pronunciation": "[ɪksplˈeɪn]",
+        "word": "explain"
+    },
+    "502": {
+        "meaning": "上がる",
+        "part_of_speech": "動詞",
+        "pronunciation": "[rˈaɪz]",
+        "word": "rise"
+    },
+    "503": {
+        "meaning": "ほほえむ",
+        "part_of_speech": "動詞",
+        "pronunciation": "[smˈaɪl]",
+        "word": "smile"
+    },
+    "504": {
+        "meaning": "植える",
+        "part_of_speech": "動詞",
+        "pronunciation": "[plˈænt]",
+        "word": "plant"
+    },
+    "505": {
+        "meaning": "殺す",
+        "part_of_speech": "動詞",
+        "pronunciation": "[kˈɪl]",
+        "word": "kill"
+    },
+    "506": {
+        "meaning": "失敗する",
+        "part_of_speech": "動詞",
+        "pronunciation": "[fˈeɪl]",
+        "word": "fail"
+    },
+    "507": {
+        "meaning": "攻撃する",
+        "part_of_speech": "動詞",
+        "pronunciation": "[ətˈæk]",
+        "word": "attack"
+    },
+    "508": {
+        "meaning": "横たえる",
+        "part_of_speech": "動詞",
+        "pronunciation": "[lˈeɪ]",
+        "word": "lay"
+    },
+    "509": {
+        "meaning": "準備する",
+        "part_of_speech": "動詞",
+        "pronunciation": "[priːpˈɛr]",
+        "word": "prepare"
+    },
+    "510": {
+        "meaning": "（食事を）出す",
+        "part_of_speech": "動詞",
+        "pronunciation": "[sˈɝv]",
+        "word": "serve"
+    },
+    "511": {
+        "meaning": "戦う",
+        "part_of_speech": "動詞",
+        "pronunciation": "[fˈaɪt]",
+        "word": "fight"
+    },
+    "512": {
+        "meaning": "監督する",
+        "part_of_speech": "動詞",
+        "pronunciation": "[dɚˈɛkt]",
+        "word": "direct"
+    },
+    "513": {
+        "meaning": "合う",
+        "part_of_speech": "動詞",
+        "pronunciation": "[fˈɪt]",
+        "word": "fit"
+    },
+    "514": {
+        "meaning": "気づく",
+        "part_of_speech": "動詞",
+        "pronunciation": "[rˈiːəlˌaɪz]",
+        "word": "realize"
+    },
+    "515": {
+        "meaning": "選ぶ",
+        "part_of_speech": "動詞",
+        "pronunciation": "[pˈɪk]",
+        "word": "pick"
+    },
+    "516": {
+        "meaning": "描く",
+        "part_of_speech": "動詞",
+        "pronunciation": "[pˈeɪnt]",
+        "word": "paint"
+    },
+    "517": {
+        "meaning": "引く",
+        "part_of_speech": "動詞",
+        "pronunciation": "[pˈʊl]",
+        "word": "pull"
+    },
+    "518": {
+        "meaning": "表現する",
+        "part_of_speech": "動詞",
+        "pronunciation": "[ɪksprˈɛs]",
+        "word": "express"
+    },
+    "519": {
+        "meaning": "横切る",
+        "part_of_speech": "動詞",
+        "pronunciation": "[krˈɔːs]",
+        "word": "cross"
+    },
+    "520": {
+        "meaning": "飛ぶ",
+        "part_of_speech": "動詞",
+        "pronunciation": "[flˈaɪ]",
+        "word": "fly"
+    },
+    "521": {
+        "meaning": "をぶつける",
+        "part_of_speech": "動詞",
+        "pronunciation": "[hhˈɪt]",
+        "word": "hit"
+    },
+    "522": {
+        "meaning": "判断する",
+        "part_of_speech": "動詞",
+        "pronunciation": "[jhˈʌjh]",
+        "word": "judge"
+    },
+    "523": {
+        "meaning": "笑う",
+        "part_of_speech": "動詞",
+        "pronunciation": "[lˈæf]",
+        "word": "laugh"
+    },
+    "524": {
+        "meaning": "触る",
+        "part_of_speech": "動詞",
+        "pronunciation": "[tˈʌch]",
+        "word": "touch"
+    },
+    "525": {
+        "meaning": "押す",
+        "part_of_speech": "動詞",
+        "pronunciation": "[pˈʊsh]",
+        "word": "push"
+    },
+    "526": {
+        "meaning": "交換する",
+        "part_of_speech": "動詞",
+        "pronunciation": "[ɪkschˈeɪnjh]",
+        "word": "exchange"
+    },
+    "527": {
+        "meaning": "発見する",
+        "part_of_speech": "動詞",
+        "pronunciation": "[dɪskˈʌvɚ]",
+        "word": "discover"
+    },
+    "528": {
+        "meaning": "掛ける",
+        "part_of_speech": "動詞",
+        "pronunciation": "[hhˈæng]",
+        "word": "hang"
+    },
+    "529": {
+        "meaning": "歓迎する",
+        "part_of_speech": "動詞",
+        "pronunciation": "[wˈɛlkəm]",
+        "word": "welcome"
+    },
+    "530": {
+        "meaning": "無駄に使う",
+        "part_of_speech": "動詞",
+        "pronunciation": "[wˈeɪst]",
+        "word": "waste"
+    },
+    "531": {
+        "meaning": "保護する",
+        "part_of_speech": "動詞",
+        "pronunciation": "[prətˈɛkt]",
+        "word": "protect"
+    },
+    "532": {
+        "meaning": "中央の",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[sˈɛntrəl]",
+        "word": "central"
+    },
+    "533": {
+        "meaning": "低い",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[lˈoʊ]",
+        "word": "low"
+    },
+    "534": {
+        "meaning": "共通の",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[kˈɑːmən]",
+        "word": "common"
+    },
+    "535": {
+        "meaning": "本当の",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[trˈuː]",
+        "word": "true"
+    },
+    "536": {
+        "meaning": "必要な",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[nˈɛsəsˌɛriː]",
+        "word": "necessary"
+    },
+    "537": {
+        "meaning": "幅が広い",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[wˈaɪd]",
+        "word": "wide"
+    },
+    "538": {
+        "meaning": "外国の",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[fˈɔːrən]",
+        "word": "foreign"
+    },
+    "539": {
+        "meaning": "公式の",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[əfˈɪshəl]",
+        "word": "official"
+    },
+    "540": {
+        "meaning": "簡単な",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[sˈɪmpəl]",
+        "word": "simple"
+    },
+    "541": {
+        "meaning": "暗い",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[dˈɑːrk]",
+        "word": "dark"
+    },
+    "542": {
+        "meaning": "自然の",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[nˈæchɚəl]",
+        "word": "natural"
+    },
+    "543": {
+        "meaning": "男性の",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[mˈeɪl]",
+        "word": "male"
+    },
+    "544": {
+        "meaning": "深い",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[dˈiːp]",
+        "word": "deep"
+    },
+    "545": {
+        "meaning": "真剣な",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[sˈɪriːəs]",
+        "word": "serious"
+    },
+    "546": {
+        "meaning": "女性の",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[fˈiːmˌeɪl]",
+        "word": "female"
+    },
+    "547": {
+        "meaning": "役立つ",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[jˈuːsfəl]",
+        "word": "useful"
+    },
+    "548": {
+        "meaning": "伝統的な",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[trədˈɪshənəl]",
+        "word": "traditional"
+    },
+    "549": {
+        "meaning": "急速",
+        "part_of_speech": "名詞",
+        "pronunciation": "[rˈɛst]",
+        "word": "rest"
+    },
+    "550": {
+        "meaning": "違い",
+        "part_of_speech": "名詞",
+        "pronunciation": "[dˈɪfɚəns]",
+        "word": "difference"
+    },
+    "551": {
+        "meaning": "火",
+        "part_of_speech": "名詞",
+        "pronunciation": "[fˈaɪɚ]",
+        "word": "fire"
+    },
+    "552": {
+        "meaning": "労働者",
+        "part_of_speech": "名詞",
+        "pronunciation": "[wˈɝkɚ]",
+        "word": "worker"
+    },
+    "553": {
+        "meaning": "自然",
+        "part_of_speech": "名詞",
+        "pronunciation": "[nˈeɪchɚ]",
+        "word": "nature"
+    },
+    "554": {
+        "meaning": "大統領",
+        "part_of_speech": "名詞",
+        "pronunciation": "[prˈɛzɪdənt]",
+        "word": "president"
+    },
+    "555": {
+        "meaning": "監督",
+        "part_of_speech": "名詞",
+        "pronunciation": "[dɚˈɛktɚ]",
+        "word": "director"
+    },
+    "556": {
+        "meaning": "機会",
+        "part_of_speech": "名詞",
+        "pronunciation": "[chˈæns]",
+        "word": "chance"
+    },
+    "557": {
+        "meaning": "1000",
+        "part_of_speech": "名詞",
+        "pronunciation": "[thˈaʊzənd]",
+        "word": "thousand"
+    },
+    "558": {
+        "meaning": "ページ",
+        "part_of_speech": "名詞",
+        "pronunciation": "[pˈeɪjh]",
+        "word": "page"
+    },
+    "559": {
+        "meaning": "絵",
+        "part_of_speech": "名詞",
+        "pronunciation": "[pˈeɪntɪng]",
+        "word": "painting"
+    },
+    "560": {
+        "meaning": "ダメージ",
+        "part_of_speech": "名詞",
+        "pronunciation": "[dˈæməjh]",
+        "word": "damage"
+    },
+    "561": {
+        "meaning": "環境",
+        "part_of_speech": "名詞",
+        "pronunciation": "[ɪnvˈaɪrənmənt]",
+        "word": "environment"
+    },
+    "562": {
+        "meaning": "首都",
+        "part_of_speech": "名詞",
+        "pronunciation": "[kˈæpɪtəl]",
+        "word": "capital"
+    },
+    "563": {
+        "meaning": "村",
+        "part_of_speech": "名詞",
+        "pronunciation": "[vˈɪləjh]",
+        "word": "village"
+    },
+    "564": {
+        "meaning": "腕",
+        "part_of_speech": "名詞",
+        "pronunciation": "[ˈɑːrm]",
+        "word": "arm"
+    },
+    "565": {
+        "meaning": "困難",
+        "part_of_speech": "名詞",
+        "pronunciation": "[dˈɪfəkəltiː]",
+        "word": "difficulty"
+    },
+    "566": {
+        "meaning": "エネルギー",
+        "part_of_speech": "名詞",
+        "pronunciation": "[ˈɛnɚjhiː]",
+        "word": "energy"
+    },
+    "567": {
+        "meaning": "真ん中",
+        "part_of_speech": "名詞",
+        "pronunciation": "[mˈɪdəl]",
+        "word": "middle"
+    },
+    "568": {
+        "meaning": "技術",
+        "part_of_speech": "名詞",
+        "pronunciation": "[skˈɪl]",
+        "word": "skill"
+    },
+    "569": {
+        "meaning": "ガラス",
+        "part_of_speech": "名詞",
+        "pronunciation": "[glˈæs]",
+        "word": "glass"
+    },
+    "570": {
+        "meaning": "住所",
+        "part_of_speech": "名詞",
+        "pronunciation": "[ˈædrˌɛs]",
+        "word": "address"
+    },
+    "571": {
+        "meaning": "トラブル",
+        "part_of_speech": "名詞",
+        "pronunciation": "[trˈʌbəl]",
+        "word": "trouble"
+    },
+    "572": {
+        "meaning": "ドレス",
+        "part_of_speech": "名詞",
+        "pronunciation": "[drˈɛs]",
+        "word": "dress"
+    },
+    "573": {
+        "meaning": "約束",
+        "part_of_speech": "名詞",
+        "pronunciation": "[prˈɑːməs]",
+        "word": "promise"
+    },
+    "574": {
+        "meaning": "客",
+        "part_of_speech": "名詞",
+        "pronunciation": "[kˈʌstəmɚ]",
+        "word": "customer"
+    },
+    "575": {
+        "meaning": "油",
+        "part_of_speech": "名詞",
+        "pronunciation": "[ˈɔɪl]",
+        "word": "oil"
+    },
+    "576": {
+        "meaning": "形",
+        "part_of_speech": "名詞",
+        "pronunciation": "[shˈeɪp]",
+        "word": "shape"
+    },
+    "577": {
+        "meaning": "ロック",
+        "part_of_speech": "名詞",
+        "pronunciation": "[rˈɑːk]",
+        "word": "rock"
+    },
+    "578": {
+        "meaning": "文",
+        "part_of_speech": "名詞",
+        "pronunciation": "[sˈɛntəns]",
+        "word": "sentence"
+    },
+    "579": {
+        "meaning": "アドバイス",
+        "part_of_speech": "名詞",
+        "pronunciation": "[ædvˈaɪs]",
+        "word": "advice"
+    },
+    "580": {
+        "meaning": "点数",
+        "part_of_speech": "名詞",
+        "pronunciation": "[skˈɔːr]",
+        "word": "score"
+    },
+    "581": {
+        "meaning": "思い出",
+        "part_of_speech": "名詞",
+        "pronunciation": "[mˈɛmɚiː]",
+        "word": "memory"
+    },
+    "582": {
+        "meaning": "島",
+        "part_of_speech": "名詞",
+        "pronunciation": "[ˈaɪlənd]",
+        "word": "island"
+    },
+    "583": {
+        "meaning": "文化",
+        "part_of_speech": "名詞",
+        "pronunciation": "[kˈʌlchɚ]",
+        "word": "culture"
+    },
+    "584": {
+        "meaning": "丘",
+        "part_of_speech": "名詞",
+        "pronunciation": "[hhˈɪl]",
+        "word": "hill"
+    },
+    "585": {
+        "meaning": "バザー",
+        "part_of_speech": "名詞",
+        "pronunciation": "[fˈɛr]",
+        "word": "fair"
+    },
+    "586": {
+        "meaning": "速度",
+        "part_of_speech": "名詞",
+        "pronunciation": "[spˈiːd]",
+        "word": "speed"
+    },
+    "587": {
+        "meaning": "重要性",
+        "part_of_speech": "名詞",
+        "pronunciation": "[ˌɪmpˈɔːrtəns]",
+        "word": "importance"
+    },
+    "588": {
+        "meaning": "コミュニケーション",
+        "part_of_speech": "名詞",
+        "pronunciation": "[kəmjˌuːnəkˈeɪshən]",
+        "word": "communication"
+    },
+    "589": {
+        "meaning": "木材",
+        "part_of_speech": "名詞",
+        "pronunciation": "[wˈʊd]",
+        "word": "wood"
+    },
+    "590": {
+        "meaning": "電話",
+        "part_of_speech": "名詞",
+        "pronunciation": "[tˈɛləfˌoʊn]",
+        "word": "telephone"
+    },
+    "591": {
+        "meaning": "熱",
+        "part_of_speech": "名詞",
+        "pronunciation": "[hhˈiːt]",
+        "word": "heat"
+    },
+    "592": {
+        "meaning": "特に",
+        "part_of_speech": "副詞",
+        "pronunciation": "[əspˈɛshliː]",
+        "word": "especially"
+    },
+    "593": {
+        "meaning": "下に",
+        "part_of_speech": "副詞",
+        "pronunciation": "[bɪlˈoʊ]",
+        "word": "below"
+    },
+    "594": {
+        "meaning": "とにかく",
+        "part_of_speech": "副詞",
+        "pronunciation": "[ˈɛniːwˌeɪ]",
+        "word": "anyway"
+    },
+    "595": {
+        "meaning": "突然に",
+        "part_of_speech": "副詞",
+        "pronunciation": "[sˈʌdənliː]",
+        "word": "suddenly"
+    },
+    "596": {
+        "meaning": "まっすぐに",
+        "part_of_speech": "副詞",
+        "pronunciation": "[strˈeɪt]",
+        "word": "straight"
+    },
+    "597": {
+        "meaning": "簡単に",
+        "part_of_speech": "副詞",
+        "pronunciation": "[ˈiːzəliː]",
+        "word": "easily"
+    },
+    "598": {
+        "meaning": "～に沿って",
+        "part_of_speech": "前置詞",
+        "pronunciation": "[əlˈɔːng]",
+        "word": "along"
+    },
+    "599": {
+        "meaning": "～の中に",
+        "part_of_speech": "前置詞",
+        "pronunciation": "[ˌɪnsˈaɪd]",
+        "word": "inside"
+    },
+    "600": {
+        "meaning": "誰か",
+        "part_of_speech": "代名詞",
+        "pronunciation": "[sˈʌmwˌʌn]",
+        "word": "someone"
+    },
+    "601": {
+        "meaning": "インタビューする",
+        "part_of_speech": "動詞",
+        "pronunciation": "[ˈɪntɚvjˌuː]",
+        "word": "interview"
+    },
+    "602": {
+        "meaning": "泣く",
+        "part_of_speech": "動詞",
+        "pronunciation": "[krˈaɪ]",
+        "word": "cry"
+    },
+    "603": {
+        "meaning": "出席する",
+        "part_of_speech": "動詞",
+        "pronunciation": "[ətˈɛnd]",
+        "word": "attend"
+    },
+    "604": {
+        "meaning": "繰り返す",
+        "part_of_speech": "動詞",
+        "pronunciation": "[rɪpˈiːt]",
+        "word": "repeat"
+    },
+    "605": {
+        "meaning": "想像する",
+        "part_of_speech": "動詞",
+        "pronunciation": "[ˌɪmˈæjhən]",
+        "word": "imagine"
+    },
+    "606": {
+        "meaning": "生き残る",
+        "part_of_speech": "動詞",
+        "pronunciation": "[sɚvˈaɪv]",
+        "word": "survive"
+    },
+    "607": {
+        "meaning": "隠れる",
+        "part_of_speech": "動詞",
+        "pronunciation": "[hhˈaɪd]",
+        "word": "hide"
+    },
+    "608": {
+        "meaning": "混ぜる",
+        "part_of_speech": "動詞",
+        "pronunciation": "[mˈɪks]",
+        "word": "mix"
+    },
+    "609": {
+        "meaning": "食べ物を与える",
+        "part_of_speech": "動詞",
+        "pronunciation": "[fˈiːd]",
+        "word": "feed"
+    },
+    "610": {
+        "meaning": "修理する",
+        "part_of_speech": "動詞",
+        "pronunciation": "[fˈɪks]",
+        "word": "fix"
+    },
+    "611": {
+        "meaning": "タバコを吸う",
+        "part_of_speech": "動詞",
+        "pronunciation": "[smˈoʊk]",
+        "word": "smoke"
+    },
+    "612": {
+        "meaning": "逃げる",
+        "part_of_speech": "動詞",
+        "pronunciation": "[ɪskˈeɪp]",
+        "word": "escape"
+    },
+    "613": {
+        "meaning": "燃える",
+        "part_of_speech": "動詞",
+        "pronunciation": "[bˈɝn]",
+        "word": "burn"
+    },
+    "614": {
+        "meaning": "ショックを与える",
+        "part_of_speech": "動詞",
+        "pronunciation": "[shˈɑːk]",
+        "word": "shock"
+    },
+    "615": {
+        "meaning": "登る",
+        "part_of_speech": "動詞",
+        "pronunciation": "[klˈaɪm]",
+        "word": "climb"
+    },
+    "616": {
+        "meaning": "叫ぶ",
+        "part_of_speech": "動詞",
+        "pronunciation": "[shˈaʊt]",
+        "word": "shout"
+    },
+    "617": {
+        "meaning": "逮捕する",
+        "part_of_speech": "動詞",
+        "pronunciation": "[ɚˈɛst]",
+        "word": "arrest"
+    },
+    "618": {
+        "meaning": "配達する",
+        "part_of_speech": "動詞",
+        "pronunciation": "[dɪlˈɪvɚ]",
+        "word": "deliver"
+    },
+    "619": {
+        "meaning": "ジャンプする",
+        "part_of_speech": "動詞",
+        "pronunciation": "[jhˈʌmp]",
+        "word": "jump"
+    },
+    "620": {
+        "meaning": "破壊する",
+        "part_of_speech": "動詞",
+        "pronunciation": "[dɪstrˈɔɪ]",
+        "word": "destroy"
+    },
+    "621": {
+        "meaning": "の味がする",
+        "part_of_speech": "動詞",
+        "pronunciation": "[tˈeɪst]",
+        "word": "taste"
+    },
+    "622": {
+        "meaning": "消える",
+        "part_of_speech": "動詞",
+        "pronunciation": "[dˌɪsəpˈɪr]",
+        "word": "disappear"
+    },
+    "623": {
+        "meaning": "盗む",
+        "part_of_speech": "動詞",
+        "pronunciation": "[stˈiːl]",
+        "word": "steal"
+    },
+    "624": {
+        "meaning": "目がさめる",
+        "part_of_speech": "動詞",
+        "pronunciation": "[wˈeɪk]",
+        "word": "wake"
+    },
+    "625": {
+        "meaning": "狩りをする",
+        "part_of_speech": "動詞",
+        "pronunciation": "[hhˈʌnt]",
+        "word": "hunt"
+    },
+    "626": {
+        "meaning": "閉める",
+        "part_of_speech": "動詞",
+        "pronunciation": "[shˈʌt]",
+        "word": "shut"
+    },
+    "627": {
+        "meaning": "においがする",
+        "part_of_speech": "動詞",
+        "pronunciation": "[smˈɛl]",
+        "word": "smell"
+    },
+    "628": {
+        "meaning": "航海する",
+        "part_of_speech": "動詞",
+        "pronunciation": "[sˈeɪl]",
+        "word": "sail"
+    },
+    "629": {
+        "meaning": "金持ちの",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[rˈɪch]",
+        "word": "rich"
+    },
+    "630": {
+        "meaning": "非常に大きい",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[hhjˈuːjh]",
+        "word": "huge"
+    },
+    "631": {
+        "meaning": "強力な",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[pˈaʊɚfəl]",
+        "word": "powerful"
+    },
+    "632": {
+        "meaning": "不可能な",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[ˌɪmpˈɑːsəbəl]",
+        "word": "impossible"
+    },
+    "633": {
+        "meaning": "新鮮な",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[frˈɛsh]",
+        "word": "fresh"
+    },
+    "634": {
+        "meaning": "静かな",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[kwˈaɪət]",
+        "word": "quiet"
+    },
+    "635": {
+        "meaning": "狭い",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[nˈɛroʊ]",
+        "word": "narrow"
+    },
+    "636": {
+        "meaning": "優れた",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[ˈɛksələnt]",
+        "word": "excellent"
+    },
+    "637": {
+        "meaning": "光り輝く",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[brˈaɪt]",
+        "word": "bright"
+    },
+    "638": {
+        "meaning": "いつもの",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[jˈuːzhəwəl]",
+        "word": "usual"
+    },
+    "639": {
+        "meaning": "完全な",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[pɚfˈɛkt]",
+        "word": "perfect"
+    },
+    "640": {
+        "meaning": "野生の",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[wˈaɪld]",
+        "word": "wild"
+    },
+    "641": {
+        "meaning": "危険な",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[dˈeɪnjhɚəs]",
+        "word": "dangerous"
+    },
+    "642": {
+        "meaning": "見慣れた",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[fəmˈɪljɚ]",
+        "word": "familiar"
+    },
+    "643": {
+        "meaning": "注意深い",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[kˈɛrfəl]",
+        "word": "careful"
+    },
+    "644": {
+        "meaning": "すばらしい",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[wˈʌndɚfəl]",
+        "word": "wonderful"
+    },
+    "645": {
+        "meaning": "意見",
+        "part_of_speech": "名詞",
+        "pronunciation": "[əpˈɪnjən]",
+        "word": "opinion"
+    },
+    "646": {
+        "meaning": "ラジオ",
+        "part_of_speech": "名詞",
+        "pronunciation": "[rˈeɪdiːˌoʊ]",
+        "word": "radio"
+    },
+    "647": {
+        "meaning": "角",
+        "part_of_speech": "名詞",
+        "pronunciation": "[kˈɔːrnɚ]",
+        "word": "corner"
+    },
+    "648": {
+        "meaning": "森",
+        "part_of_speech": "名詞",
+        "pronunciation": "[fˈɔːrəst]",
+        "word": "forest"
+    },
+    "649": {
+        "meaning": "夢",
+        "part_of_speech": "名詞",
+        "pronunciation": "[drˈiːm]",
+        "word": "dream"
+    },
+    "650": {
+        "meaning": "伝言",
+        "part_of_speech": "名詞",
+        "pronunciation": "[mˈɛsəjh]",
+        "word": "message"
+    },
+    "651": {
+        "meaning": "ガイド",
+        "part_of_speech": "名詞",
+        "pronunciation": "[gˈaɪd]",
+        "word": "guide"
+    },
+    "652": {
+        "meaning": "平和",
+        "part_of_speech": "名詞",
+        "pronunciation": "[pˈiːs]",
+        "word": "peace"
+    },
+    "653": {
+        "meaning": "場面",
+        "part_of_speech": "名詞",
+        "pronunciation": "[sˈiːn]",
+        "word": "scene"
+    },
+    "654": {
+        "meaning": "区画",
+        "part_of_speech": "名詞",
+        "pronunciation": "[blˈɑːk]",
+        "word": "block"
+    },
+    "655": {
+        "meaning": "表現",
+        "part_of_speech": "名詞",
+        "pronunciation": "[ɪksprˈɛshən]",
+        "word": "expression"
+    },
+    "656": {
+        "meaning": "所有者",
+        "part_of_speech": "名詞",
+        "pronunciation": "[ˈoʊnɚ]",
+        "word": "owner"
+    },
+    "657": {
+        "meaning": "安全",
+        "part_of_speech": "名詞",
+        "pronunciation": "[sˈeɪftiː]",
+        "word": "safety"
+    },
+    "658": {
+        "meaning": "痛み",
+        "part_of_speech": "名詞",
+        "pronunciation": "[pˈeɪn]",
+        "word": "pain"
+    },
+    "659": {
+        "meaning": "包み",
+        "part_of_speech": "名詞",
+        "pronunciation": "[pˈækəjh]",
+        "word": "package"
+    },
+    "660": {
+        "meaning": "大人",
+        "part_of_speech": "名詞",
+        "pronunciation": "[ədˈʌlt]",
+        "word": "adult"
+    },
+    "661": {
+        "meaning": "戦い",
+        "part_of_speech": "名詞",
+        "pronunciation": "[bˈætəl]",
+        "word": "battle"
+    },
+    "662": {
+        "meaning": "スーツ",
+        "part_of_speech": "名詞",
+        "pronunciation": "[sˈuːt]",
+        "word": "suit"
+    },
+    "663": {
+        "meaning": "視力",
+        "part_of_speech": "名詞",
+        "pronunciation": "[sˈaɪt]",
+        "word": "sight"
+    },
+    "664": {
+        "meaning": "女王",
+        "part_of_speech": "名詞",
+        "pronunciation": "[kwˈiːn]",
+        "word": "queen"
+    },
+    "665": {
+        "meaning": "底",
+        "part_of_speech": "名詞",
+        "pronunciation": "[bˈɑːtəm]",
+        "word": "bottom"
+    },
+    "666": {
+        "meaning": "橋",
+        "part_of_speech": "名詞",
+        "pronunciation": "[brˈɪjh]",
+        "word": "bridge"
+    },
+    "667": {
+        "meaning": "ネクタイ",
+        "part_of_speech": "名詞",
+        "pronunciation": "[tˈaɪ]",
+        "word": "tie"
+    },
+    "668": {
+        "meaning": "危険",
+        "part_of_speech": "名詞",
+        "pronunciation": "[dˈeɪnjhɚ]",
+        "word": "danger"
+    },
+    "669": {
+        "meaning": "穴",
+        "part_of_speech": "名詞",
+        "pronunciation": "[hhˈoʊl]",
+        "word": "hole"
+    },
+    "670": {
+        "meaning": "ワイン",
+        "part_of_speech": "名詞",
+        "pronunciation": "[wˈaɪn]",
+        "word": "wine"
+    },
+    "671": {
+        "meaning": "秘密",
+        "part_of_speech": "名詞",
+        "pronunciation": "[sˈiːkrət]",
+        "word": "secret"
+    },
+    "672": {
+        "meaning": "世代",
+        "part_of_speech": "名詞",
+        "pronunciation": "[jhˌɛnɚˈeɪshən]",
+        "word": "generation"
+    },
+    "673": {
+        "meaning": "伝統",
+        "part_of_speech": "名詞",
+        "pronunciation": "[trədˈɪshən]",
+        "word": "tradition"
+    },
+    "674": {
+        "meaning": "食事",
+        "part_of_speech": "名詞",
+        "pronunciation": "[mˈiːl]",
+        "word": "meal"
+    },
+    "675": {
+        "meaning": "描写",
+        "part_of_speech": "名詞",
+        "pronunciation": "[dɪskrˈɪpshən]",
+        "word": "description"
+    },
+    "676": {
+        "meaning": "自由",
+        "part_of_speech": "名詞",
+        "pronunciation": "[frˈiːdəm]",
+        "word": "freedom"
+    },
+    "677": {
+        "meaning": "飛行機の便",
+        "part_of_speech": "名詞",
+        "pronunciation": "[flˈaɪt]",
+        "word": "flight"
+    },
+    "678": {
+        "meaning": "子ども",
+        "part_of_speech": "名詞",
+        "pronunciation": "[kˈɪd]",
+        "word": "kid"
+    },
+    "679": {
+        "meaning": "工場",
+        "part_of_speech": "名詞",
+        "pronunciation": "[fˈæktɚiː]",
+        "word": "factory"
+    },
+    "680": {
+        "meaning": "試験",
+        "part_of_speech": "名詞",
+        "pronunciation": "[ɪgzˌæmənˈeɪshən]",
+        "word": "examination"
+    },
+    "681": {
+        "meaning": "城",
+        "part_of_speech": "名詞",
+        "pronunciation": "[kˈæsəl]",
+        "word": "castle"
+    },
+    "682": {
+        "meaning": "耳",
+        "part_of_speech": "名詞",
+        "pronunciation": "[ˈiːr]",
+        "word": "ear"
+    },
+    "683": {
+        "meaning": "喜び",
+        "part_of_speech": "名詞",
+        "pronunciation": "[plˈɛzhɚ]",
+        "word": "pleasure"
+    },
+    "684": {
+        "meaning": "主将",
+        "part_of_speech": "名詞",
+        "pronunciation": "[kˈæptən]",
+        "word": "captain"
+    },
+    "685": {
+        "meaning": "温度",
+        "part_of_speech": "名詞",
+        "pronunciation": "[tˈɛmprəchɚ]",
+        "word": "temperature"
+    },
+    "686": {
+        "meaning": "門",
+        "part_of_speech": "名詞",
+        "pronunciation": "[gˈeɪt]",
+        "word": "gate"
+    },
+    "687": {
+        "meaning": "円",
+        "part_of_speech": "名詞",
+        "pronunciation": "[sˈɝkəl]",
+        "word": "circle"
+    },
+    "688": {
+        "meaning": "科学者",
+        "part_of_speech": "名詞",
+        "pronunciation": "[sˈaɪəntɪst]",
+        "word": "scientist"
+    },
+    "689": {
+        "meaning": "騒音",
+        "part_of_speech": "名詞",
+        "pronunciation": "[nˈɔɪz]",
+        "word": "noise"
+    },
+    "690": {
+        "meaning": "翼",
+        "part_of_speech": "名詞",
+        "pronunciation": "[wˈɪng]",
+        "word": "wing"
+    },
+    "691": {
+        "meaning": "楽器",
+        "part_of_speech": "名詞",
+        "pronunciation": "[ˈɪnstrəmənt]",
+        "word": "instrument"
+    },
+    "692": {
+        "meaning": "ファッション",
+        "part_of_speech": "名詞",
+        "pronunciation": "[fˈæshən]",
+        "word": "fashion"
+    },
+    "693": {
+        "meaning": "道具",
+        "part_of_speech": "名詞",
+        "pronunciation": "[tˈuːl]",
+        "word": "tool"
+    },
+    "694": {
+        "meaning": "コーチ",
+        "part_of_speech": "名詞",
+        "pronunciation": "[kˈoʊch]",
+        "word": "coach"
+    },
+    "695": {
+        "meaning": "予定",
+        "part_of_speech": "名詞",
+        "pronunciation": "[skˈɛjhʊl]",
+        "word": "schedule"
+    },
+    "696": {
+        "meaning": "氷",
+        "part_of_speech": "名詞",
+        "pronunciation": "[ˈaɪs]",
+        "word": "ice"
+    },
+    "697": {
+        "meaning": "メートル",
+        "part_of_speech": "名詞",
+        "pronunciation": "[mˈiːtɚ]",
+        "word": "meter"
+    },
+    "698": {
+        "meaning": "とても",
+        "part_of_speech": "副詞",
+        "pronunciation": "[prˈɪtiː]",
+        "word": "pretty"
+    },
+    "699": {
+        "meaning": "注意深く",
+        "part_of_speech": "副詞",
+        "pronunciation": "[kˈɛrfəliː]",
+        "word": "carefully"
+    },
+    "700": {
+        "meaning": "前に",
+        "part_of_speech": "副詞",
+        "pronunciation": "[əhhˈɛd]",
+        "word": "ahead"
+    },
+    "701": {
+        "meaning": "貸す",
+        "part_of_speech": "動詞",
+        "pronunciation": "[lˈɛnd]",
+        "word": "lend"
+    },
+    "702": {
+        "meaning": "怪我をさせる",
+        "part_of_speech": "動詞",
+        "pronunciation": "[ˈɪnjhɚ]",
+        "word": "injure"
+    },
+    "703": {
+        "meaning": "卒業する",
+        "part_of_speech": "動詞",
+        "pronunciation": "[grˈæjhəwət]",
+        "word": "graduate"
+    },
+    "704": {
+        "meaning": "発明する",
+        "part_of_speech": "動詞",
+        "pronunciation": "[ˌɪnvˈɛnt]",
+        "word": "invent"
+    },
+    "705": {
+        "meaning": "ジョギングする",
+        "part_of_speech": "動詞",
+        "pronunciation": "[jhˈɑːg]",
+        "word": "jog"
+    },
+    "706": {
+        "meaning": "スケートをする",
+        "part_of_speech": "動詞",
+        "pronunciation": "[skˈeɪt]",
+        "word": "skate"
+    },
+    "707": {
+        "meaning": "静かな",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[sˈaɪlənt]",
+        "word": "silent"
+    },
+    "708": {
+        "meaning": "年下の",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[jhˈuːnjɚ]",
+        "word": "junior"
+    },
+    "709": {
+        "meaning": "（音が）大きい",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[lˈaʊd]",
+        "word": "loud"
+    },
+    "710": {
+        "meaning": "ある土地生まれの",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[nˈeɪtɪv]",
+        "word": "native"
+    },
+    "711": {
+        "meaning": "利口な",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[smˈɑːrt]",
+        "word": "smart"
+    },
+    "712": {
+        "meaning": "欠席して",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[ˈæbsənt]",
+        "word": "absent"
+    },
+    "713": {
+        "meaning": "内気な",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[shˈaɪ]",
+        "word": "shy"
+    },
+    "714": {
+        "meaning": "楽しい",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[ˌɛnjhˈɔɪəbəl]",
+        "word": "enjoyable"
+    },
+    "715": {
+        "meaning": "喉が渇いた",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[thˈɝstiː]",
+        "word": "thirsty"
+    },
+    "716": {
+        "meaning": "雪の降る",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[snˈoʊiː]",
+        "word": "snowy"
+    },
+    "717": {
+        "meaning": "ホームシックの",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[hhˈoʊmsˌɪk]",
+        "word": "homesick"
+    },
+    "718": {
+        "meaning": "退屈な",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[bˈɔːrɪng]",
+        "word": "boring"
+    },
+    "719": {
+        "meaning": "高さ",
+        "part_of_speech": "名詞",
+        "pronunciation": "[hhˈaɪt]",
+        "word": "height"
+    },
+    "720": {
+        "meaning": "ジーンズ",
+        "part_of_speech": "名詞",
+        "pronunciation": "[jhˈiːnz]",
+        "word": "jeans"
+    },
+    "721": {
+        "meaning": "上司",
+        "part_of_speech": "名詞",
+        "pronunciation": "[bˈɑːs]",
+        "word": "boss"
+    },
+    "722": {
+        "meaning": "汚染",
+        "part_of_speech": "名詞",
+        "pronunciation": "[pəlˈuːshən]",
+        "word": "pollution"
+    },
+    "723": {
+        "meaning": "警報",
+        "part_of_speech": "名詞",
+        "pronunciation": "[əlˈɑːrm]",
+        "word": "alarm"
+    },
+    "724": {
+        "meaning": "肉",
+        "part_of_speech": "名詞",
+        "pronunciation": "[mˈiːt]",
+        "word": "meat"
+    },
+    "725": {
+        "meaning": "入り口",
+        "part_of_speech": "名詞",
+        "pronunciation": "[ˈɛntrəns]",
+        "word": "entrance"
+    },
+    "726": {
+        "meaning": "旅行客",
+        "part_of_speech": "名詞",
+        "pronunciation": "[tˈʊrəst]",
+        "word": "tourist"
+    },
+    "727": {
+        "meaning": "ボランティア",
+        "part_of_speech": "名詞",
+        "pronunciation": "[vˌɑːləntˈɪr]",
+        "word": "volunteer"
+    },
+    "728": {
+        "meaning": "薬",
+        "part_of_speech": "名詞",
+        "pronunciation": "[mˈɛdəsən]",
+        "word": "medicine"
+    },
+    "729": {
+        "meaning": "プラットフォーム",
+        "part_of_speech": "名詞",
+        "pronunciation": "[plˈætfˌɔːrm]",
+        "word": "platform"
+    },
+    "730": {
+        "meaning": "割引",
+        "part_of_speech": "名詞",
+        "pronunciation": "[dɪskˈaʊnt]",
+        "word": "discount"
+    },
+    "731": {
+        "meaning": "切手",
+        "part_of_speech": "名詞",
+        "pronunciation": "[stˈæmp]",
+        "word": "stamp"
+    },
+    "732": {
+        "meaning": "制服",
+        "part_of_speech": "名詞",
+        "pronunciation": "[jˈuːnəfˌɔːrm]",
+        "word": "uniform"
+    },
+    "733": {
+        "meaning": "フェンス",
+        "part_of_speech": "名詞",
+        "pronunciation": "[fˈɛns]",
+        "word": "fence"
+    },
+    "734": {
+        "meaning": "浴室",
+        "part_of_speech": "名詞",
+        "pronunciation": "[bˈæthrˌuːm]",
+        "word": "bathroom"
+    },
+    "735": {
+        "meaning": "芸",
+        "part_of_speech": "名詞",
+        "pronunciation": "[trˈɪk]",
+        "word": "trick"
+    },
+    "736": {
+        "meaning": "ホラー",
+        "part_of_speech": "名詞",
+        "pronunciation": "[hhˈɔːrɚ]",
+        "word": "horror"
+    },
+    "737": {
+        "meaning": "１切れ",
+        "part_of_speech": "名詞",
+        "pronunciation": "[slˈaɪs]",
+        "word": "slice"
+    },
+    "738": {
+        "meaning": "市長",
+        "part_of_speech": "名詞",
+        "pronunciation": "[mˈeɪɚ]",
+        "word": "mayor"
+    },
+    "739": {
+        "meaning": "池",
+        "part_of_speech": "名詞",
+        "pronunciation": "[pˈɑːnd]",
+        "word": "pond"
+    },
+    "740": {
+        "meaning": "布",
+        "part_of_speech": "名詞",
+        "pronunciation": "[klˈɔːth]",
+        "word": "cloth"
+    },
+    "741": {
+        "meaning": "お祝い",
+        "part_of_speech": "名詞",
+        "pronunciation": "[sˌɛləbrˈeɪshən]",
+        "word": "celebration"
+    },
+    "742": {
+        "meaning": "冒険",
+        "part_of_speech": "名詞",
+        "pronunciation": "[ædvˈɛnchɚ]",
+        "word": "adventure"
+    },
+    "743": {
+        "meaning": "大陸",
+        "part_of_speech": "名詞",
+        "pronunciation": "[kˈɑːntənənt]",
+        "word": "continent"
+    },
+    "744": {
+        "meaning": "音楽家",
+        "part_of_speech": "名詞",
+        "pronunciation": "[mjuːzˈɪshən]",
+        "word": "musician"
+    },
+    "745": {
+        "meaning": "かご",
+        "part_of_speech": "名詞",
+        "pronunciation": "[bˈæskət]",
+        "word": "basket"
+    },
+    "746": {
+        "meaning": "メダル",
+        "part_of_speech": "名詞",
+        "pronunciation": "[mˈɛdəl]",
+        "word": "medal"
+    },
+    "747": {
+        "meaning": "試験",
+        "part_of_speech": "名詞",
+        "pronunciation": "[ɪgzˈæm]",
+        "word": "exam"
+    },
+    "748": {
+        "meaning": "ゾウ",
+        "part_of_speech": "名詞",
+        "pronunciation": "[ˈɛləfənt]",
+        "word": "elephant"
+    },
+    "749": {
+        "meaning": "漫画本",
+        "part_of_speech": "名詞",
+        "pronunciation": "[kˈɑːmɪk]",
+        "word": "comic"
+    },
+    "750": {
+        "meaning": "図書館員",
+        "part_of_speech": "名詞",
+        "pronunciation": "[laɪbrˈɛrˌiːən]",
+        "word": "librarian"
+    },
+    "751": {
+        "meaning": "飾り",
+        "part_of_speech": "名詞",
+        "pronunciation": "[dˌɛkɚˈeɪshən]",
+        "word": "decoration"
+    },
+    "752": {
+        "meaning": "オリンピック",
+        "part_of_speech": "名詞",
+        "pronunciation": "[oʊlˈɪmpɪk]",
+        "word": "Olympic"
+    },
+    "753": {
+        "meaning": "女優",
+        "part_of_speech": "名詞",
+        "pronunciation": "[ˈæktrəs]",
+        "word": "actress"
+    },
+    "754": {
+        "meaning": "自転車",
+        "part_of_speech": "名詞",
+        "pronunciation": "[bˈaɪsɪkəl]",
+        "word": "bicycle"
+    },
+    "755": {
+        "meaning": "頭痛",
+        "part_of_speech": "名詞",
+        "pronunciation": "[hhˈɛdˌeɪk]",
+        "word": "headache"
+    },
+    "756": {
+        "meaning": "ジャズ",
+        "part_of_speech": "名詞",
+        "pronunciation": "[jhˈæz]",
+        "word": "jazz"
+    },
+    "757": {
+        "meaning": "ウェイター",
+        "part_of_speech": "名詞",
+        "pronunciation": "[wˈeɪtɚ]",
+        "word": "waiter"
+    },
+    "758": {
+        "meaning": "便利さ",
+        "part_of_speech": "名詞",
+        "pronunciation": "[kənvˈiːnjəns]",
+        "word": "convenience"
+    },
+    "759": {
+        "meaning": "スポーツ選手",
+        "part_of_speech": "名詞",
+        "pronunciation": "[ˈæthlˌiːt]",
+        "word": "athlete"
+    },
+    "760": {
+        "meaning": "セーター",
+        "part_of_speech": "名詞",
+        "pronunciation": "[swˈɛtɚ]",
+        "word": "sweater"
+    },
+    "761": {
+        "meaning": "初心者",
+        "part_of_speech": "名詞",
+        "pronunciation": "[bɪgˈɪnɚ]",
+        "word": "beginner"
+    },
+    "762": {
+        "meaning": "正午",
+        "part_of_speech": "名詞",
+        "pronunciation": "[nˈuːn]",
+        "word": "noon"
+    },
+    "763": {
+        "meaning": "ハリケーン",
+        "part_of_speech": "名詞",
+        "pronunciation": "[hhˈɝəkˌeɪn]",
+        "word": "hurricane"
+    },
+    "764": {
+        "meaning": "ステーキ",
+        "part_of_speech": "名詞",
+        "pronunciation": "[stˈeɪk]",
+        "word": "steak"
+    },
+    "765": {
+        "meaning": "スカーフ",
+        "part_of_speech": "名詞",
+        "pronunciation": "[skˈɑːrf]",
+        "word": "scarf"
+    },
+    "766": {
+        "meaning": "デザート",
+        "part_of_speech": "名詞",
+        "pronunciation": "[dɪzˈɝt]",
+        "word": "dessert"
+    },
+    "767": {
+        "meaning": "バーベキュー",
+        "part_of_speech": "名詞",
+        "pronunciation": "[bˈɑːrbɪkjˌuː]",
+        "word": "barbecue"
+    },
+    "768": {
+        "meaning": "シチュー",
+        "part_of_speech": "名詞",
+        "pronunciation": "[stˈuː]",
+        "word": "stew"
+    },
+    "769": {
+        "meaning": "子猫",
+        "part_of_speech": "名詞",
+        "pronunciation": "[kˈɪtən]",
+        "word": "kitten"
+    },
+    "770": {
+        "meaning": "ネックレス",
+        "part_of_speech": "名詞",
+        "pronunciation": "[nˈɛkləs]",
+        "word": "necklace"
+    },
+    "771": {
+        "meaning": "チンパンジー",
+        "part_of_speech": "名詞",
+        "pronunciation": "[chɪmpˈænziː]",
+        "word": "chimpanzee"
+    },
+    "772": {
+        "meaning": "金魚",
+        "part_of_speech": "名詞",
+        "pronunciation": "[gˈoʊldfˌɪsh]",
+        "word": "goldfish"
+    },
+    "773": {
+        "meaning": "キログラム",
+        "part_of_speech": "名詞",
+        "pronunciation": "[kˈɪləgrˌæm]",
+        "word": "kilogram"
+    },
+    "774": {
+        "meaning": "パンダ",
+        "part_of_speech": "名詞",
+        "pronunciation": "[pˈændə]",
+        "word": "panda"
+    },
+    "775": {
+        "meaning": "パンケーキ",
+        "part_of_speech": "名詞",
+        "pronunciation": "[pˈænkˌeɪk]",
+        "word": "pancake"
+    },
+    "776": {
+        "meaning": "観光",
+        "part_of_speech": "名詞",
+        "pronunciation": "[sˈaɪtsˈiːɪng]",
+        "word": "sightseeing"
+    },
+    "777": {
+        "meaning": "ハンバーガー",
+        "part_of_speech": "名詞",
+        "pronunciation": "[hhˈæmbɚgɚ]",
+        "word": "hamburger"
+    },
+    "778": {
+        "meaning": "同級生",
+        "part_of_speech": "名詞",
+        "pronunciation": "[klˈæsmˌeɪt]",
+        "word": "classmate"
+    },
+    "779": {
+        "meaning": "ドーナツ",
+        "part_of_speech": "名詞",
+        "pronunciation": "[dˈoʊnˌʌt]",
+        "word": "doughnut"
+    },
+    "780": {
+        "meaning": "故郷",
+        "part_of_speech": "名詞",
+        "pronunciation": "[hhˈoʊmtˌaʊn]",
+        "word": "hometown"
+    },
+    "781": {
+        "meaning": "アイクスリーム",
+        "part_of_speech": "名詞",
+        "pronunciation": "",
+        "word": "icecream"
+    },
+    "782": {
+        "meaning": "学校の勉強",
+        "part_of_speech": "名詞",
+        "pronunciation": "[skˈuːlwˌɝk]",
+        "word": "schoolwork"
+    },
+    "783": {
+        "meaning": "腹痛",
+        "part_of_speech": "名詞",
+        "pronunciation": "[ˈstʌməkˌeɪk]",
+        "word": "stomachache"
+    },
+    "784": {
+        "meaning": "バス停",
+        "part_of_speech": "名詞",
+        "pronunciation": "[stˈɑːp]",
+        "word": "bus stop"
+    },
+    "785": {
+        "meaning": "犬小屋",
+        "part_of_speech": "名詞",
+        "pronunciation": "[dˈɔːghhˌaʊs]",
+        "word": "doghouse"
+    },
+    "786": {
+        "meaning": "携帯電話",
+        "part_of_speech": "名詞",
+        "pronunciation": "[fˈoʊn]",
+        "word": "cell phone"
+    },
+    "787": {
+        "meaning": "居間",
+        "part_of_speech": "名詞",
+        "pronunciation": "[rˈuːm]",
+        "word": "living room"
+    },
+    "788": {
+        "meaning": "食事",
+        "part_of_speech": "名詞",
+        "pronunciation": "[dˈaɪnɪng]",
+        "word": "dining"
+    },
+    "789": {
+        "meaning": "ホームステイ",
+        "part_of_speech": "名詞",
+        "pronunciation": "",
+        "word": "homestay"
+    },
+    "790": {
+        "meaning": "空想科学小説",
+        "part_of_speech": "名詞",
+        "pronunciation": "[fˈɪkshən]",
+        "word": "science fiction"
+    },
+    "791": {
+        "meaning": "日常生活",
+        "part_of_speech": "名詞",
+        "pronunciation": "[lˈaɪf]",
+        "word": "daily life"
+    },
+    "792": {
+        "meaning": "小学校",
+        "part_of_speech": "名詞",
+        "pronunciation": "[skˈuːl]",
+        "word": "elementary school"
+    },
+    "793": {
+        "meaning": "どこかに",
+        "part_of_speech": "副詞",
+        "pronunciation": "[ˈɛniːwˌɛr]",
+        "word": "anywhere"
+    },
+    "794": {
+        "meaning": "いたるところに",
+        "part_of_speech": "副詞",
+        "pronunciation": "[ˈɛvriːwˌɛr]",
+        "word": "everywhere"
+    },
+    "795": {
+        "meaning": "（手紙の結びで）敬具",
+        "part_of_speech": "副詞",
+        "pronunciation": "[sɪnsˈɪrliː]",
+        "word": "sincerely"
+    },
+    "796": {
+        "meaning": "幸運にも",
+        "part_of_speech": "副詞",
+        "pronunciation": "[lˈʌkəliː]",
+        "word": "luckily"
+    },
+    "797": {
+        "meaning": "遠くに",
+        "part_of_speech": "副詞",
+        "pronunciation": "[fˈɑːrdhɚ]",
+        "word": "farther"
+    },
+    "798": {
+        "meaning": "安く",
+        "part_of_speech": "副詞",
+        "pronunciation": "[chˈiːpliː]",
+        "word": "cheaply"
+    },
+    "799": {
+        "meaning": "（否定文で）これ以上～ない",
+        "part_of_speech": "副詞",
+        "pronunciation": "[ˌɛniːmˈɔːr]",
+        "word": "anymore"
+    },
+    "800": {
+        "meaning": "いつでも",
+        "part_of_speech": "副詞",
+        "pronunciation": "[ˈɛniːtˌaɪm]",
+        "word": "anytime"
+    },
+    "801": {
+        "meaning": "～を含む",
+        "part_of_speech": "動詞",
+        "pronunciation": "[ˌɪnklˈuːd]",
+        "word": "include"
+    },
+    "802": {
+        "meaning": "～をがまんする",
+        "part_of_speech": "動詞",
+        "pronunciation": "[stˈænd]",
+        "word": "stand"
+    },
+    "803": {
+        "meaning": "～を充電する",
+        "part_of_speech": "動詞",
+        "pronunciation": "[chˈɑːrjh]",
+        "word": "charge"
+    },
+    "804": {
+        "meaning": "～を受け入れる",
+        "part_of_speech": "動詞",
+        "pronunciation": "[æksˈɛpt]",
+        "word": "accept"
+    },
+    "805": {
+        "meaning": "当てはまる",
+        "part_of_speech": "動詞",
+        "pronunciation": "[əplˈaɪ]",
+        "word": "apply"
+    },
+    "806": {
+        "meaning": "横たわる",
+        "part_of_speech": "動詞",
+        "pronunciation": "[lˈaɪ]",
+        "word": "lie"
+    },
+    "807": {
+        "meaning": "話し合う",
+        "part_of_speech": "動詞",
+        "pronunciation": "[dɪskˈʌs]",
+        "word": "discuss"
+    },
+    "808": {
+        "meaning": "不思議に思う",
+        "part_of_speech": "動詞",
+        "pronunciation": "[wˈʌndɚ]",
+        "word": "wonder"
+    },
+    "809": {
+        "meaning": "落ちる",
+        "part_of_speech": "動詞",
+        "pronunciation": "[drˈɑːp]",
+        "word": "drop"
+    },
+    "810": {
+        "meaning": "を信用する",
+        "part_of_speech": "動詞",
+        "pronunciation": "[trˈʌst]",
+        "word": "trust"
+    },
+    "811": {
+        "meaning": "を発表する",
+        "part_of_speech": "動詞",
+        "pronunciation": "[ənˈaʊns]",
+        "word": "announce"
+    },
+    "812": {
+        "meaning": "いっぱいにする",
+        "part_of_speech": "動詞",
+        "pronunciation": "[fˈɪl]",
+        "word": "fill"
+    },
+    "813": {
+        "meaning": "警告する",
+        "part_of_speech": "動詞",
+        "pronunciation": "[wˈɔːrn]",
+        "word": "warn"
+    },
+    "814": {
+        "meaning": "頼る",
+        "part_of_speech": "動詞",
+        "pronunciation": "[dɪpˈɛnd]",
+        "word": "depend"
+    },
+    "815": {
+        "meaning": "震える",
+        "part_of_speech": "動詞",
+        "pronunciation": "[shˈeɪk]",
+        "word": "shake"
+    },
+    "816": {
+        "meaning": "～を処理する",
+        "part_of_speech": "動詞",
+        "pronunciation": "[hhˈændəl]",
+        "word": "handle"
+    },
+    "817": {
+        "meaning": "～を尊敬する",
+        "part_of_speech": "動詞",
+        "pronunciation": "[rɪspˈɛkt]",
+        "word": "respect"
+    },
+    "818": {
+        "meaning": "広がる",
+        "part_of_speech": "動詞",
+        "pronunciation": "[sprˈɛd]",
+        "word": "spread"
+    },
+    "819": {
+        "meaning": "こぐ",
+        "part_of_speech": "動詞",
+        "pronunciation": "[rˈoʊ]",
+        "word": "row"
+    },
+    "820": {
+        "meaning": "吹く",
+        "part_of_speech": "動詞",
+        "pronunciation": "[blˈoʊ]",
+        "word": "blow"
+    },
+    "821": {
+        "meaning": "大きい",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[lˈɑːrjh]",
+        "word": "large"
+    },
+    "822": {
+        "meaning": "過去の",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[pˈæst]",
+        "word": "past"
+    },
+    "823": {
+        "meaning": "確かな",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[sˈɝtən]",
+        "word": "certain"
+    },
+    "824": {
+        "meaning": "個人の",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[pˈɝsɪnəl]",
+        "word": "personal"
+    },
+    "825": {
+        "meaning": "現代の",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[mˈɑːdɚn]",
+        "word": "modern"
+    },
+    "826": {
+        "meaning": "～の価値がある",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[wˈɝth]",
+        "word": "worth"
+    },
+    "827": {
+        "meaning": "成功した",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[səksˈɛsfəl]",
+        "word": "successful"
+    },
+    "828": {
+        "meaning": "平らな",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[flˈæt]",
+        "word": "flat"
+    },
+    "829": {
+        "meaning": "正方形の",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[skwˈɛr]",
+        "word": "square"
+    },
+    "830": {
+        "meaning": "正確な",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[kɚˈɛkt]",
+        "word": "correct"
+    },
+    "831": {
+        "meaning": "毎日の",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[dˈeɪliː]",
+        "word": "daily"
+    },
+    "832": {
+        "meaning": "速い",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[kwˈɪk]",
+        "word": "quick"
+    },
+    "833": {
+        "meaning": "奇妙な",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[strˈeɪnjh]",
+        "word": "strange"
+    },
+    "834": {
+        "meaning": "興味",
+        "part_of_speech": "名詞",
+        "pronunciation": "[ˈɪntərˌɛst]",
+        "word": "interest"
+    },
+    "835": {
+        "meaning": "秒",
+        "part_of_speech": "名詞",
+        "pronunciation": "[sˈɛkənd]",
+        "word": "second"
+    },
+    "836": {
+        "meaning": "市場",
+        "part_of_speech": "名詞",
+        "pronunciation": "[mˈɑːrkət]",
+        "word": "market"
+    },
+    "837": {
+        "meaning": "問題",
+        "part_of_speech": "名詞",
+        "pronunciation": "[mˈætɚ]",
+        "word": "matter"
+    },
+    "838": {
+        "meaning": "散歩",
+        "part_of_speech": "名詞",
+        "pronunciation": "[wˈɔːk]",
+        "word": "walk"
+    },
+    "839": {
+        "meaning": "時代",
+        "part_of_speech": "名詞",
+        "pronunciation": "[pˈɪriːəd]",
+        "word": "period"
+    },
+    "840": {
+        "meaning": "貿易",
+        "part_of_speech": "名詞",
+        "pronunciation": "[trˈeɪd]",
+        "word": "trade"
+    },
+    "841": {
+        "meaning": "種類",
+        "part_of_speech": "名詞",
+        "pronunciation": "[sˈɔːrt]",
+        "word": "sort"
+    },
+    "842": {
+        "meaning": "瞬間",
+        "part_of_speech": "名詞",
+        "pronunciation": "[mˈoʊmənt]",
+        "word": "moment"
+    },
+    "843": {
+        "meaning": "状況",
+        "part_of_speech": "名詞",
+        "pronunciation": "[kəndˈɪshən]",
+        "word": "condition"
+    },
+    "844": {
+        "meaning": "決定",
+        "part_of_speech": "名詞",
+        "pronunciation": "[dɪsˈɪzhən]",
+        "word": "decision"
+    },
+    "845": {
+        "meaning": "南",
+        "part_of_speech": "名詞",
+        "pronunciation": "[sˈaʊth]",
+        "word": "south"
+    },
+    "846": {
+        "meaning": "100",
+        "part_of_speech": "名詞",
+        "pronunciation": "[hhˈʌndrəd]",
+        "word": "hundred"
+    },
+    "847": {
+        "meaning": "北",
+        "part_of_speech": "名詞",
+        "pronunciation": "[nˈɔːrth]",
+        "word": "north"
+    },
+    "848": {
+        "meaning": "芸術",
+        "part_of_speech": "名詞",
+        "pronunciation": "[ˈɑːrt]",
+        "word": "art"
+    },
+    "849": {
+        "meaning": "滞在",
+        "part_of_speech": "名詞",
+        "pronunciation": "[stˈeɪ]",
+        "word": "stay"
+    },
+    "850": {
+        "meaning": "税",
+        "part_of_speech": "名詞",
+        "pronunciation": "[tˈæks]",
+        "word": "tax"
+    },
+    "851": {
+        "meaning": "階段",
+        "part_of_speech": "名詞",
+        "pronunciation": "[stˈɛp]",
+        "word": "step"
+    },
+    "852": {
+        "meaning": "量",
+        "part_of_speech": "名詞",
+        "pronunciation": "[əmˈaʊnt]",
+        "word": "amount"
+    },
+    "853": {
+        "meaning": "東",
+        "part_of_speech": "名詞",
+        "pronunciation": "[ˈiːst]",
+        "word": "east"
+    },
+    "854": {
+        "meaning": "絵",
+        "part_of_speech": "名詞",
+        "pronunciation": "[pˈɪkchɚ]",
+        "word": "picture"
+    },
+    "855": {
+        "meaning": "嘘",
+        "part_of_speech": "名詞",
+        "pronunciation": "[lˈaɪ]",
+        "word": "lie"
+    },
+    "856": {
+        "meaning": "前面",
+        "part_of_speech": "名詞",
+        "pronunciation": "[frˈʌnt]",
+        "word": "front"
+    },
+    "857": {
+        "meaning": "試合",
+        "part_of_speech": "名詞",
+        "pronunciation": "[mˈæch]",
+        "word": "match"
+    },
+    "858": {
+        "meaning": "喪失",
+        "part_of_speech": "名詞",
+        "pronunciation": "[lˈɔːs]",
+        "word": "loss"
+    },
+    "859": {
+        "meaning": "心",
+        "part_of_speech": "名詞",
+        "pronunciation": "[hhˈɑːrt]",
+        "word": "heart"
+    },
+    "860": {
+        "meaning": "目的",
+        "part_of_speech": "名詞",
+        "pronunciation": "[pˈɝpəs]",
+        "word": "purpose"
+    },
+    "861": {
+        "meaning": "一部分",
+        "part_of_speech": "名詞",
+        "pronunciation": "[pˈiːs]",
+        "word": "piece"
+    },
+    "862": {
+        "meaning": "映画",
+        "part_of_speech": "名詞",
+        "pronunciation": "[fˈɪlm]",
+        "word": "film"
+    },
+    "863": {
+        "meaning": "成功",
+        "part_of_speech": "名詞",
+        "pronunciation": "[səksˈɛs]",
+        "word": "success"
+    },
+    "864": {
+        "meaning": "注意",
+        "part_of_speech": "名詞",
+        "pronunciation": "[ətˈɛnshən]",
+        "word": "attention"
+    },
+    "865": {
+        "meaning": "陸軍",
+        "part_of_speech": "名詞",
+        "pronunciation": "[ˈɑːrmiː]",
+        "word": "army"
+    },
+    "866": {
+        "meaning": "題名",
+        "part_of_speech": "名詞",
+        "pronunciation": "[tˈaɪtəl]",
+        "word": "title"
+    },
+    "867": {
+        "meaning": "脚",
+        "part_of_speech": "名詞",
+        "pronunciation": "[lˈɛg]",
+        "word": "leg"
+    },
+    "868": {
+        "meaning": "討論",
+        "part_of_speech": "名詞",
+        "pronunciation": "[dɪskˈʌshən]",
+        "word": "discussion"
+    },
+    "869": {
+        "meaning": "画像",
+        "part_of_speech": "名詞",
+        "pronunciation": "[ˈɪməjh]",
+        "word": "image"
+    },
+    "870": {
+        "meaning": "病気",
+        "part_of_speech": "名詞",
+        "pronunciation": "[dɪzˈiːz]",
+        "word": "disease"
+    },
+    "871": {
+        "meaning": "風",
+        "part_of_speech": "名詞",
+        "pronunciation": "[wˈaɪnd]",
+        "word": "wind"
+    },
+    "872": {
+        "meaning": "血",
+        "part_of_speech": "名詞",
+        "pronunciation": "[blˈʌd]",
+        "word": "blood"
+    },
+    "873": {
+        "meaning": "口",
+        "part_of_speech": "名詞",
+        "pronunciation": "[mˈaʊth]",
+        "word": "mouth"
+    },
+    "874": {
+        "meaning": "地球",
+        "part_of_speech": "名詞",
+        "pronunciation": "[ˈɝth]",
+        "word": "earth"
+    },
+    "875": {
+        "meaning": "進歩",
+        "part_of_speech": "名詞",
+        "pronunciation": "[prˈɑːgrˌɛs]",
+        "word": "progress"
+    },
+    "876": {
+        "meaning": "4分の1",
+        "part_of_speech": "名詞",
+        "pronunciation": "[kwˈɔːrtɚ]",
+        "word": "quarter"
+    },
+    "877": {
+        "meaning": "肩",
+        "part_of_speech": "名詞",
+        "pronunciation": "[shˈoʊldɚ]",
+        "word": "shoulder"
+    },
+    "878": {
+        "meaning": "指",
+        "part_of_speech": "名詞",
+        "pronunciation": "[fˈɪnggɚ]",
+        "word": "finger"
+    },
+    "879": {
+        "meaning": "枝",
+        "part_of_speech": "名詞",
+        "pronunciation": "[brˈænch]",
+        "word": "branch"
+    },
+    "880": {
+        "meaning": "鉄道",
+        "part_of_speech": "名詞",
+        "pronunciation": "[rˈeɪlwˌeɪ]",
+        "word": "railway"
+    },
+    "881": {
+        "meaning": "波",
+        "part_of_speech": "名詞",
+        "pronunciation": "[wˈeɪv]",
+        "word": "wave"
+    },
+    "882": {
+        "meaning": "ガソリン",
+        "part_of_speech": "名詞",
+        "pronunciation": "[gˈæs]",
+        "word": "gas"
+    },
+    "883": {
+        "meaning": "涙",
+        "part_of_speech": "名詞",
+        "pronunciation": "[tˈɛr]",
+        "word": "tear"
+    },
+    "884": {
+        "meaning": "足",
+        "part_of_speech": "名詞",
+        "pronunciation": "[fˈʊt]",
+        "word": "foot"
+    },
+    "885": {
+        "meaning": "地図",
+        "part_of_speech": "名詞",
+        "pronunciation": "[mˈæp]",
+        "word": "map"
+    },
+    "886": {
+        "meaning": "本当に",
+        "part_of_speech": "副詞",
+        "pronunciation": "[rˈɪliː]",
+        "word": "really"
+    },
+    "887": {
+        "meaning": "いつも",
+        "part_of_speech": "副詞",
+        "pronunciation": "[ˈɔːlwˌeɪz]",
+        "word": "always"
+    },
+    "888": {
+        "meaning": "かなり",
+        "part_of_speech": "副詞",
+        "pronunciation": "[kwˈaɪt]",
+        "word": "quite"
+    },
+    "889": {
+        "meaning": "離れて",
+        "part_of_speech": "副詞",
+        "pronunciation": "[əwˈeɪ]",
+        "word": "away"
+    },
+    "890": {
+        "meaning": "多分",
+        "part_of_speech": "副詞",
+        "pronunciation": "[pɚhhˈæps]",
+        "word": "perhaps"
+    },
+    "891": {
+        "meaning": "多分",
+        "part_of_speech": "副詞",
+        "pronunciation": "[prˈɑːbəblˌiː]",
+        "word": "probably"
+    },
+    "892": {
+        "meaning": "確かに",
+        "part_of_speech": "副詞",
+        "pronunciation": "[sˈɝtənliː]",
+        "word": "certainly"
+    },
+    "893": {
+        "meaning": "素早く",
+        "part_of_speech": "副詞",
+        "pronunciation": "[kwˈɪkliː]",
+        "word": "quickly"
+    },
+    "894": {
+        "meaning": "最近",
+        "part_of_speech": "副詞",
+        "pronunciation": "[rˈiːsəntliː]",
+        "word": "recently"
+    },
+    "895": {
+        "meaning": "どちらも～ない",
+        "part_of_speech": "副詞",
+        "pronunciation": "[nˈiːdhɚ]",
+        "word": "neither"
+    },
+    "896": {
+        "meaning": "どこかに",
+        "part_of_speech": "副詞",
+        "pronunciation": "[sˈʌmwˌɛr]",
+        "word": "somewhere"
+    },
+    "897": {
+        "meaning": "だけれども",
+        "part_of_speech": "接続詞",
+        "pronunciation": "[dhˈoʊ]",
+        "word": "though"
+    },
+    "898": {
+        "meaning": "～を越えて",
+        "part_of_speech": "前置詞",
+        "pronunciation": "[bɪˈɑːnd]",
+        "word": "beyond"
+    },
+    "899": {
+        "meaning": "彼自身",
+        "part_of_speech": "代名詞",
+        "pronunciation": "[hhɪmsˈɛlf]",
+        "word": "himself"
+    },
+    "900": {
+        "meaning": "すべての人",
+        "part_of_speech": "代名詞",
+        "pronunciation": "[ˈɛvriːwˌʌn]",
+        "word": "everyone"
+    },
+    "901": {
+        "meaning": "～を満足させる",
+        "part_of_speech": "動詞",
+        "pronunciation": "[sˈætəsfˌaɪ]",
+        "word": "satisfy"
+    },
+    "902": {
+        "meaning": "所属する",
+        "part_of_speech": "動詞",
+        "pronunciation": "[bɪlˈɔːng]",
+        "word": "belong"
+    },
+    "903": {
+        "meaning": "成功する",
+        "part_of_speech": "動詞",
+        "pronunciation": "[səksˈiːd]",
+        "word": "succeed"
+    },
+    "904": {
+        "meaning": "ノックする",
+        "part_of_speech": "動詞",
+        "pronunciation": "[nˈɑːk]",
+        "word": "knock"
+    },
+    "905": {
+        "meaning": "つづる",
+        "part_of_speech": "動詞",
+        "pronunciation": "[spˈɛl]",
+        "word": "spell"
+    },
+    "906": {
+        "meaning": "撃つ",
+        "part_of_speech": "動詞",
+        "pronunciation": "[shˈuːt]",
+        "word": "shoot"
+    },
+    "907": {
+        "meaning": "不満を言う",
+        "part_of_speech": "動詞",
+        "pronunciation": "[kəmplˈeɪn]",
+        "word": "complain"
+    },
+    "908": {
+        "meaning": "解く",
+        "part_of_speech": "動詞",
+        "pronunciation": "[sˈɑːlv]",
+        "word": "solve"
+    },
+    "909": {
+        "meaning": "許す",
+        "part_of_speech": "動詞",
+        "pronunciation": "[ɪkskjˈuːs]",
+        "word": "excuse"
+    },
+    "910": {
+        "meaning": "～をみがく",
+        "part_of_speech": "動詞",
+        "pronunciation": "[brˈʌsh]",
+        "word": "brush"
+    },
+    "911": {
+        "meaning": "折りたたむ",
+        "part_of_speech": "動詞",
+        "pronunciation": "[fˈoʊld]",
+        "word": "fold"
+    },
+    "912": {
+        "meaning": "印象づける",
+        "part_of_speech": "動詞",
+        "pronunciation": "[ˌɪmprˈɛs]",
+        "word": "impress"
+    },
+    "913": {
+        "meaning": "輝く",
+        "part_of_speech": "動詞",
+        "pronunciation": "[shˈaɪn]",
+        "word": "shine"
+    },
+    "914": {
+        "meaning": "挨拶する",
+        "part_of_speech": "動詞",
+        "pronunciation": "[grˈiːt]",
+        "word": "greet"
+    },
+    "915": {
+        "meaning": "を包む",
+        "part_of_speech": "動詞",
+        "pronunciation": "[rˈæp]",
+        "word": "wrap"
+    },
+    "916": {
+        "meaning": "意思疎通する",
+        "part_of_speech": "動詞",
+        "pronunciation": "[kəmjˈuːnəkˌeɪt]",
+        "word": "communicate"
+    },
+    "917": {
+        "meaning": "小さな",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[tˈaɪniː]",
+        "word": "tiny"
+    },
+    "918": {
+        "meaning": "南の",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[sˈʌdhɚn]",
+        "word": "southern"
+    },
+    "919": {
+        "meaning": "厚い",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[thˈɪk]",
+        "word": "thick"
+    },
+    "920": {
+        "meaning": "年配の",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[ˈɛldɚliː]",
+        "word": "elderly"
+    },
+    "921": {
+        "meaning": "甘い",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[swˈiːt]",
+        "word": "sweet"
+    },
+    "922": {
+        "meaning": "弱い",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[wˈiːk]",
+        "word": "weak"
+    },
+    "923": {
+        "meaning": "生きている",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[əlˈaɪv]",
+        "word": "alive"
+    },
+    "924": {
+        "meaning": "運がいい",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[lˈʌkiː]",
+        "word": "lucky"
+    },
+    "925": {
+        "meaning": "親しみやすい",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[frˈɛndliː]",
+        "word": "friendly"
+    },
+    "926": {
+        "meaning": "目の見えない",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[blˈaɪnd]",
+        "word": "blind"
+    },
+    "927": {
+        "meaning": "心地よい",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[kˈʌmfɚtəbəl]",
+        "word": "comfortable"
+    },
+    "928": {
+        "meaning": "きつい",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[tˈaɪt]",
+        "word": "tight"
+    },
+    "929": {
+        "meaning": "落ちついた",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[kˈɑːm]",
+        "word": "calm"
+    },
+    "930": {
+        "meaning": "うろたえた",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[əpsˈɛt]",
+        "word": "upset"
+    },
+    "931": {
+        "meaning": "役に立つ",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[hhˈɛlpfəl]",
+        "word": "helpful"
+    },
+    "932": {
+        "meaning": "やさしい",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[jhˈɛntəl]",
+        "word": "gentle"
+    },
+    "933": {
+        "meaning": "神聖な",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[hhˈoʊliː]",
+        "word": "holy"
+    },
+    "934": {
+        "meaning": "正直な",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[ˈɑːnəst]",
+        "word": "honest"
+    },
+    "935": {
+        "meaning": "夕食",
+        "part_of_speech": "名詞",
+        "pronunciation": "[dˈɪnɚ]",
+        "word": "dinner"
+    },
+    "936": {
+        "meaning": "唇",
+        "part_of_speech": "名詞",
+        "pronunciation": "[lˈɪp]",
+        "word": "lip"
+    },
+    "937": {
+        "meaning": "聴衆",
+        "part_of_speech": "名詞",
+        "pronunciation": "[ˈɑːdiːəns]",
+        "word": "audience"
+    },
+    "938": {
+        "meaning": "信号",
+        "part_of_speech": "名詞",
+        "pronunciation": "[sˈɪgnəl]",
+        "word": "signal"
+    },
+    "939": {
+        "meaning": "国境",
+        "part_of_speech": "名詞",
+        "pronunciation": "[bˈɔːrdɚ]",
+        "word": "border"
+    },
+    "940": {
+        "meaning": "群衆",
+        "part_of_speech": "名詞",
+        "pronunciation": "[krˈaʊd]",
+        "word": "crowd"
+    },
+    "941": {
+        "meaning": "頭脳",
+        "part_of_speech": "名詞",
+        "pronunciation": "[brˈeɪn]",
+        "word": "brain"
+    },
+    "942": {
+        "meaning": "根",
+        "part_of_speech": "名詞",
+        "pronunciation": "[rˈuːt]",
+        "word": "root"
+    },
+    "943": {
+        "meaning": "金属",
+        "part_of_speech": "名詞",
+        "pronunciation": "[mˈɛtəl]",
+        "word": "metal"
+    },
+    "944": {
+        "meaning": "鉄",
+        "part_of_speech": "名詞",
+        "pronunciation": "[ˈaɪɚn]",
+        "word": "iron"
+    },
+    "945": {
+        "meaning": "谷",
+        "part_of_speech": "名詞",
+        "pronunciation": "[vˈæliː]",
+        "word": "valley"
+    },
+    "946": {
+        "meaning": "歯",
+        "part_of_speech": "名詞",
+        "pronunciation": "[tˈuːth]",
+        "word": "tooth"
+    },
+    "947": {
+        "meaning": "兵士",
+        "part_of_speech": "名詞",
+        "pronunciation": "[sˈoʊljhɚ]",
+        "word": "soldier"
+    },
+    "948": {
+        "meaning": "小説",
+        "part_of_speech": "名詞",
+        "pronunciation": "[nˈɑːvəl]",
+        "word": "novel"
+    },
+    "949": {
+        "meaning": "ポケット",
+        "part_of_speech": "名詞",
+        "pronunciation": "[pˈɑːkət]",
+        "word": "pocket"
+    },
+    "950": {
+        "meaning": "石炭",
+        "part_of_speech": "名詞",
+        "pronunciation": "[kˈoʊl]",
+        "word": "coal"
+    },
+    "951": {
+        "meaning": "土",
+        "part_of_speech": "名詞",
+        "pronunciation": "[sˈɔɪl]",
+        "word": "soil"
+    },
+    "952": {
+        "meaning": "屋根",
+        "part_of_speech": "名詞",
+        "pronunciation": "[rˈuːf]",
+        "word": "roof"
+    },
+    "953": {
+        "meaning": "鏡",
+        "part_of_speech": "名詞",
+        "pronunciation": "[mˈɪrɚ]",
+        "word": "mirror"
+    },
+    "954": {
+        "meaning": "近所の人",
+        "part_of_speech": "名詞",
+        "pronunciation": "[nˈeɪbɚ]",
+        "word": "neighbor"
+    },
+    "955": {
+        "meaning": "港",
+        "part_of_speech": "名詞",
+        "pronunciation": "[pˈɔːrt]",
+        "word": "port"
+    },
+    "956": {
+        "meaning": "敵",
+        "part_of_speech": "名詞",
+        "pronunciation": "[ˈɛnəmiː]",
+        "word": "enemy"
+    },
+    "957": {
+        "meaning": "10億",
+        "part_of_speech": "名詞",
+        "pronunciation": "[bˈɪljən]",
+        "word": "billion"
+    },
+    "958": {
+        "meaning": "朝食",
+        "part_of_speech": "名詞",
+        "pronunciation": "[brˈɛkfəst]",
+        "word": "breakfast"
+    },
+    "959": {
+        "meaning": "弁護士",
+        "part_of_speech": "名詞",
+        "pronunciation": "[lˈɔːjɚ]",
+        "word": "lawyer"
+    },
+    "960": {
+        "meaning": "乗客",
+        "part_of_speech": "名詞",
+        "pronunciation": "[pˈæsənjhɚ]",
+        "word": "passenger"
+    },
+    "961": {
+        "meaning": "主人",
+        "part_of_speech": "名詞",
+        "pronunciation": "[hhˈoʊst]",
+        "word": "host"
+    },
+    "962": {
+        "meaning": "草",
+        "part_of_speech": "名詞",
+        "pronunciation": "[grˈæs]",
+        "word": "grass"
+    },
+    "963": {
+        "meaning": "雲",
+        "part_of_speech": "名詞",
+        "pronunciation": "[klˈaʊd]",
+        "word": "cloud"
+    },
+    "964": {
+        "meaning": "詩",
+        "part_of_speech": "名詞",
+        "pronunciation": "[pˈoʊəm]",
+        "word": "poem"
+    },
+    "965": {
+        "meaning": "階段",
+        "part_of_speech": "名詞",
+        "pronunciation": "[stˈɛr]",
+        "word": "stair"
+    },
+    "966": {
+        "meaning": "帽子",
+        "part_of_speech": "名詞",
+        "pronunciation": "[hhˈæt]",
+        "word": "hat"
+    },
+    "967": {
+        "meaning": "砂糖",
+        "part_of_speech": "名詞",
+        "pronunciation": "[shˈʊgɚ]",
+        "word": "sugar"
+    },
+    "968": {
+        "meaning": "習慣",
+        "part_of_speech": "名詞",
+        "pronunciation": "[hhˈæbət]",
+        "word": "habit"
+    },
+    "969": {
+        "meaning": "砂漠",
+        "part_of_speech": "名詞",
+        "pronunciation": "[dˈɛzɚt]",
+        "word": "desert"
+    },
+    "970": {
+        "meaning": "電力",
+        "part_of_speech": "名詞",
+        "pronunciation": "[ɪlˌɛktrˈɪsətiː]",
+        "word": "electricity"
+    },
+    "971": {
+        "meaning": "パン",
+        "part_of_speech": "名詞",
+        "pronunciation": "[brˈɛd]",
+        "word": "bread"
+    },
+    "972": {
+        "meaning": "病気",
+        "part_of_speech": "名詞",
+        "pronunciation": "[ˈɪlnəs]",
+        "word": "illness"
+    },
+    "973": {
+        "meaning": "ビール",
+        "part_of_speech": "名詞",
+        "pronunciation": "[bˈɪr]",
+        "word": "beer"
+    },
+    "974": {
+        "meaning": "慣習",
+        "part_of_speech": "名詞",
+        "pronunciation": "[kˈʌstəm]",
+        "word": "custom"
+    },
+    "975": {
+        "meaning": "嵐",
+        "part_of_speech": "名詞",
+        "pronunciation": "[stˈɔːrm]",
+        "word": "storm"
+    },
+    "976": {
+        "meaning": "蒸気",
+        "part_of_speech": "名詞",
+        "pronunciation": "[stˈiːm]",
+        "word": "steam"
+    },
+    "977": {
+        "meaning": "家具",
+        "part_of_speech": "名詞",
+        "pronunciation": "[fˈɝnɪchɚ]",
+        "word": "furniture"
+    },
+    "978": {
+        "meaning": "英雄",
+        "part_of_speech": "名詞",
+        "pronunciation": "[hhˈɪroʊ]",
+        "word": "hero"
+    },
+    "979": {
+        "meaning": "ジェエスチャー",
+        "part_of_speech": "名詞",
+        "pronunciation": "[jhˈɛschɚ]",
+        "word": "gesture"
+    },
+    "980": {
+        "meaning": "胃",
+        "part_of_speech": "名詞",
+        "pronunciation": "[stˈʌmək]",
+        "word": "stomach"
+    },
+    "981": {
+        "meaning": "詩人",
+        "part_of_speech": "名詞",
+        "pronunciation": "[pˈoʊət]",
+        "word": "poet"
+    },
+    "982": {
+        "meaning": "ミュージカル",
+        "part_of_speech": "名詞",
+        "pronunciation": "[mjˈuːzɪkəl]",
+        "word": "musical"
+    },
+    "983": {
+        "meaning": "リゾート",
+        "part_of_speech": "名詞",
+        "pronunciation": "[rɪzˈɔːrt]",
+        "word": "resort"
+    },
+    "984": {
+        "meaning": "象徴",
+        "part_of_speech": "名詞",
+        "pronunciation": "[sˈɪmbəl]",
+        "word": "symbol"
+    },
+    "985": {
+        "meaning": "気候",
+        "part_of_speech": "名詞",
+        "pronunciation": "[klˈaɪmət]",
+        "word": "climate"
+    },
+    "986": {
+        "meaning": "天国",
+        "part_of_speech": "名詞",
+        "pronunciation": "[hhˈɛvən]",
+        "word": "heaven"
+    },
+    "987": {
+        "meaning": "双子",
+        "part_of_speech": "名詞",
+        "pronunciation": "[twˈɪn]",
+        "word": "twin"
+    },
+    "988": {
+        "meaning": "陰",
+        "part_of_speech": "名詞",
+        "pronunciation": "[shˈeɪd]",
+        "word": "shade"
+    },
+    "989": {
+        "meaning": "ヒント",
+        "part_of_speech": "名詞",
+        "pronunciation": "[hhˈɪnt]",
+        "word": "hint"
+    },
+    "990": {
+        "meaning": "商人",
+        "part_of_speech": "名詞",
+        "pronunciation": "[mˈɝchənt]",
+        "word": "merchant"
+    },
+    "991": {
+        "meaning": "ボタン",
+        "part_of_speech": "名詞",
+        "pronunciation": "[bˈʌtən]",
+        "word": "button"
+    },
+    "992": {
+        "meaning": "お寺",
+        "part_of_speech": "名詞",
+        "pronunciation": "[tˈɛmpəl]",
+        "word": "temple"
+    },
+    "993": {
+        "meaning": "宇宙",
+        "part_of_speech": "名詞",
+        "pronunciation": "[jˈuːnəvˌɝs]",
+        "word": "universe"
+    },
+    "994": {
+        "meaning": "天井",
+        "part_of_speech": "名詞",
+        "pronunciation": "[sˈiːlɪng]",
+        "word": "ceiling"
+    },
+    "995": {
+        "meaning": "確かに",
+        "part_of_speech": "副詞",
+        "pronunciation": "[shˈʊrliː]",
+        "word": "surely"
+    },
+    "996": {
+        "meaning": "不運にも",
+        "part_of_speech": "副詞",
+        "pronunciation": "[ənfˈɔːrchənətliː]",
+        "word": "unfortunately"
+    },
+    "997": {
+        "meaning": "ひどく",
+        "part_of_speech": "副詞",
+        "pronunciation": "[bˈædliː]",
+        "word": "badly"
+    },
+    "998": {
+        "meaning": "静かに",
+        "part_of_speech": "副詞",
+        "pronunciation": "[kwˈaɪətliː]",
+        "word": "quietly"
+    },
+    "999": {
+        "meaning": "海外へ",
+        "part_of_speech": "副詞",
+        "pronunciation": "[ˈoʊvɚsˈiːz]",
+        "word": "overseas"
+    },
+    "1000": {
+        "meaning": "上の階へ",
+        "part_of_speech": "副詞",
+        "pronunciation": "[əpstˈɛrz]",
+        "word": "upstairs"
+    },
+    "1001": {
+        "meaning": "ゆでる",
+        "part_of_speech": "動詞",
+        "pronunciation": "[bˈɔɪl]",
+        "word": "boil"
+    },
+    "1002": {
+        "meaning": "取り消す",
+        "part_of_speech": "動詞",
+        "pronunciation": "[kˈænsəl]",
+        "word": "cancel"
+    },
+    "1003": {
+        "meaning": "元気づける",
+        "part_of_speech": "動詞",
+        "pronunciation": "[chˈɪr]",
+        "word": "cheer"
+    },
+    "1004": {
+        "meaning": "目が覚める",
+        "part_of_speech": "動詞",
+        "pronunciation": "[əwˈeɪk]",
+        "word": "awake"
+    },
+    "1005": {
+        "meaning": "飾る",
+        "part_of_speech": "動詞",
+        "pronunciation": "[dˈɛkɚˌeɪt]",
+        "word": "decorate"
+    },
+    "1006": {
+        "meaning": "嫌う",
+        "part_of_speech": "動詞",
+        "pronunciation": "[dɪslˈaɪk]",
+        "word": "dislike"
+    },
+    "1007": {
+        "meaning": "再利用する",
+        "part_of_speech": "動詞",
+        "pronunciation": "[riːsˈaɪkəl]",
+        "word": "recycle"
+    },
+    "1008": {
+        "meaning": "寝過ごす",
+        "part_of_speech": "動詞",
+        "pronunciation": "[ˌoʊvɚslˈiːp]",
+        "word": "oversleep"
+    },
+    "1009": {
+        "meaning": "毎週の",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[wˈiːkliː]",
+        "word": "weekly"
+    },
+    "1010": {
+        "meaning": "利口な",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[klˈɛvɚ]",
+        "word": "clever"
+    },
+    "1011": {
+        "meaning": "生の",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[rˈɑː]",
+        "word": "raw"
+    },
+    "1012": {
+        "meaning": "眠って",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[əslˈiːp]",
+        "word": "asleep"
+    },
+    "1013": {
+        "meaning": "便利な",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[kənvˈiːnjənt]",
+        "word": "convenient"
+    },
+    "1014": {
+        "meaning": "月に1回の",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[mˈʌnthliː]",
+        "word": "monthly"
+    },
+    "1015": {
+        "meaning": "勇敢な",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[brˈeɪv]",
+        "word": "brave"
+    },
+    "1016": {
+        "meaning": "デジタルの",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[dˈɪjhətəl]",
+        "word": "digital"
+    },
+    "1017": {
+        "meaning": "不幸な",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[ənhhˈæpiː]",
+        "word": "unhappy"
+    },
+    "1018": {
+        "meaning": "気の狂った",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[krˈeɪziː]",
+        "word": "crazy"
+    },
+    "1019": {
+        "meaning": "寂しい",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[lˈoʊnliː]",
+        "word": "lonely"
+    },
+    "1020": {
+        "meaning": "温和な",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[mˈaɪld]",
+        "word": "mild"
+    },
+    "1021": {
+        "meaning": "平和な",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[pˈiːsfəl]",
+        "word": "peaceful"
+    },
+    "1022": {
+        "meaning": "礼儀正しい",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[pəlˈaɪt]",
+        "word": "polite"
+    },
+    "1023": {
+        "meaning": "愚かな",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[fˈuːlɪsh]",
+        "word": "foolish"
+    },
+    "1024": {
+        "meaning": "元気のよい",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[chˈɪrfəl]",
+        "word": "cheerful"
+    },
+    "1025": {
+        "meaning": "騒がしい",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[nˈɔɪziː]",
+        "word": "noisy"
+    },
+    "1026": {
+        "meaning": "屋外の",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[ˈaʊtdˌɔːr]",
+        "word": "outdoor"
+    },
+    "1027": {
+        "meaning": "怠け者の",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[lˈeɪziː]",
+        "word": "lazy"
+    },
+    "1028": {
+        "meaning": "希望を持っている",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[hhˈoʊpfəl]",
+        "word": "hopeful"
+    },
+    "1029": {
+        "meaning": "おいしい",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[tˈeɪstiː]",
+        "word": "tasty"
+    },
+    "1030": {
+        "meaning": "最新の",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[lˈeɪtəst]",
+        "word": "latest"
+    },
+    "1031": {
+        "meaning": "おびえた",
+        "part_of_speech": "形容詞",
+        "pronunciation": "[skˈɛrd]",
+        "word": "scared"
+    },
+    "1032": {
+        "meaning": "驚くべき",
+        "part_of_speech": "形容詞",
+        "pronunciation": "",
+        "word": "suprising"
+    },
+    "1033": {
+        "meaning": "見知らぬ人",
+        "part_of_speech": "名詞",
+        "pronunciation": "[strˈeɪnjhɚ]",
+        "word": "stranger"
+    },
+    "1034": {
+        "meaning": "海洋",
+        "part_of_speech": "名詞",
+        "pronunciation": "[ˈoʊshən]",
+        "word": "ocean"
+    },
+    "1035": {
+        "meaning": "惑星",
+        "part_of_speech": "名詞",
+        "pronunciation": "[plˈænət]",
+        "word": "planet"
+    },
+    "1036": {
+        "meaning": "絹",
+        "part_of_speech": "名詞",
+        "pronunciation": "[sˈɪlk]",
+        "word": "silk"
+    },
+    "1037": {
+        "meaning": "友情",
+        "part_of_speech": "名詞",
+        "pronunciation": "[frˈɛndshɪp]",
+        "word": "friendship"
+    },
+    "1038": {
+        "meaning": "巣",
+        "part_of_speech": "名詞",
+        "pronunciation": "[nˈɛst]",
+        "word": "nest"
+    },
+    "1039": {
+        "meaning": "旗",
+        "part_of_speech": "名詞",
+        "pronunciation": "[flˈæg]",
+        "word": "flag"
+    },
+    "1040": {
+        "meaning": "シャワー",
+        "part_of_speech": "名詞",
+        "pronunciation": "[shˈaʊɚ]",
+        "word": "shower"
+    },
+    "1041": {
+        "meaning": "儀式",
+        "part_of_speech": "名詞",
+        "pronunciation": "[sˈɛrəmˌoʊniː]",
+        "word": "ceremony"
+    },
+    "1042": {
+        "meaning": "勇気",
+        "part_of_speech": "名詞",
+        "pronunciation": "[kˈɝɪjh]",
+        "word": "courage"
+    },
+    "1043": {
+        "meaning": "航空会社",
+        "part_of_speech": "名詞",
+        "pronunciation": "[ˈɛrlˌaɪn]",
+        "word": "airline"
+    },
+    "1044": {
+        "meaning": "ジュース",
+        "part_of_speech": "名詞",
+        "pronunciation": "[jhˈuːs]",
+        "word": "juice"
+    },
+    "1045": {
+        "meaning": "真夜中",
+        "part_of_speech": "名詞",
+        "pronunciation": "[mˈɪdnˌaɪt]",
+        "word": "midnight"
+    },
+    "1046": {
+        "meaning": "地平線",
+        "part_of_speech": "名詞",
+        "pronunciation": "[hhɚˈaɪzən]",
+        "word": "horizon"
+    },
+    "1047": {
+        "meaning": "宝物",
+        "part_of_speech": "名詞",
+        "pronunciation": "[trˈɛzhɚ]",
+        "word": "treasure"
+    },
+    "1048": {
+        "meaning": "幸福",
+        "part_of_speech": "名詞",
+        "pronunciation": "[hhˈæpiːnəs]",
+        "word": "happiness"
+    },
+    "1049": {
+        "meaning": "近所",
+        "part_of_speech": "名詞",
+        "pronunciation": "[nˈeɪbɚhhˌʊd]",
+        "word": "neighborhood"
+    },
+    "1050": {
+        "meaning": "葉",
+        "part_of_speech": "名詞",
+        "pronunciation": "[lˈiːf]",
+        "word": "leaf"
+    },
+    "1051": {
+        "meaning": "矢",
+        "part_of_speech": "名詞",
+        "pronunciation": "[ˈæroʊ]",
+        "word": "arrow"
+    },
+    "1052": {
+        "meaning": "オーブン",
+        "part_of_speech": "名詞",
+        "pronunciation": "[ˈʌvən]",
+        "word": "oven"
+    },
+    "1053": {
+        "meaning": "羽",
+        "part_of_speech": "名詞",
+        "pronunciation": "[fˈɛdhɚ]",
+        "word": "feather"
+    },
+    "1054": {
+        "meaning": "蜂蜜",
+        "part_of_speech": "名詞",
+        "pronunciation": "[hhˈʌniː]",
+        "word": "honey"
+    },
+    "1055": {
+        "meaning": "像",
+        "part_of_speech": "名詞",
+        "pronunciation": "[stˈæchˌuː]",
+        "word": "statue"
+    },
+    "1056": {
+        "meaning": "手袋",
+        "part_of_speech": "名詞",
+        "pronunciation": "[glˈʌv]",
+        "word": "glove"
+    },
+    "1057": {
+        "meaning": "フォーク",
+        "part_of_speech": "名詞",
+        "pronunciation": "[fˈɔːrk]",
+        "word": "fork"
+    },
+    "1058": {
+        "meaning": "衣装",
+        "part_of_speech": "名詞",
+        "pronunciation": "[kɑːstˈuːm]",
+        "word": "costume"
+    },
+    "1059": {
+        "meaning": "船員",
+        "part_of_speech": "名詞",
+        "pronunciation": "[sˈeɪlɚ]",
+        "word": "sailor"
+    },
+    "1060": {
+        "meaning": "熱",
+        "part_of_speech": "名詞",
+        "pronunciation": "[fˈiːvɚ]",
+        "word": "fever"
+    },
+    "1061": {
+        "meaning": "冷蔵庫",
+        "part_of_speech": "名詞",
+        "pronunciation": "[frˈɪjh]",
+        "word": "fridge"
+    },
+    "1062": {
+        "meaning": "ロケット",
+        "part_of_speech": "名詞",
+        "pronunciation": "[rˈɑːkət]",
+        "word": "rocket"
+    },
+    "1063": {
+        "meaning": "傘",
+        "part_of_speech": "名詞",
+        "pronunciation": "[əmbrˈɛlə]",
+        "word": "umbrella"
+    },
+    "1064": {
+        "meaning": "インク",
+        "part_of_speech": "名詞",
+        "pronunciation": "[ˈɪngk]",
+        "word": "ink"
+    },
+    "1065": {
+        "meaning": "はがき",
+        "part_of_speech": "名詞",
+        "pronunciation": "[pˈoʊstkˌɑːrd]",
+        "word": "postcard"
+    },
+    "1066": {
+        "meaning": "水族館",
+        "part_of_speech": "名詞",
+        "pronunciation": "[əkwˈɛriːəm]",
+        "word": "aquarium"
+    },
+    "1067": {
+        "meaning": "シェフ",
+        "part_of_speech": "名詞",
+        "pronunciation": "[shˈɛf]",
+        "word": "chef"
+    },
+    "1068": {
+        "meaning": "おい",
+        "part_of_speech": "名詞",
+        "pronunciation": "[nˈɛfjuː]",
+        "word": "nephew"
+    },
+    "1069": {
+        "meaning": "宝石",
+        "part_of_speech": "名詞",
+        "pronunciation": "[jhˈuːəl]",
+        "word": "jewel"
+    },
+    "1070": {
+        "meaning": "スーツケース",
+        "part_of_speech": "名詞",
+        "pronunciation": "[sˈuːtkˌeɪs]",
+        "word": "suitcase"
+    },
+    "1071": {
+        "meaning": "悲しみ",
+        "part_of_speech": "名詞",
+        "pronunciation": "[sˈædnəs]",
+        "word": "sadness"
+    },
+    "1072": {
+        "meaning": "地震",
+        "part_of_speech": "名詞",
+        "pronunciation": "[ˈɝthkwˌeɪk]",
+        "word": "earthquake"
+    },
+    "1073": {
+        "meaning": "子犬",
+        "part_of_speech": "名詞",
+        "pronunciation": "[pˈʌpiː]",
+        "word": "puppy"
+    },
+    "1074": {
+        "meaning": "神社",
+        "part_of_speech": "名詞",
+        "pronunciation": "[shrˈaɪn]",
+        "word": "shrine"
+    },
+    "1075": {
+        "meaning": "孫息子",
+        "part_of_speech": "名詞",
+        "pronunciation": "[grˈændsˌʌn]",
+        "word": "grandson"
+    },
+    "1076": {
+        "meaning": "日没",
+        "part_of_speech": "名詞",
+        "pronunciation": "[sˈʌnsˌɛt]",
+        "word": "sunset"
+    },
+    "1077": {
+        "meaning": "センチメートル",
+        "part_of_speech": "名詞",
+        "pronunciation": "[sˈɛntəmˌiːtɚ]",
+        "word": "centimeter"
+    },
+    "1078": {
+        "meaning": "花火",
+        "part_of_speech": "名詞",
+        "pronunciation": "[fˈaɪrwˌɝk]",
+        "word": "firework"
+    },
+    "1079": {
+        "meaning": "廊下",
+        "part_of_speech": "名詞",
+        "pronunciation": "[hhˈɔːlwˌeɪ]",
+        "word": "hallway"
+    },
+    "1080": {
+        "meaning": "グラム",
+        "part_of_speech": "名詞",
+        "pronunciation": "[grˈæm]",
+        "word": "gram"
+    },
+    "1081": {
+        "meaning": "パジャマ",
+        "part_of_speech": "名詞",
+        "pronunciation": "[pəjhˈɑːməz]",
+        "word": "pajamas"
+    },
+    "1082": {
+        "meaning": "はさみ",
+        "part_of_speech": "名詞",
+        "pronunciation": "[sˈɪzɚz]",
+        "word": "scissors"
+    },
+    "1083": {
+        "meaning": "シャンプー",
+        "part_of_speech": "名詞",
+        "pronunciation": "[shæmpˈuː]",
+        "word": "shampoo"
+    },
+    "1084": {
+        "meaning": "クローゼット",
+        "part_of_speech": "名詞",
+        "pronunciation": "[klˈɑːzət]",
+        "word": "closet"
+    },
+    "1085": {
+        "meaning": "ごみ",
+        "part_of_speech": "名詞",
+        "pronunciation": "[gˈɑːrbɪjh]",
+        "word": "garbage"
+    },
+    "1086": {
+        "meaning": "エレベーター",
+        "part_of_speech": "名詞",
+        "pronunciation": "[ˈɛləvˌeɪtɚ]",
+        "word": "elevator"
+    },
+    "1087": {
+        "meaning": "黒板",
+        "part_of_speech": "名詞",
+        "pronunciation": "[blˈækbˌɔːrd]",
+        "word": "blackboard"
+    },
+    "1088": {
+        "meaning": "日の出",
+        "part_of_speech": "名詞",
+        "pronunciation": "[sˈʌnrˌaɪz]",
+        "word": "sunrise"
+    },
+    "1089": {
+        "meaning": "台風",
+        "part_of_speech": "名詞",
+        "pronunciation": "[tˌaɪfˈuːn]",
+        "word": "typhoon"
+    },
+    "1090": {
+        "meaning": "スニーカー",
+        "part_of_speech": "名詞",
+        "pronunciation": "[snˈiːkɚ]",
+        "word": "sneaker"
+    },
+    "1091": {
+        "meaning": "デパート",
+        "part_of_speech": "名詞",
+        "pronunciation": "[stˈɔːr]",
+        "word": "department store"
+    },
+    "1092": {
+        "meaning": "薬局",
+        "part_of_speech": "名詞",
+        "pronunciation": "[drˈʌgstˌɔːr]",
+        "word": "drugstore"
+    },
+    "1093": {
+        "meaning": "往復便",
+        "part_of_speech": "名詞",
+        "pronunciation": "[bˈʌs]",
+        "word": "shuttle bus"
+    },
+    "1094": {
+        "meaning": "はじめ",
+        "part_of_speech": "名詞",
+        "pronunciation": "[bɪgˈɪnɪng]",
+        "word": "beginning"
+    },
+    "1095": {
+        "meaning": "挨拶",
+        "part_of_speech": "名詞",
+        "pronunciation": "[grˈiːtɪng]",
+        "word": "greeting"
+    },
+    "1096": {
+        "meaning": "販売員",
+        "part_of_speech": "名詞",
+        "pronunciation": "",
+        "word": "salesclerk"
+    },
+    "1097": {
+        "meaning": "優しく",
+        "part_of_speech": "副詞",
+        "pronunciation": "[sˈɔːftliː]",
+        "word": "softly"
+    },
+    "1098": {
+        "meaning": "安全に",
+        "part_of_speech": "副詞",
+        "pronunciation": "[sˈeɪfliː]",
+        "word": "safely"
+    },
+    "1099": {
+        "meaning": "声に出して",
+        "part_of_speech": "副詞",
+        "pronunciation": "[əlˈaʊd]",
+        "word": "aloud"
+    },
+    "1100": {
+        "meaning": "オンラインで",
+        "part_of_speech": "副詞",
+        "pronunciation": "[ˈɔːnlˌaɪn]",
+        "word": "online"
+    },
+    "subject": "英検",
+    "title": "パス単 3級"
+}

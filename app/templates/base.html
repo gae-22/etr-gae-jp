@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta http-equiv="X-Content-Type-Options" content="nosniff" />
+    <meta http-equiv="Referrer-Policy" content="strict-origin-when-cross-origin" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#0f172a" id="themeColorMeta" />
+    <meta name="view-transition" content="same-origin" />
+
+    <title>{{ title or '小テストジェネレーター' }}</title>
+    <meta
+      name="description"
+      content="単語の小テスト・単語テストPDFを無料で自動生成。様々な出題形式に対応し、問題数や範囲も指定できます。"
+    />
+    <meta name="robots" content="index,follow" />
+    <link rel="canonical" href="{{ request.url_root }}" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="ja_JP" />
+    <meta property="og:title" content="小テストジェネレーター" />
+    <meta
+      property="og:description"
+      content="単語の小テスト・単語テストPDFを即生成。範囲選択、出題形式対応。"
+    />
+    <meta property="og:url" content="{{ request.url_root }}" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..700&family=Noto+Sans+JP:wght@400..700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' x2='1' y1='0' y2='1'%3E%3Cstop stop-color='%2322c55e'/%3E%3Cstop stop-color='%2338bdf8' offset='1'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='32' height='32' rx='8' fill='url(%23g)'/%3E%3C/svg%3E"
+      type="image/svg+xml"
+    />
+
+    <script>
+      // View Transitions API対応のテーマ切り替え
+      (function () {
+        const d = document.documentElement;
+        const meta = document.getElementById("themeColorMeta");
+
+        // テーマカラーの更新関数
+        const setMeta = (mode) => {
+          // Use contrasting colors per theme
+          const color = mode === "dark" ? "#0f172a" : "#ffffff";
+          if (meta) meta.setAttribute("content", color);
+        };
+
+        // View Transitions APIでのテーマ切り替えサポート
+        const setThemeWithTransition = (mode) => {
+          if (document.startViewTransition && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+            document.startViewTransition(() => {
+              d.setAttribute("data-theme", mode);
+              setMeta(mode);
+            });
+          } else {
+            d.setAttribute("data-theme", mode);
+            setMeta(mode);
+          }
+        };
+
+        // 初期テーマ設定
+        const s = localStorage.getItem("theme");
+        if (s === "light" || s === "dark") {
+          d.setAttribute("data-theme", s);
+          setMeta(s);
+        } else {
+          const prefersDark =
+            window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+          const mode = prefersDark ? "dark" : "light";
+          d.setAttribute("data-theme", mode);
+          setMeta(mode);
+        }
+
+        // テーマ切り替えイベントをグローバルに公開
+        window.__setTheme = setThemeWithTransition;
+      })();
+    </script>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}" />
+  </head>
+  <body>
+    <!-- アクセシビリティ強化されたno-script警告 -->
+    <noscript>
+      <div class="noscript-banner" role="alert" aria-live="polite">
+        このサイトの一部機能（プレビュー・印刷・保存など）にはJavaScriptが必要です。ブラウザの設定で有効にしてください。
+      </div>
+    </noscript>
+
+    <svg
+      xmlns="http://www.w3.org/2000/svg"
+      aria-hidden="true"
+      focusable="false"
+      style="position: absolute; width: 0; height: 0; overflow: hidden; clip: rect(0 0 0 0)"
+    >
+      <symbol
+        id="i-book"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="1.75"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      >
+        <rect x="3" y="4" width="18" height="16" rx="2" />
+        <path d="M12 4v16" />
+      </symbol>
+      <symbol
+        id="i-hash"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="1.75"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      >
+        <path d="M9 4v16M15 4v16M4 9h16M4 15h16" />
+      </symbol>
+      <symbol
+        id="i-calc"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="1.75"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      >
+        <rect x="4" y="3" width="16" height="18" rx="2" />
+        <path d="M8 7h8" />
+        <circle cx="8" cy="12" r="1" />
+        <circle cx="12" cy="12" r="1" />
+        <circle cx="16" cy="12" r="1" />
+        <circle cx="8" cy="16" r="1" />
+        <circle cx="12" cy="16" r="1" />
+        <circle cx="16" cy="16" r="1" />
+      </symbol>
+      <symbol
+        id="i-lock"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="1.75"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      >
+        <rect x="4" y="10" width="16" height="10" rx="2" />
+        <path d="M8 10V7a4 4 0 0 1 8 0v3" />
+        <circle cx="12" cy="15" r="1" />
+      </symbol>
+      <symbol
+        id="i-key"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="1.75"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      >
+        <circle cx="9" cy="12" r="3" />
+        <path d="M12 12h8M18 12v3M16 12v2" />
+      </symbol>
+      <symbol
+        id="i-chevron-down"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="1.75"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      >
+        <path d="M6 9l6 6 6-6" />
+      </symbol>
+      <symbol
+        id="i-file"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="1.75"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      >
+        <path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z" />
+        <path d="M14 3v6h6" />
+      </symbol>
+      <symbol
+        id="i-printer"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="1.75"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      >
+        <path d="M6 9V3h12v6" />
+        <rect x="6" y="13" width="12" height="8" rx="2" />
+        <rect x="3" y="9" width="18" height="8" rx="2" />
+      </symbol>
+      <symbol
+        id="i-save"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="1.75"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      >
+        <path d="M5 3h11l3 3v15H5z" />
+        <path d="M7 3v6h7V3" />
+        <rect x="7" y="14" width="10" height="5" rx="1" />
+      </symbol>
+      <symbol
+        id="i-spinner"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      >
+        <path d="M12 3a9 9 0 1 0 9 9" />
+      </symbol>
+      <symbol
+        id="i-eye"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="1.75"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      >
+        <path d="M1 12s4-7 11-7 11 7 11 7-4 7-11 7S1 12 1 12z" />
+        <circle cx="12" cy="12" r="3" />
+      </symbol>
+      <symbol
+        id="i-eye-off"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="1.75"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      >
+        <path d="M3 3l18 18" />
+        <path d="M10.6 10.6a3 3 0 004.2 4.2" />
+        <path d="M9.9 4.24A11.94 11.94 0 0112 4c7 0 11 8 11 8a20.8 20.8 0 01-4.34 5.44M6.35 6.35A20.64 20.64 0 001 12s4 7 11 7a11.4 11.4 0 004.76-1.03" />
+      </symbol>
+    </svg>
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="header-left">
+          <div class="brand-wrap">
+            <div class="brand-logo" aria-hidden="true"></div>
+            <h1 class="brand">単語テスト生成ツール</h1>
+          </div>
+          <p class="tagline">単語の小テスト・単語テストPDFをサクッと作成</p>
+        </div>
+        <div class="header-right">
+          {% set is_login = (request.endpoint == 'main.login') %}
+          {% if not is_login %}
+          <a
+            href="{{ url_for('main.index') }}"
+            class="btn btn-ghost btn-ghost-brand btn-sm {% if request.endpoint == 'main.index' %}is-active{% endif %}"
+            {% if request.endpoint == 'main.index' %}aria-current="page"{% endif %}
+            title="トップ"
+            >トップ</a
+          >
+          <a
+            href="{{ url_for('main.updates') }}"
+            class="btn btn-ghost btn-ghost-brand btn-sm {% if request.endpoint == 'main.updates' %}is-active{% endif %}"
+            {% if request.endpoint == 'main.updates' %}aria-current="page"{% endif %}
+            title="更新履歴"
+            >更新履歴</a
+          >
+          <a
+            href="https://docs.google.com/forms/d/e/1FAIpQLScDM6vb7AdFXO9aRqglsMwWc-27tRbJGqE6ofn-YMVdg4NNDw/viewform?usp=dialog"
+            class="btn btn-ghost btn-ghost-brand btn-sm"
+            target="_blank"
+            rel="noopener noreferrer"
+            title="問合せフォーム"
+            >問合せ</a
+          >
+          {% endif %}
+          {% if not is_login and auth_enabled %}
+            {% if session.get('authed') %}
+            <a
+              href="{{ url_for('main.logout') }}"
+              class="btn btn-ghost btn-ghost-brand btn-sm"
+              title="ログアウト"
+              >ログアウト</a
+            >
+            {% else %}
+            <a
+              href="{{ url_for('main.login') }}"
+              class="btn btn-ghost btn-ghost-brand btn-sm"
+              title="ログイン"
+              >ログイン</a
+            >
+            {% endif %}
+          {% endif %}
+          <button
+            class="theme-toggle"
+            id="themeToggle"
+            aria-label="テーマ切替"
+            title="テーマ切替"
+            type="button"
+          >
+            <span class="icon-sun" aria-hidden="true">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.75"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+                focusable="false"
+              >
+                <circle cx="12" cy="12" r="4" />
+                <path d="M12 2v2M12 20v2M4 12H2M22 12h-2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41" />
+              </svg>
+            </span>
+            <span class="icon-moon" aria-hidden="true">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.75"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+                focusable="false"
+              >
+                <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z" />
+              </svg>
+            </span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="container" id="main">{% block content %}{% endblock %}</main>
+
+  <footer class="site-footer">
+      <div class="container footer-inner">
+    <small>&copy; <span id="yearSpan">2025</span> Quiz Generator</small>
+      </div>
+    </footer>
+  <script src="{{ url_for('static', filename='js/theme.js') }}" defer></script>
+  </body>
+</html>
